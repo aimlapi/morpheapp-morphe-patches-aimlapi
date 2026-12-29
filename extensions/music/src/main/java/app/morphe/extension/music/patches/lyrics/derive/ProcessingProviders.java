@@ -61,6 +61,9 @@ public final class ProcessingProviders {
                     "https://generativelanguage.googleapis.com/v1beta/openai",
                     "models/gemini-flash-latest"),
             EndpointPreset.of("OpenRouter", "https://openrouter.ai/api/v1"),
+            // Model IDs carry the vendor prefix; this one is a low-cost model suited to translation.
+            EndpointPreset.of("AI/ML API", "https://api.aimlapi.com/v1",
+                    "google/gemini-3.1-flash-lite"),
             EndpointPreset.of("DeepSeek", "https://api.deepseek.com/v1"),
             EndpointPreset.of("Groq", "https://api.groq.com/openai/v1"),
             EndpointPreset.of("Mistral", "https://api.mistral.ai/v1"),

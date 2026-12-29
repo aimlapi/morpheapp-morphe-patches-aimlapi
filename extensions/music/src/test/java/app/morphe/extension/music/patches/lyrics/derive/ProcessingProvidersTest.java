@@ -13,6 +13,7 @@ import static org.junit.Assert.assertTrue;
 
 import org.junit.Test;
 
+import java.net.URI;
 import java.util.Arrays;
 import java.util.List;
 
@@ -252,6 +253,28 @@ public class ProcessingProvidersTest {
                 findPreset("Anthropic Claude (OpenAI Compatible)");
         assertEquals(AiProtocol.OPENAI_COMPATIBLE, claudeOpenAi.protocol());
         assertTrue(claudeOpenAi.baseUrl().endsWith("/v1/chat/completions"));
+    }
+
+    @Test
+    public void aimlApiPresetCallsItsOwnHostWithItsOwnModel() throws Exception {
+        ProcessingProviders.EndpointPreset aimlApi = findPreset("AI/ML API");
+        assertEquals(AiProtocol.OPENAI_COMPATIBLE, aimlApi.protocol());
+        assertEquals("https://api.aimlapi.com/v1/chat/completions", aimlApi.baseUrl());
+        URI uri = new URI(aimlApi.baseUrl());
+        assertEquals("https", uri.getScheme());
+        assertEquals("api.aimlapi.com", uri.getHost());
+        assertEquals(-1, uri.getPort());
+        assertEquals("google/gemini-3.1-flash-lite", aimlApi.model());
+
+        // A preset model that another preset or the stock setting also uses would be cleared
+        // when the user switches to a preset without a model, so it must be unique.
+        assertFalse(aimlApi.model().equals("openai/gpt-4o-mini")); // Settings.LYRICS_AI_MODEL
+        for (ProcessingProviders.EndpointPreset other : ProcessingProviders.ENDPOINT_PRESETS) {
+            if (other != aimlApi) {
+                assertFalse(other.label(), other.model().equals(aimlApi.model()));
+                assertFalse(other.label(), other.baseUrl().contains("aimlapi.com"));
+            }
+        }
     }
 
     @Test
