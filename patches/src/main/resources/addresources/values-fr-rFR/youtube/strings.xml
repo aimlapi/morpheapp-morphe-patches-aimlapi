@@ -848,7 +848,7 @@ Pour accéder à 'Paramètres', activez le bouton 'Paramètres' via :
   <string name="morphe_glass_player_control_buttons_title">Arrière-plan des contrôles du lecteur en verre</string>
   <string name="morphe_glass_player_control_buttons_summary">Affiche l\'arrière-plan des contrôles du lecteur avec un effet de verre dépoli. Choisissez ci-dessous où l\'utiliser. Nécessite Android 12 ou version ultérieure</string>
   <string name="morphe_glass_player_controls_player_buttons_title">Boutons du lecteur</string>
-  <string name="morphe_glass_player_controls_player_buttons_summary">Affiche les boutons du lecteur et la durée de la vidéo avec un effet de verre</string>
+  <string name="morphe_glass_player_controls_player_buttons_summary">Affiche les boutons du lecteur, la durée de la vidéo et les textes des miniatures de la barre de progression avec un effet de verre</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_title">Boutons du mini-lecteur</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_summary">Affiche les boutons du mini-lecteur minimaliste avec un effet de verre et permet l\'effet verre liquide pour les boutons de tous les mini-lecteurs</string>
   <string name="morphe_glass_player_controls_quick_actions_title">Actions rapides en plein écran</string>
@@ -883,6 +883,16 @@ Pour accéder à 'Paramètres', activez le bouton 'Paramètres' via :
   <string name="morphe_auto_captions_style_entry_4">Afficher quand coupé</string>
   <string name="morphe_caption_known_audio_languages_title">Langues connues</string>
   <string name="morphe_caption_known_audio_languages_summary">Masquer les sous-titres automatiques pour les langues que vous comprenez</string>
+  <string name="morphe_caption_channel_memory_title">Mémoriser les sous-titres par chaîne</string>
+  <string name="morphe_caption_channel_memory_summary">Mémorise votre choix d\'activer ou de désactiver manuellement les sous-titres pour chaque chaîne dans les vidéos classiques. Les chaînes pour lesquelles aucun choix n\'a été enregistré utilisent le paramètre automatique</string>
+  <string name="morphe_caption_channel_memory_reset_title">Réinitialiser les choix de sous-titres par chaîne</string>
+  <string name="morphe_caption_channel_memory_reset_summary">Oublier les choix de sous-titres enregistrés pour la chaîne actuelle ou toutes les chaînes</string>
+  <string name="morphe_caption_channel_memory_reset_message">Oublier le choix de sous-titres enregistré pour la chaîne actuelle afin qu\'elle suive à nouveau les paramètres automatiques, ou oublier les choix pour toutes les chaînes ?</string>
+  <string name="morphe_caption_channel_memory_current_channel">Chaîne actuelle</string>
+  <string name="morphe_caption_channel_memory_all_channels">Toutes les chaînes</string>
+  <string name="morphe_caption_channel_memory_reset_current_done">Le choix de sous-titres de la chaîne actuelle a été effacé</string>
+  <string name="morphe_caption_channel_memory_reset_empty">Aucun choix de sous-titres de chaîne enregistré</string>
+  <string name="morphe_caption_channel_memory_reset_done">Les choix de sous-titres des chaînes ont été effacés</string>
   <string name="morphe_caption_regular_videos">Vidéos classiques</string>
   <string name="morphe_shorts_auto_captions_style_entry_inherit">Identique aux vidéos classiques</string>
   <string name="morphe_caption_link_shorts">Utiliser le même paramètre pour les Shorts</string>
@@ -930,9 +940,9 @@ Les 'Cookies des sous-titres' doivent être fournis"</string>
   <string name="morphe_community_captions_error">Impossible de charger les sous-titres de la communauté. Les sous-titres actuels seront conservés</string>
   <string name="morphe_community_captions_ready">Les sous-titres de la communauté ont été définis pour cette vidéo</string>
   <string name="morphe_captions_about_automatic_visibility_title">Visibilité automatique</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"​Par défaut, le comportement suit celui de YouTube. Pour choisir un mode différent pour les Shorts, ouvrez 'Sous-titres automatiques' et désactivez \"Utiliser le même paramètre pour les Shorts\". Choisissez un mode dans chaque onglet, puis appuyez sur 'Enregistrer'.
+  <string name="morphe_captions_about_automatic_visibility_summary">"Le paramètre par défaut suit celui de YouTube. Pour choisir un mode différent pour les Shorts, ouvrez 'Sous-titres automatiques' et désactivez \"Utiliser le même paramètre pour les Shorts\". Choisissez un mode dans chaque onglet, puis appuyez sur 'Enregistrer'.
 
-Le bouton 'CC' modifie la visibilité pour la vidéo en cours. La vidéo suivante utilisera son paramètres automatique."</string>
+Le bouton CC modifie la visibilité pour la vidéo actuelle. Lorsque 'Mémoriser les sous-titres par chaîne' est activée, les choix des vidéos classiques sont enregistrés pour cette chaîne et remplacent son paramètre automatique. Les chaînes sans choix enregistré utilisent leur paramètre automatique. Le fait de modifier le mode des vidéos classiques ou d'utiliser 'Réinitialiser les choix de sous-titres par chaîne' efface les choix de chaîne enregistrés."</string>
   <string name="morphe_captions_about_languages_title">Préférences linguistiques</string>
   <string name="morphe_captions_about_languages_summary">"Organisez les langues préférées par ordre de priorité. Le premier choix disponible est utilisé. La langue de l'application suit la langue actuelle de votre application ; la langue originale de la vidéo suit celle de la vidéo plutôt qu'une langue fixe.
 
@@ -940,9 +950,11 @@ Les langues connues masquent les sous-titres activés automatiquement lorsque la
 
 Utilisez le menu 'Traduction automatique' pour organiser vos langues favorites et choisir si les langues récentes ou supplémentaires doivent apparaissent. Enregistrez vos modifications linguistiques avant de quitter."</string>
   <string name="morphe_captions_about_bilingual_title">Sous-titres bilingues</string>
-  <string name="morphe_captions_about_bilingual_summary">"Choisissez une langue secondaire. Si les sous-titres bilingues sont déjà activés dans le menu du lecteur, cela peut activer la traduction après le redémarrage.
+  <string name="morphe_captions_about_bilingual_summary">"Choisissez une langue secondaire. Si 'Sous-titres bilingues' est déjà activée dans le menu du lecteur, cela peut activer la traduction après un redémarrage.
 
-Les pistes importées conservent leur minutages et leurs styles. Si une piste est indisponible ou met du temps à se charger, l'une ou l'autre des langues peut être traduite par Google ou Microsoft. Cela envoie le texte des sous-titres au service.
+Les pistes importées conservent leur minutage et leurs styles. Si une piste est indisponible ou met du temps à se charger, l'une ou l'autre des langues peut être traduite par Google ou Microsoft. Cela envoie le texte des sous-titres au service.
+
+Lorsque 'Mémoriser les sous-titres bilingues par chaîne' est activée, le bouton de bascule 'Sous-titres bilingues' du menu du lecteur est enregistré uniquement pour cette chaîne, sans modifier le paramètre par défaut des autres chaînes. Les chaînes pour lesquelles aucun choix n'a été enregistré conservent le paramètre par défaut.
 
 Des messages d'état vous indiquent quand la deuxième langue est en cours de préparation ou indisponible"</string>
   <string name="morphe_captions_about_stable_title">Blocs de sous-titres stables</string>
@@ -1138,6 +1150,14 @@ Une transcription doit être disponible. Les formats SRT et WebVTT utilisent les
   <string name="morphe_dual_captions_enabled_title">Sous-titres bilingues</string>
   <string name="morphe_secondary_caption_language_title">Langue secondaire</string>
   <string name="morphe_secondary_caption_language_summary">Le choix d\'une langue peut activer la traduction si les sous-titres bilingues sont activés. Les pistes importées conservent leur minutage et leurs styles. Pour la traduction via un fournisseur, le texte des sous-titres est envoyé à Google ou Microsoft</string>
+  <string name="morphe_bilingual_caption_channel_memory_title">Mémoriser les sous-titres bilingues par chaîne</string>
+  <string name="morphe_bilingual_caption_channel_memory_summary">Mémorise le bouton de bascule \'Sous-titres bilingues\' pour chaque chaîne dans les vidéos classiques. Les chaînes sans choix enregistré, ainsi que les Shorts, utilisent le bouton de bascule par défaut.</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_title">Réinitialiser les choix bilingues des chaînes</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_summary">Oublier les choix de sous-titres bilingues enregistrés pour la chaîne actuelle ou toutes les chaînes</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_message">Oublier le choix de sous-titres bilingues enregistré pour la chaîne actuelle afin qu\'elle suive à nouveau le bouton de bascule par défaut, ou oublier les choix pour toutes les chaînes ?</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_current_done">Le choix bilingue de la chaîne actuelle a été effacé</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_empty">Aucun choix bilingue de chaîne enregistré</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_done">Les choix bilingues des chaînes ont été effacés</string>
   <string name="morphe_stable_caption_blocks_title">Blocs de sous-titres stables</string>
   <string name="morphe_stable_caption_blocks_ai_hint">Regrouper les sous-titres générés automatiquement en blocs afin de réduire les changements mot à mot</string>
   <string name="morphe_stable_caption_blocks_summary">Afficher les sous-titres automatiques par blocs lorsque le minutage et l\'espace le permettent</string>
@@ -1892,7 +1912,7 @@ Pour afficher le menu 'Piste audio', changez 'Falsifier les flux vidéo' et sél
   <string name="morphe_liquid_glass_menus_title">Menus et pop-up</string>
   <string name="morphe_liquid_glass_miniplayer_summary">Applique l\'effet de verre liquide au mini-lecteur minimaliste en verre</string>
   <string name="morphe_liquid_glass_navigation_bar_summary">Applique l\'effet de verre liquide à la barre de navigation en verre</string>
-  <string name="morphe_liquid_glass_player_buttons_summary">Applique l\'effet de verre liquide aux boutons du lecteur et à la durée de la vidéo</string>
+  <string name="morphe_liquid_glass_player_buttons_summary">Applique l\'effet de verre liquide aux boutons du lecteur, à la durée de la vidéo et aux textes des miniatures de la barre de progression</string>
   <string name="morphe_liquid_glass_miniplayer_buttons_summary">Applique l\'effet de verre liquide aux boutons du mini-lecteur</string>
   <string name="morphe_liquid_glass_quick_actions_summary">Applique l\'effet de verre liquide aux actions rapides en plein écran</string>
   <string name="morphe_liquid_glass_skip_buttons_summary">Applique l\'effet de verre liquide aux boutons de saut SponsorBlock</string>
@@ -2076,8 +2096,12 @@ Pour afficher le menu 'Piste audio', changez 'Falsifier les flux vidéo' et sél
   <string name="morphe_fullscreen_video_alignment_entry_top">Haut</string>
   <string name="morphe_fullscreen_video_alignment_entry_center">Centre</string>
   <string name="morphe_fullscreen_video_alignment_entry_bottom">Bas</string>
+  <string name="morphe_fullscreen_video_alignment_entry_automatic">Automatique (éviter la caméra)</string>
+  <string name="morphe_fullscreen_video_alignment_offset_title">Décalage 16:9 facultatif</string>
+  <string name="morphe_fullscreen_video_alignment_offset_summary">Laisser à 0 sauf si la caméra recouvre encore la vidéo. Décale les vidéos 16:9 de ce nombre de pixels en mode paysage, et adapte les vidéos aux autres formats. Utilisez un nombre négatif pour les déplacer dans l\'autre sens. Sans effet sur les écrans où Android signale l\'encoche de la caméra</string>
+  <string name="morphe_fullscreen_video_alignment_offset_hint">Si la caméra recouvre la vidéo, modifiez \'Décalage 16:9 facultatif\' dans Vidéo → Image</string>
   <string name="morphe_fullscreen_video_alignment_button_title">Afficher un bouton d\'alignement de la vidéo</string>
-  <string name="morphe_fullscreen_video_alignment_button_summary">Appuyez pour alterner entre \'Haut\', \'Centre\' et \'Bas\' en plein écran</string>
+  <string name="morphe_fullscreen_video_alignment_button_summary">Appuyez pour alterner entre \'Haut\', \'Centre\', \'Bas\' et Automatique en plein écran</string>
   <string name="morphe_fullscreen_video_scale_title">Échelle de la vidéo en plein écran</string>
   <string name="morphe_fullscreen_video_scale_ai_hint">Zoomer ou recadrer pour supprimer les bandes noires et remplir tout l\'écran</string>
   <string name="morphe_fullscreen_video_scale_entry_default">Par défaut</string>
@@ -2246,6 +2270,12 @@ Pour afficher le menu 'Piste audio', changez 'Falsifier les flux vidéo' et sél
   <string name="morphe_hide_status_bar_mode_entry_always">Toujours</string>
   <string name="morphe_hide_status_bar_avoid_cutout_title">Maintenir le lecteur sous la découpe de l\'écran</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">Déplace le lecteur vidéo en mode portrait sous la découpe de l\'écran lorsque la barre d\'état est masquée, laissant une bande vide en haut. Désactivez cela pour permettre à la vidéo de remplir l\'écran derrière la découpe</string>
+  <!-- layout.topbar.glassTopBarPatch -->
+  <string name="morphe_top_bar_glass_title">Barre supérieure en verre</string>
+  <string name="morphe_top_bar_glass_summary">Sur \'Accueil\', les vidéos défilent derrière la barre supérieure et la barre d\'état, avec un effet de flou façon verre. Nécessite Android 12 ou version ultérieure</string>
+  <string name="morphe_top_bar_glass_opacity_summary">Ajustez le niveau de transparence de la barre supérieure en verre (0 est transparent, 100 est opaque)</string>
+  <string name="morphe_top_bar_glass_fade_title">Barre supérieure en verre avec effet de fondu</string>
+  <string name="morphe_top_bar_glass_fade_summary">Le verre se prolonge légèrement sous la barre supérieure et s\'estompe progressivement à cet endroit, au lieu de se terminer par un bord net</string>
   <!-- layout.theme.themePatch -->
   <string name="morphe_gradient_loading_screen_title">Activer le dégradé sur l\'écran de chargement</string>
   <string name="morphe_gradient_loading_screen_summary">Affiche un arrière-plan dégradé sur l\'écran de chargement au lieu d\'une couleur unie</string>
@@ -2512,7 +2542,7 @@ Si vous constatez ces problèmes, désactivez ce paramètre."</string>
   <string name="morphe_ghost_play_timer_custom_hint">Minutes personnalisées (1–720)…</string>
   <string name="morphe_ghost_play_timer_invalid_toast">Entrez une durée comprise entre 1 et 720 minutes</string>
   <string name="morphe_ghost_play_timer_set_toast">Mode Fantôme actif pendant %s minutes</string>
-  <string name="morphe_ghost_play_toolbar_button_title">Afficher un bouton \'Mode Fantôme\' dans la barre supérieure</string>
+  <string name="morphe_ghost_play_toolbar_button_title">Afficher un bouton de bascule \'Mode Fantôme\' dans la barre supérieure</string>
   <string name="morphe_ghost_play_toolbar_button_summary">Place un bouton compact du mode Fantôme à côté des icônes de la barre supérieure (appuyez pour basculer, appuyer longuement pour accéder aux contrôles rapides)</string>
   <string name="morphe_ghost_play_toolbar_timed_badge">%sm</string>
   <string name="morphe_ghost_play_video_active_toast">Le mode Fantôme activé pour cette vidéo</string>

@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Доколко картите в тестето да избледняват в фона. 0 ги изключва</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Размазване на стека</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Колко карти в стека са размазани. 0 го изключва</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Предварителбен преглед на публикацията</string>
+  <string name="morphe_post_card_style_title">Стил на публикацията</string>
+  <string name="morphe_post_card_style_summary">Как изглеждат публикациите със снимка, галерия или видео в фидовете</string>
+  <string name="morphe_post_card_style_entry_reddit">Стандартен за Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Меко избледняване</string>
+  <string name="morphe_post_card_style_entry_match">Съответствие на цветовете</string>
+  <string name="morphe_post_card_style_entry_full">Цяла снимка</string>
+  <string name="morphe_post_card_buttons_title">Бутони на картата</string>
+  <string name="morphe_post_card_buttons_summary">Стъкло за бутоните, които „плават“ над снимката. Матово и цветно размиване на това, което е зад тях в Android 14 и по-нови версии</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Матово</string>
+  <string name="morphe_post_card_buttons_entry_clear">Прозрачно</string>
+  <string name="morphe_post_card_buttons_entry_color">Цвят</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Аватари с високо качество</string>
   <string name="morphe_high_quality_avatars_summary">Показва потребителските аватари в пълна резолюция</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Запази</string>
   <string name="morphe_quick_button_entry_follow">Следи публикацията</string>
   <string name="morphe_quick_button_entry_hide">Скрий</string>
+  <string name="morphe_quick_buttons_action_failed">Това действие не можа да бъде изпълнено. Опитайте с бутона „Споделяне“.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Изключване на изскачащия прозорец за екранна снимка</string>
   <string name="morphe_disable_screenshot_popup_summary">Изключва изскачащия прозорец, който се появява при правене на екранна снимка</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">Емисия </string>
   <string name="morphe_feed_screen_summary">Начални раздели, опресняване, оформление, карти на публикации, рафтове и търсене</string>
   <string name="morphe_feed_section_layout_title">Оформление</string>
+  <string name="morphe_feed_section_post_card_style_title">Стил на картата на публикацията</string>
   <string name="morphe_feed_section_post_card_title">Карта на публикация</string>
   <string name="morphe_feed_section_refresh_title">Опресняване и скролиране</string>
   <string name="morphe_feed_section_search_title">Търсене</string>

@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Cik stipri kartītes sakraujumā izblēnē fonā. 0 izslēdz šo funkciju</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Kaudējuma izplūme</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Cik stipri ir izplūmētas kartes kaudējumā. 0 izslēdz šo funkciju</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Paziņojuma kartes priekšskatījums</string>
+  <string name="morphe_post_card_style_title">Paziņojuma kartes stils</string>
+  <string name="morphe_post_card_style_summary">Kā izskatās paziņojumi ar attēlu, galeriju vai video plūdumos</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit noklusējums</string>
+  <string name="morphe_post_card_style_entry_fade">Mīksta izbalenāšana</string>
+  <string name="morphe_post_card_style_entry_match">Krāsu saskaņošana</string>
+  <string name="morphe_post_card_style_entry_full">Pilns attēls</string>
+  <string name="morphe_post_card_buttons_title">Kārtes pogas</string>
+  <string name="morphe_post_card_buttons_summary">Stikls pogām, kas pelē uz attēla. Android 14 un jaunākās versijās pieejams matēts efekts un krāsu izplūrums tam, kas atrodas aiz tām</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Matēts</string>
+  <string name="morphe_post_card_buttons_entry_clear">Tīrs</string>
+  <string name="morphe_post_card_buttons_entry_color">Krāsa</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Augstas kvalitātes avatari</string>
   <string name="morphe_high_quality_avatars_summary">Rāda lietotāju avatarus pilnā izšķirtspējā</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Saglabāt</string>
   <string name="morphe_quick_button_entry_follow">Sekot ierakstam</string>
   <string name="morphe_quick_button_entry_hide">Slēpt</string>
+  <string name="morphe_quick_buttons_action_failed">Šo darbību neizdevās izveikt. Mēģiniet izmantot pogu \"Kopīgot\".</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Atslēgt ekrānuzņēmuma uznirstošo logu</string>
   <string name="morphe_disable_screenshot_popup_summary">Atslēgt uznirstošo logu, kas parādās, veicot ekrānuzņēmumu</string>
@@ -829,6 +843,7 @@ Lai izmantotu vecāku versiju, jums jāveic &lt;b&gt;atinstalēšana&lt;/b&gt; R
   <string name="morphe_feed_screen_title">Plūsma</string>
   <string name="morphe_feed_screen_summary">Sākuma cilnes, atjaunināšana, izkārtojums, ierakstu kartes, plauktu un meklēšana</string>
   <string name="morphe_feed_section_layout_title">Izkārtojums</string>
+  <string name="morphe_feed_section_post_card_style_title">Ieraksta kartes stils</string>
   <string name="morphe_feed_section_post_card_title">Ieraksta karte</string>
   <string name="morphe_feed_section_refresh_title">Atsvaidzināšana un skrolling</string>
   <string name="morphe_feed_section_search_title">Meklēt</string>

@@ -212,6 +212,8 @@ Dışa aktarma klasörü: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">\'Bunlar da hoşunuza gidebilir\' bölümünü gizle</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">\'İndirilenleriniz\' rafını gizle</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Ses/Video geçişini gizle</string>
+  <string name="morphe_music_hide_player_arrows_title">Oynatıcı oklarını gizle</string>
+  <string name="morphe_music_hide_player_arrows_summary">Daraltma düğmesinin oklarını, şarkı başlığını ve canlı şarkı sözlerini gizler. Onlara dokunmak hâlâ çalışır</string>
   <string name="morphe_music_hide_repeat_button_title">Tekrar düğmesini gizle</string>
   <string name="morphe_music_hide_shuffle_button_title">Karıştır düğmesini gizle</string>
   <string name="morphe_music_hide_comments_context_title">Bağlam mesajını gizle</string>

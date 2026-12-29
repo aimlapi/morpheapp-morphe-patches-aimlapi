@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">ເຊື່ອງພາກສ່ວນ \'ທ່ານອາດຈະມັກ\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">ເຊື່ອງຊັ້ນ \'ລາຍການດາວໂຫຼດຂອງທ່ານ\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">ເຊື່ອງປຸ່ມປ່ຽນ ລະຫັດສຽງ / ວິດີໂອ</string>
+  <string name="morphe_music_hide_player_arrows_title">ເຊື່ອງລູກສອນຂອງເຄື່ອງຫຼິ້ນ</string>
+  <string name="morphe_music_hide_player_arrows_summary">ເຊື່ອງລູກສອນຂອງປຸ່ມຍຸບ, ຊື່ເພງ ແລະ ເນື້ອເພງສົດ. ການແຕະພວກມັນຍັງຄົງໃຊ້ງານໄດ້</string>
   <string name="morphe_music_hide_repeat_button_title">ເຊື່ອງປຸ່ມຫຼິ້ນຊ້ຳ</string>
   <string name="morphe_music_hide_shuffle_button_title">ເຊື່ອງປຸ່ມສຸ່ມເພງ</string>
   <string name="morphe_music_hide_comments_context_title">ເຊື່ອງຂໍ້ຄວາມບໍລິບົດ</string>

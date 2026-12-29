@@ -212,6 +212,8 @@ Exportmap: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Sectie \'Misschien vind je dit ook leuk\' verbergen</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Verberg \"Jouw downloads\"-schap</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Audio/Video-toggle verbergen</string>
+  <string name="morphe_music_hide_player_arrows_title">Spelerpijlen verbergen</string>
+  <string name="morphe_music_hide_player_arrows_summary">Verbergt de pijlen van de inklapknop, de songtitel en de live songteksten. Tikken blijft werken</string>
   <string name="morphe_music_hide_repeat_button_title">Herhaal-knop verbergen</string>
   <string name="morphe_music_hide_shuffle_button_title">Shuffle-knop verbergen</string>
   <string name="morphe_music_hide_comments_context_title">Verberg contextbericht</string>

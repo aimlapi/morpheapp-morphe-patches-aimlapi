@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">ລະດັບທີ່ກາດໃນຊຸດຊ້ອນຈະຈາງຫາຍເຂົ້າໄປໃນພື້ນຫຼັງ. 0 ແມ່ນການປິດໃຊ້ງານ</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">ຄວາມມົວຂອງກອງ</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">ຈຳນວນບັດໃນກອງທີ່ຖືກເຮັດໃຫ້ມົວ. 0 ແມ່ນປິດການນຳໃຊ້</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">ຕົວຢ່າງຂອງໂປສກາດ</string>
+  <string name="morphe_post_card_style_title">ຮູບແບບໂປສກາດ</string>
+  <string name="morphe_post_card_style_summary">ວິທີທີ່ໂພສທີ່ມີຮູບພາບ, ແກ Lເລີຣີ ຫຼື ວິດີໂອ ສະແດງໃນຟີດ</string>
+  <string name="morphe_post_card_style_entry_reddit">ຄ່າເລີ່ມຕົ້ນຂອງ Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">ຄ່ອຍໆຈາງຫາຍ</string>
+  <string name="morphe_post_card_style_entry_match">ຈັບຄູ່ສີ</string>
+  <string name="morphe_post_card_style_entry_full">ຮູບພາບເຕັມ</string>
+  <string name="morphe_post_card_buttons_title">ປຸ່ມຂອງບັດ</string>
+  <string name="morphe_post_card_buttons_summary">ແກ້ວສຳລັບປຸ່ມທີ່ລອຍຢູ່ເທິງຮູບພາບ. ແບບມົວ ແລະ ມົວສີ ສິ່ງທີ່ຢູ່ເບື້ອງຫຼັງພວກມັນ ໃນ Android 14 ແລະ ເວີຊັນທີ່ໃໝ່ກວ່າ</string>
+  <string name="morphe_post_card_buttons_entry_frosted">ມົວ</string>
+  <string name="morphe_post_card_buttons_entry_clear">ໃສ</string>
+  <string name="morphe_post_card_buttons_entry_color">ສີ</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">ຮູບໂປຣຟາຍຄຸນນະພາບສູງ</string>
   <string name="morphe_high_quality_avatars_summary">ສະແດງຮູບໂປຣຟາຍຂອງຜູ້ໃຊ້ໃນຄວາມລະອຽດເຕັມ</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">ບັນທຶກ</string>
   <string name="morphe_quick_button_entry_follow">ຕິດຕາມໂພສ</string>
   <string name="morphe_quick_button_entry_hide">ເຊື່ອງ</string>
+  <string name="morphe_quick_buttons_action_failed">ບໍ່ສາມາດດຳເນີນການນີ້ໄດ້. ກະລຸນາລອງໃຊ້ປຸ່ມແຊຣ໌.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">ປິດປັອບອັບການແຄັບໜ້າຈໍ</string>
   <string name="morphe_disable_screenshot_popup_summary">ປິດປັອບອັບທີ່ຈະປາກົດຂຶ້ນເມື່ອມີການແຄັບໜ້າຈໍ</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">ຟີດ</string>
   <string name="morphe_feed_screen_summary">ແຖບໜ້າຫຼັກ, ການຣີເຟຣຊ, ຮູບແບບ, ບັດໂພສ, ຊັ້ນວາງ ແລະ ການຄົ້ນຫາ</string>
   <string name="morphe_feed_section_layout_title">ຮູບແບບ</string>
+  <string name="morphe_feed_section_post_card_style_title">ຮູບແບບບັດໂພສ</string>
   <string name="morphe_feed_section_post_card_title">ບັດໂພສ</string>
   <string name="morphe_feed_section_refresh_title">ການຣີເຟຣຊ ແລະ ການເລື່ອນ</string>
   <string name="morphe_feed_section_search_title">ຄົ້ນຫາ</string>

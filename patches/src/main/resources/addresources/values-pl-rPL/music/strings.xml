@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Ukryj sekcję \"To też może Ci się spodobać\"</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Ukryj sekcję \"Pobrane utwory\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Ukryj przełącznik Utwór / Teledysk</string>
+  <string name="morphe_music_hide_player_arrows_title">Ukryj strzałki odtwarzacza</string>
+  <string name="morphe_music_hide_player_arrows_summary">Ukrywa strzałki przycisku zwijania, tytułu utworu oraz tekstu na żywo. Ich dotknięcie nadal działa</string>
   <string name="morphe_music_hide_repeat_button_title">Ukryj przycisk Powtórz</string>
   <string name="morphe_music_hide_shuffle_button_title">Ukryj przycisk \"Odtwarzaj losowo\"</string>
   <string name="morphe_music_hide_comments_context_title">Ukryj komunikat kontekstowy</string>

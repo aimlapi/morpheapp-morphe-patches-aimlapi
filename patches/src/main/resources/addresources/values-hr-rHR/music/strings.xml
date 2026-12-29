@@ -212,6 +212,8 @@ Mapa za izvoz: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Sakrij odjeljak \'Možda će vam se svidjeti\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Sakrij policu \"Vaše preuzimanja\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Sakrij preklopnik Audio / Video</string>
+  <string name="morphe_music_hide_player_arrows_title">Sakrij strelice igrača</string>
+  <string name="morphe_music_hide_player_arrows_summary">Skriva strelice gumba za kolaps, naslov pjesme i tekst uživo. Dodirivanje njih i dalje radi</string>
   <string name="morphe_music_hide_repeat_button_title">Sakrij tipku za ponavljanje</string>
   <string name="morphe_music_hide_shuffle_button_title">Sakrij tipku za miješanje</string>
   <string name="morphe_music_hide_comments_context_title">Sakrij poruku konteksta</string>

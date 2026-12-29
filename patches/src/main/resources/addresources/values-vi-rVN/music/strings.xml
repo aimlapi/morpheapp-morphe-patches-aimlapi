@@ -212,6 +212,8 @@ Xuất: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Ẩn phần \"Bạn cũng có thể thích\"</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Ẩn kệ \'Nhạc đã tải về\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Ẩn nút chuyển đổi Bài hát/Video</string>
+  <string name="morphe_music_hide_player_arrows_title">Ẩn mũi tên trình phát</string>
+  <string name="morphe_music_hide_player_arrows_summary">Ẩn các mũi tên của nút thu gọn, tiêu đề bài hát và lời bài hát trực tiếp. Việc nhấn vào chúng vẫn có tác dụng</string>
   <string name="morphe_music_hide_repeat_button_title">Ẩn nút Lặp lại</string>
   <string name="morphe_music_hide_shuffle_button_title">Ẩn nút Trộn bài</string>
   <string name="morphe_music_hide_comments_context_title">Ẩn thông báo hướng dẫn</string>

@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Destedeki kartların arka plana ne kadar solacağı. 0 değeri bu özelliği kapatır</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Yığın bulanıklığı</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Yığındaki kartların ne kadar bulanık olacağını belirler. 0 değeri özelliği kapatır</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Bir kartpostal önizlemesi</string>
+  <string name="morphe_post_card_style_title">Kartpostal stili</string>
+  <string name="morphe_post_card_style_summary">Resimli, galeri veya videolu gönderilerin akışlarda nasıl göründüğü</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit varsayılanı</string>
+  <string name="morphe_post_card_style_entry_fade">Yumuşak geçiş</string>
+  <string name="morphe_post_card_style_entry_match">Renk eşleştirme</string>
+  <string name="morphe_post_card_style_entry_full">Tam resim</string>
+  <string name="morphe_post_card_buttons_title">Kart düğmeleri</string>
+  <string name="morphe_post_card_buttons_summary">Resmin üzerinde yüzen düğmeler için cam efekti. Android 14 ve sonrasında arkasındakileri buzlu ve renkli bulanıklaştırır</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Buzlu</string>
+  <string name="morphe_post_card_buttons_entry_clear">Temiz</string>
+  <string name="morphe_post_card_buttons_entry_color">Renkli</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Yüksek kaliteli avatarlar</string>
   <string name="morphe_high_quality_avatars_summary">Kullanıcı avatarlarını tam çözünürlükte gösterir</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Kaydet</string>
   <string name="morphe_quick_button_entry_follow">Gönderiyi takip et</string>
   <string name="morphe_quick_button_entry_hide">Gizle</string>
+  <string name="morphe_quick_buttons_action_failed">Bu işlem gerçekleştirilemedi. Paylaş düğmesini deneyin.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Ekran görüntüsü açılır penceresini devre dışı bırak</string>
   <string name="morphe_disable_screenshot_popup_summary">Ekran görüntüsü alındığında görünen açılır pencereyi devre dışı bırakır</string>
@@ -828,6 +842,7 @@ Daha eski bir sürümü kullanmak için, Reddit'i &lt;b&gt;kaldırıp&lt;/b&gt; 
   <string name="morphe_feed_screen_title">Akış</string>
   <string name="morphe_feed_screen_summary">Ana sayfa sekmeleri, yenileme, düzen, gönderi kartları, raflar ve arama</string>
   <string name="morphe_feed_section_layout_title">Düzen</string>
+  <string name="morphe_feed_section_post_card_style_title">Gönderi kartı stili</string>
   <string name="morphe_feed_section_post_card_title">Gönderi kartı</string>
   <string name="morphe_feed_section_refresh_title">Yenileme ve kaydırma</string>
   <string name="morphe_feed_section_search_title">Ara</string>

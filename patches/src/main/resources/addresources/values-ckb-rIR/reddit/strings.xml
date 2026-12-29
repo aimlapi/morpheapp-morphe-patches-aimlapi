@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">بڕی کارتەکانی کۆکراوە کە لەگەڵ پاشبنەمایەکەدا دەتوێنەوە. 0 دایخات</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">بلورکردنی کۆمەڵە کارتەکان</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">بڕی بلورکردنی کارتەکانی ناو کۆمەڵەکە. 0 دایخات</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">پێشوەکشانێکی کارت پۆست</string>
+  <string name="morphe_post_card_style_title">ستایلی کارت پۆست</string>
+  <string name="morphe_post_card_style_summary">چۆنیەتی دەرکەوتنی پۆستەکانی وێنە، گەلەری یان ڤیدیۆ لە فیدەکاندا</string>
+  <string name="morphe_post_card_style_entry_reddit">بنەڕەتی Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">نەرمە-نەمان</string>
+  <string name="morphe_post_card_style_entry_match">گونجاندنی ڕەنگ</string>
+  <string name="morphe_post_card_style_entry_full">وێنەی تەواو</string>
+  <string name="morphe_post_card_buttons_title">دوگمەکانی کارت</string>
+  <string name="morphe_post_card_buttons_summary">شیش بۆ ئەو دوگمانەی کە لەسەر وێنەکە دەجوڵێن. لە ئەندرۆید ١٤ و نوێتردا، شیشێکی لێڵ و لێڵبوونی ڕەنگی ئەو شتانە دەکات کە لە پشتین</string>
+  <string name="morphe_post_card_buttons_entry_frosted">لێڵ</string>
+  <string name="morphe_post_card_buttons_entry_clear">ڕوون</string>
+  <string name="morphe_post_card_buttons_entry_color">ڕەنگ</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">ئەڤاتارەکانی کوالێتی بەرز</string>
   <string name="morphe_high_quality_avatars_summary">ئەڤاتارەکانی بەکارهێنەر بە تەواوی ڕەزۆلۆشن نیشان دەدات</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">پاشکەوتکردن</string>
   <string name="morphe_quick_button_entry_follow">شوێنکەوتنی پۆست</string>
   <string name="morphe_quick_button_entry_hide">شاردە</string>
+  <string name="morphe_quick_buttons_action_failed">نەتوانرا ئەم کردارە جێبەجێ بکرێت. دوگمەی بەشیکردن تاقی بکەرەوە.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">ناچالاککردنی پەنجەرەی وێنەگرتنی شاشە</string>
   <string name="morphe_disable_screenshot_popup_summary">پەنجەرەکە ناچالاک دەکات کە دەردەکەوێت کاتێک وێنەی شاشە دەگریت</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">پێشهات</string>
   <string name="morphe_feed_screen_summary">تابەکانی سەرەکی، نوێکردنەوە، شێوازی دەرکەوتن، کارتەکانی پۆست، ڕەفەکان و گەڕان</string>
   <string name="morphe_feed_section_layout_title">ڕووکار</string>
+  <string name="morphe_feed_section_post_card_style_title">ستایلی کارتی پۆست</string>
   <string name="morphe_feed_section_post_card_title">کارتی پۆست</string>
   <string name="morphe_feed_section_refresh_title">نوێکردنەوە و سکرۆڵکردن</string>
   <string name="morphe_feed_section_search_title">گەڕان</string>

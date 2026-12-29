@@ -212,6 +212,8 @@ Eksport papkasi: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">“Sizga yoqishi mumkin” bo\'limini yashirish</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">\"Yuklab olinganlar\" javonini yashirish</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Audio / Video almashtirgichini yashirish</string>
+  <string name="morphe_music_hide_player_arrows_title">Pleer strelkalarini yashirish</string>
+  <string name="morphe_music_hide_player_arrows_summary">Yopish tugmasi strelkalarini, qo\"shiq nomini va jonli lirikani yashiradi. Ularni bosish hali ham ishlaydi</string>
   <string name="morphe_music_hide_repeat_button_title">Takrorlash tugmasini yashirish</string>
   <string name="morphe_music_hide_shuffle_button_title">Aralashtirish tugmasini yashirish</string>
   <string name="morphe_music_hide_comments_context_title">Izohlar kontekst xabarini yashirish</string>

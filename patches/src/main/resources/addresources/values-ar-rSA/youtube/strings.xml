@@ -849,7 +849,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_player_control_buttons_title">خلفية زجاجية لعناصر التحكم بالمشغل</string>
   <string name="morphe_glass_player_control_buttons_summary">يرسم خلفية عناصر تحكم المشغل كزجاج متجمد. اختر أدناه مكان استخدامها. يتطلب نظام Android 12 أو إصدارًا أحدث</string>
   <string name="morphe_glass_player_controls_player_buttons_title">أزرار المشغل</string>
-  <string name="morphe_glass_player_controls_player_buttons_summary">يرسم أزرار المشغل ووقت الفيديو كزجاج</string>
+  <string name="morphe_glass_player_controls_player_buttons_summary">يرسم أزرار المشغل، ووقت الفيديو، ونصوص الصور المصغرة لشريط البحث كزجاج</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_title">أزرار المشغل المصغر</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_summary">يرسم أزرار المشغل المصغر البسيط كزجاج، ويسمح باستخدام الزجاج السائل لأزرار جميع المشغلات المصغرة</string>
   <string name="morphe_glass_player_controls_quick_actions_title">الإجراءات السريعة بملء الشاشة</string>
@@ -884,6 +884,16 @@ Second \"item\" text"</string>
   <string name="morphe_auto_captions_style_entry_4">عرضها عند كتم الصوت</string>
   <string name="morphe_caption_known_audio_languages_title">اللغات المعروفة</string>
   <string name="morphe_caption_known_audio_languages_summary">إخفاء الترجمات التلقائية للغات التي تتقنها</string>
+  <string name="morphe_caption_channel_memory_title">تذكر الترجمات حسب القناة</string>
+  <string name="morphe_caption_channel_memory_summary">يتذكر خيارك بتفعيل الترجمات اليدوية أو إيقافها لكل قناة في الفيديوهات العادية. أما القنوات التي ليس لها خيار محفوظ فستستخدم إعداداتها التلقائية.</string>
+  <string name="morphe_caption_channel_memory_reset_title">إعادة تعيين خيارات ترجمات القناة</string>
+  <string name="morphe_caption_channel_memory_reset_summary">نسيان خيارات الترجمة المحفوظة للقناة الحالية أو لجميع القنوات</string>
+  <string name="morphe_caption_channel_memory_reset_message">هل تريد نسيان خيار الترجمة المحفوظ للقناة الحالية لكي تتبع الإعدادات التلقائية مجدداً، أم نسيان الخيارات لجميع القنوات؟</string>
+  <string name="morphe_caption_channel_memory_current_channel">القناة الحالية</string>
+  <string name="morphe_caption_channel_memory_all_channels">جميع القنوات</string>
+  <string name="morphe_caption_channel_memory_reset_current_done">تم مسح خيار الترجمة للقناة الحالية</string>
+  <string name="morphe_caption_channel_memory_reset_empty">لم يتم حفظ أي خيارات ترجمة للقنوات</string>
+  <string name="morphe_caption_channel_memory_reset_done">تم مسح خيارات الترجمة للقنوات</string>
   <string name="morphe_caption_regular_videos">فيديوهات عادية</string>
   <string name="morphe_shorts_auto_captions_style_entry_inherit">مثل الفيديوهات العادية</string>
   <string name="morphe_caption_link_shorts">استخدام الإعداد نفسه لـ Shorts</string>
@@ -931,9 +941,9 @@ Second \"item\" text"</string>
   <string name="morphe_community_captions_error">تعذر تحميل ترجمات المجتمع. سيتم الاحتفاظ بالترجمات الحالية</string>
   <string name="morphe_community_captions_ready">تم تعيين ترجمات المجتمع لهذا الفيديو</string>
   <string name="morphe_captions_about_automatic_visibility_title">إمكانية الظهور التلقائي</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"يتبع الإعداد الافتراضي YouTube. لاختيار وضع مختلف لـ Shorts، افتح الترجمات التوضيحية التلقائية وأوقف تفعيل \"استخدام الإعداد نفسه لـ Shorts\". اختر وضعًا في كل علامة تبويب، ثم انقر على حفظ.
+  <string name="morphe_captions_about_automatic_visibility_summary">"يتبع الإعداد الافتراضي YouTube. لاختيار وضع مختلف لـ Shorts، افتح \"الشرح التلقائي\" وأوقف تفعيل \"استخدام الإعداد نفسه لـ Shorts\". اختر وضعًا في كل علامة تبويب، ثم اضغط على \"حفظ\".
 
-يغير زر CC مستوى الظهور للفيديو الحالي، بينما يستخدم الفيديو التالي إعداده التلقائي."</string>
+يغير زر CC مستوى الرؤية للفيديو الحالي. عند تفعيل \"تذكر الشروحات حسب القناة\"، يتم حفظ خيارات الفيديو العادي لتلك القناة وتتجاوز إعدادها التلقائي. أما القنوات التي ليس لها خيار محفوظ فتستخدم إعدادها التلقائي. يؤدي تغيير وضع الفيديو العادي أو استخدام \"إعادة تعيين خيارات شرح القناة\" إلى مسح خيارات القناة المحفوظة."</string>
   <string name="morphe_captions_about_languages_title">تفضيلات اللغة</string>
   <string name="morphe_captions_about_languages_summary">"رتب اللغات المفضلة حسب ترتيب الأولوية. سيتم استخدام الخيار الأول المتاح. تتبع لغة التطبيق لغة تطبيقك الحالية؛ وتتبع لغة الفيديو الأصلية الفيديو بدلًا من لغة ثابتة.
 
@@ -941,9 +951,11 @@ Second \"item\" text"</string>
 
 استخدم قائمة الترجمة التلقائية لترتيب العناصر المفضلة واختيار ما إذا كانت اللغات الأخيرة أو الإضافية ستظهر. احفظ تغييرات اللغة قبل المغادرة."</string>
   <string name="morphe_captions_about_bilingual_title">ترجمات ثنائية اللغة</string>
-  <string name="morphe_captions_about_bilingual_summary">"اختر لغة ثانوية. إذا كانت الترجمات ثنائية اللغة مفعلة بالفعل في قائمة المشغل، فقد يؤدي هذا إلى تفعيل الترجمة بعد إعادة التشغيل.
+  <string name="morphe_captions_about_bilingual_summary">"اختر لغة ثانوية. إذا كانت الشروح ثنائية اللغة مفعلة بالفعل في قائمة المشغل، فقد يؤدي هذا إلى تفعيل الترجمة بعد إعادة التشغيل.
 
-تحتفظ المسارات المرفوعة بتوقيتها وأنماطها. إذا كان المسار غير متوفر أو بطيئًا في التحميل، فقد يتم ترجمة أي من اللغتين بواسطة Google أو Microsoft. يقوم هذا بإرسال نص الترجمة إلى الخدمة.
+تحتفظ المسارات المرفوعة بتوقيتها وأنماطها. إذا كان المسار غير متوفر أو بطيئاً في التحميل، فقد يتم ترجمة أي من اللغتين بواسطة Google أو Microsoft. يؤدي هذا إلى إرسال نص الشرح إلى الخدمة.
+
+عند تفعيل خيار \"تذكر الشروح ثنائية اللغة حسب القناة\"، يتم حفظ مفتاح تبديل الشروح ثنائية اللغة في قائمة المشغل لهذه القناة فقط دون تغيير الإعداد الافتراضي للقنوات الأخرى. أما القنوات التي ليس لها خيار محفوظ فستحتفظ بالإعداد الافتراضي.
 
 تخبرك رسائل الحالة عندما تكون اللغة الثانية قيد التحضير أو غير متوفرة"</string>
   <string name="morphe_captions_about_stable_title">تنسيق الترجمة الآلية</string>
@@ -1138,6 +1150,14 @@ Second \"item\" text"</string>
   <string name="morphe_dual_captions_enabled_title">ترجمات ثنائية اللغة</string>
   <string name="morphe_secondary_caption_language_title">اللغة الثانوية</string>
   <string name="morphe_secondary_caption_language_summary">يمكن أن يؤدي اختيار لغة إلى تفعيل الترجمة إذا كانت الترجمات التوضيحية ثنائية اللغة مفعلة. تحتفظ المسارات التي تم تحميلها بتوقيتاتها وأنماطها. وبالنسبة لترجمة المزود، يتم إرسال نص التسميات التوضيحية إلى Google أو Microsoft</string>
+  <string name="morphe_bilingual_caption_channel_memory_title">تذكر الشروح ثنائية اللغة حسب القناة</string>
+  <string name="morphe_bilingual_caption_channel_memory_summary">يتذكر مفتاح تبديل الشروح ثنائية اللغة لكل قناة في الفيديوهات العادية. أما القنوات التي ليس لها خيار محفوظ، وفيديوهات Shorts، فتستخدم مفتاح التبديل الافتراضي.</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_title">إعادة ضبط خيارات القنوات ثنائية اللغة</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_summary">نسيان خيارات الشروح ثنائية اللغة المحفوظة للقناة الحالية أو لجميع القنوات</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_message">هل تريد نسيان خيار الشرح الثنائي المحفوظ للقناة الحالية بحيث يتبع مفتاح التبديل الافتراضي مرة أخرى، أو نسيان الخيارات لجميع القنوات؟</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_current_done">تم مسح خيار الشرح الثنائي للقناة الحالية</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_empty">لم يتم حفظ أي خيارات شرح ثنائي للقنوات</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_done">تم مسح خيارات الشرح الثنائي للقنوات</string>
   <string name="morphe_stable_caption_blocks_title">تنسيق الترجمة الآلية</string>
   <string name="morphe_stable_caption_blocks_ai_hint">تجميع الترجمات التوضيحية المنشأة تلقائيًا في كتل لتقليل التغييرات كلمة بكلمة</string>
   <string name="morphe_stable_caption_blocks_summary">عرض الترجمات التوضيحية التلقائية في كتل عندما يسمح التوقيت والمساحة بذلك</string>
@@ -1891,7 +1911,7 @@ Second \"item\" text"</string>
   <string name="morphe_liquid_glass_menus_title">القوائم والنوافذ المنبثقة</string>
   <string name="morphe_liquid_glass_miniplayer_summary">يطبق الزجاج السائل على مشغل الوسائط المصغر البسيط الزجاجي</string>
   <string name="morphe_liquid_glass_navigation_bar_summary">يطبق الزجاج السائل على شريط التنقل الزجاجي</string>
-  <string name="morphe_liquid_glass_player_buttons_summary">يطبق الزجاج السائل على أزرار المشغل ووقت الفيديو</string>
+  <string name="morphe_liquid_glass_player_buttons_summary">يطبق الزجاج السائل على أزرار المشغل، ووقت الفيديو، ونصوص الصور المصغرة لشريط البحث</string>
   <string name="morphe_liquid_glass_miniplayer_buttons_summary">يطبق الزجاج السائل على أزرار المشغل المصغر</string>
   <string name="morphe_liquid_glass_quick_actions_summary">يطبق الزجاج السائل على الإجراءات السريعة في وضع ملء الشاشة</string>
   <string name="morphe_liquid_glass_skip_buttons_summary">يطبق الزجاج السائل على أزرار تخطي SponsorBlock</string>
@@ -2075,8 +2095,12 @@ Second \"item\" text"</string>
   <string name="morphe_fullscreen_video_alignment_entry_top">أعلى</string>
   <string name="morphe_fullscreen_video_alignment_entry_center">توسيط</string>
   <string name="morphe_fullscreen_video_alignment_entry_bottom">أسفل</string>
+  <string name="morphe_fullscreen_video_alignment_entry_automatic">تلقائي (تجنب الكاميرا)</string>
+  <string name="morphe_fullscreen_video_alignment_offset_title">إزاحة اختيارية بنسبة 16:9</string>
+  <string name="morphe_fullscreen_video_alignment_offset_summary">اترك القيمة عند 0 ما لم تكن الكاميرا لا تزال تغطي الفيديو. تقوم بتحريك فيديوهات 16:9 بهذا العدد من البكسلات في الوضع الأفقي، والفيديوهات ذات نسب العرض إلى الارتفاع الأخرى بشكل متناسب. استخدم رقماً سالباً لتحريكها في الاتجاه الآخر. ليس لها أي تأثير على الشاشات التي يبلغ فيها نظام Android عن وجود فتحة للكاميرا</string>
+  <string name="morphe_fullscreen_video_alignment_offset_hint">إذا كانت الكاميرا تغطي الفيديو، فقم بتغيير \"إزاحة اختيارية بنسبة 16:9\" في فيديو ← الصورة</string>
   <string name="morphe_fullscreen_video_alignment_button_title">عرض زر محاذاة الفيديو</string>
-  <string name="morphe_fullscreen_video_alignment_button_summary">انقر للتنقل بين الأعلى والوسط والأسفل في وضع ملء الشاشة</string>
+  <string name="morphe_fullscreen_video_alignment_button_summary">انقر للتنقل بين الأعلى والوسط والأسفل والتلقائي في وضع ملء الشاشة</string>
   <string name="morphe_fullscreen_video_scale_title">مقياس الفيديو بملء الشاشة</string>
   <string name="morphe_fullscreen_video_scale_ai_hint">التكبير أو الاقتصاص لإزالة الأشرطة السوداء وملء الشاشة بأكملها</string>
   <string name="morphe_fullscreen_video_scale_entry_default">الوضع الافتراضي</string>
@@ -2245,6 +2269,12 @@ Second \"item\" text"</string>
   <string name="morphe_hide_status_bar_mode_entry_always">دائمًا</string>
   <string name="morphe_hide_status_bar_avoid_cutout_title">إبقاء المشغل أسفل فتحة الكاميرا</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">ينقل مشغل الفيديو العمودي إلى أسفل فتحة الكاميرا عند إخفاء شريط الحالة، مما يترك شريطًا فارغًا في الأعلى. قم بإيقاف تشغيل هذا الخيار للسماح للفيديو بملء الشاشة خلف فتحة الكاميرا</string>
+  <!-- layout.topbar.glassTopBarPatch -->
+  <string name="morphe_top_bar_glass_title">شريط علوي زجاجي</string>
+  <string name="morphe_top_bar_glass_summary">في الصفحة الرئيسية، يتم تمرير مقاطع الفيديو خلف الشريط العلوي وشريط الحالة، وتظهر مموهة من خلالهما مثل الزجاج. يتطلب نظام Android 12 أو إصدارًا أحدث</string>
+  <string name="morphe_top_bar_glass_opacity_summary">ضبط مستوى الشفافية للشريط العلوي الزجاجي (0 شفاف، 100 معتم)</string>
+  <string name="morphe_top_bar_glass_fade_title">تلاشي الشريط العلوي الزجاجي</string>
+  <string name="morphe_top_bar_glass_fade_summary">يتم وضع الزجاج أسفل الشريط العلوي بقليل ويتلاشى هناك، بدلاً من أن ينتهي بحافة</string>
   <!-- layout.theme.themePatch -->
   <string name="morphe_gradient_loading_screen_title">تفعيل شاشة التحميل المتدرجة</string>
   <string name="morphe_gradient_loading_screen_summary">يعرض خلفية متدرجة على شاشة التحميل بدلًا من لون ثابت</string>

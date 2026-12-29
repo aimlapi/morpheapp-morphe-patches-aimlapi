@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Mức độ các thẻ trong chồng mờ dần vào nền. 0 để tắt</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Làm mờ chồng</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Số lượng thẻ trong chồng được làm mờ. 0 để tắt</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Xem trước thẻ bài viết</string>
+  <string name="morphe_post_card_style_title">Kiểu thẻ bài viết</string>
+  <string name="morphe_post_card_style_summary">Cách các bài viết có hình ảnh, bộ sưu tập hoặc video hiển thị trong bảng tin</string>
+  <string name="morphe_post_card_style_entry_reddit">Mặc định của Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Hiệu ứng mờ dần nhẹ</string>
+  <string name="morphe_post_card_style_entry_match">Khớp màu</string>
+  <string name="morphe_post_card_style_entry_full">Toàn bộ hình ảnh</string>
+  <string name="morphe_post_card_buttons_title">Nút trên thẻ</string>
+  <string name="morphe_post_card_buttons_summary">Hiệu ứng kính cho các nút nổi trên hình ảnh. Hiệu ứng làm mờ mờ và mờ màu các thành phần phía sau trên Android 14 trở lên</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Làm mờ</string>
+  <string name="morphe_post_card_buttons_entry_clear">Xóa</string>
+  <string name="morphe_post_card_buttons_entry_color">Màu</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Ảnh đại diện chất lượng cao</string>
   <string name="morphe_high_quality_avatars_summary">Hiển thị ảnh đại diện của người dùng ở độ phân giải đầy đủ</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Lưu</string>
   <string name="morphe_quick_button_entry_follow">Theo dõi bài viết</string>
   <string name="morphe_quick_button_entry_hide">Ẩn</string>
+  <string name="morphe_quick_buttons_action_failed">Không thể thực hiện hành động này. Hãy thử nút Chia sẻ.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Tắt hộp thoại chụp màn hình</string>
   <string name="morphe_disable_screenshot_popup_summary">Tắt hộp thoại xuất hiện khi chụp màn hình</string>
@@ -829,6 +843,7 @@ Dữ liệu ứng dụng từ phiên bản mới hơn không hoạt động vớ
   <string name="morphe_feed_screen_title">Trang video</string>
   <string name="morphe_feed_screen_summary">Tab trang chủ, làm mới, bố cục, thẻ bài viết, kệ và tìm kiếm</string>
   <string name="morphe_feed_section_layout_title">Bố cục</string>
+  <string name="morphe_feed_section_post_card_style_title">Kiểu thẻ bài đăng</string>
   <string name="morphe_feed_section_post_card_title">Thẻ bài viết</string>
   <string name="morphe_feed_section_refresh_title">Làm mới và cuộn</string>
   <string name="morphe_feed_section_search_title">Tìm kiếm</string>

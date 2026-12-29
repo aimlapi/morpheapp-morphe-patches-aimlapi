@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">\'Сізге ұнауы мүмкін\' бөлімін жасыру</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">\"Жүктемелеріңіз\" сөресін жасыру</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Аудио / Видео ауыстырып қосу түймесін жасыру</string>
+  <string name="morphe_music_hide_player_arrows_title">Плеер көрсеткіштерін жасыру</string>
+  <string name="morphe_music_hide_player_arrows_summary">Жинау түймесінің көрсеткіштерін, ән атауын және тікелей мәтіндерді жасырады. Оларды басу әлі де жұмыс істейді</string>
   <string name="morphe_music_hide_repeat_button_title">Қайталау түймесін жасыру</string>
   <string name="morphe_music_hide_shuffle_button_title">Араластыру түймесін жасыру</string>
   <string name="morphe_music_hide_comments_context_title">Контекстік хабарламаны жасыру</string>

@@ -212,6 +212,8 @@ Eksportermappe: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Skjul afsnittet \'Du kan måske også lide\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Skjul hylden \"Dine downloads\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Skjul lyd/video-skift</string>
+  <string name="morphe_music_hide_player_arrows_title">Skjul afspillerpile</string>
+  <string name="morphe_music_hide_player_arrows_summary">Skjuler pilene på sammenklapningsknappen, sangtitlen og de live-sangtekster. Det fungerer stadig at trykke på dem</string>
   <string name="morphe_music_hide_repeat_button_title">Skjul gentagelsesknap</string>
   <string name="morphe_music_hide_shuffle_button_title">Skjul blandingsknap</string>
   <string name="morphe_music_hide_comments_context_title">Skjul kontekstmeddelelse</string>

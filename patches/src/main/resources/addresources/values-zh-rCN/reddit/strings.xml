@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">堆栈中的卡片在多大程度上淡入背景。0 为关闭</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">堆叠模糊</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">堆叠中卡片的模糊程度。0 为关闭</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">帖子卡片预览</string>
+  <string name="morphe_post_card_style_title">帖子卡片样式</string>
+  <string name="morphe_post_card_style_summary">带有图片、图集或视频的帖子在 feed 中的显示效果</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit 默认</string>
+  <string name="morphe_post_card_style_entry_fade">柔和渐隐</string>
+  <string name="morphe_post_card_style_entry_match">颜色匹配</string>
+  <string name="morphe_post_card_style_entry_full">全图</string>
+  <string name="morphe_post_card_buttons_title">卡片按钮</string>
+  <string name="morphe_post_card_buttons_summary">用于图片上方浮动按钮的玻璃效果。在 Android 14 及更高版本上，可对背后的内容进行磨砂和颜色模糊处理</string>
+  <string name="morphe_post_card_buttons_entry_frosted">磨砂</string>
+  <string name="morphe_post_card_buttons_entry_clear">清除</string>
+  <string name="morphe_post_card_buttons_entry_color">颜色</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">高质量头像</string>
   <string name="morphe_high_quality_avatars_summary">以全分辨率显示用户头像</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">保存</string>
   <string name="morphe_quick_button_entry_follow">关注帖子</string>
   <string name="morphe_quick_button_entry_hide">隐藏</string>
+  <string name="morphe_quick_buttons_action_failed">无法执行此操作。请尝试使用“分享”按钮。</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">禁用截图弹窗</string>
   <string name="morphe_disable_screenshot_popup_summary">禁用在截屏时出现的弹窗</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">订阅源</string>
   <string name="morphe_feed_screen_summary">首页标签页、刷新、布局、帖子卡片、货架与搜索</string>
   <string name="morphe_feed_section_layout_title">布局</string>
+  <string name="morphe_feed_section_post_card_style_title">帖子卡片样式</string>
   <string name="morphe_feed_section_post_card_title">帖子卡片</string>
   <string name="morphe_feed_section_refresh_title">刷新和滚动</string>
   <string name="morphe_feed_section_search_title">搜索</string>

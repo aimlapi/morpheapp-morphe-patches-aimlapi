@@ -212,6 +212,8 @@ Priečinok na export: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Skryť sekciu „Môže sa vám páčiť“</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Skryť poličku \"Vaše sťahovanie\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Skryť prepínač zvuku/videa</string>
+  <string name="morphe_music_hide_player_arrows_title">Skryť šípky prehrávača</string>
+  <string name="morphe_music_hide_player_arrows_summary">Skryje šípky tlačidla z minimized view, názov skladby a live text. Klepnutie na ne zostáva funkčné</string>
   <string name="morphe_music_hide_repeat_button_title">Skryť tlačidlo Opakovať</string>
   <string name="morphe_music_hide_shuffle_button_title">Skryť tlačidlo Náhodné prehrávanie</string>
   <string name="morphe_music_hide_comments_context_title">Skryť kontextovú správu</string>

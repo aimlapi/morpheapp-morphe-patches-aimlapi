@@ -848,7 +848,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_player_control_buttons_title">Γυάλινο φόντο κουμπιών ελέγχου αναπαραγωγής</string>
   <string name="morphe_glass_player_control_buttons_summary">Σχεδιάζει το φόντο των ελεγών αναπαραγωγής ως θολό γυαλί. Επιλέξτε παρακάτω πού να χρησιμοποιηθεί. Απαιτείται Android 12 ή μεταγενέστερη έκδοση</string>
   <string name="morphe_glass_player_controls_player_buttons_title">Κουμπιά αναπαραγωγής</string>
-  <string name="morphe_glass_player_controls_player_buttons_summary">Σχεδιάζει τα κουμπιά αναπαραγωγής και τον χρόνο του βίντεο ως γυαλί</string>
+  <string name="morphe_glass_player_controls_player_buttons_summary">Σχεδιάζει τα κουμπιά του παίκτη, τον χρόνο του βίντεο και τα κείμενα των μικρογραφιών της μπάρας αναζήτησης ως γυαλί</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_title">Κουμπιά ελαχιστοποιημένου παίκτη</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_summary">Σχεδιάζει τα κουμπιά του μινιμάλ miniplayer ως γυαλί και επιτρέπει το υγρό γυαλί για τα κουμπιά όλων των miniplayers</string>
   <string name="morphe_glass_player_controls_quick_actions_title">Γρήγορες ενέργειες πλήρους οθόνης</string>
@@ -883,6 +883,12 @@ Second \"item\" text"</string>
   <string name="morphe_auto_captions_style_entry_4">Εμφάνιση όταν είναι σε σίγαση</string>
   <string name="morphe_caption_known_audio_languages_title">Γνωστές γλώσσες</string>
   <string name="morphe_caption_known_audio_languages_summary">Απόκρυψη αυτόματων υπότιτλων για γλώσσες που κατανοείτε</string>
+  <string name="morphe_caption_channel_memory_title">Να θυμάται τους υπότιτλους ανά κανάλι</string>
+  <string name="morphe_caption_channel_memory_summary">Θυμάται την επιλογή σας για την ενεργοποίηση ή απενεργοποίηση των χειροκίνητων υπότιτλων για κάθε κανάλι σε κανονικά βίντεο. Τα κανάλια χωρίς αποθηκευμένη επιλογή χρησιμοποιούν τη স্বয়ংματη ρύθμισή τους.</string>
+  <string name="morphe_caption_channel_memory_reset_title">Επαναφορά επιλογών υπότιτλων καναλιών</string>
+  <string name="morphe_caption_channel_memory_reset_summary">Ξεχάστε τις αποθηκευμένες επιλογές υπότιτλων για το τρέχον κανάλι ή για όλα τα κανάλια</string>
+  <string name="morphe_caption_channel_memory_reset_message">Να ξεχαστεί η αποθηκευμένη επιλογή υπότιτλων για το τρέχον κανάλι ώστε να ακολουθεί ξανά τις αυτόματες ρυθμίσεις, ή να ξεχαστούν οι επιλογές για όλα τα κανάλια;</string>
+  <string name="morphe_caption_channel_memory_current_channel">Τρέχον κανάλι</string>
   <string name="morphe_caption_regular_videos">Κανονικά βίντεο</string>
   <string name="morphe_shorts_auto_captions_style_entry_inherit">Το ίδιο με τα κανονικά βίντεο</string>
   <string name="morphe_caption_link_shorts">Χρήση της ίδιας ρύθμισης για τα Shorts</string>
@@ -930,9 +936,6 @@ Second \"item\" text"</string>
   <string name="morphe_community_captions_error">Δεν ήταν δυνατή η φόρτωση των υπότιτλων της κοινότητας. Οι τρέχοντες υπότιτλοι θα διατηρηθούν</string>
   <string name="morphe_community_captions_ready">Ορίστηκαν υπότιτλοι κοινότητας για αυτό το βίντεο</string>
   <string name="morphe_captions_about_automatic_visibility_title">Αυτόματη ορατότητα</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"Οι προεπιλεγμένες ρυθμίσεις ακολουθούν το YouTube. Για να επιλέξετε διαφορετική λειτουργία για τα Shorts, ανοίξτε τις Αυτόματες υπότιτλους και απενεργοποιήστε την επιλογή \"Χρήση της ίδιας ρύθμισης για τα Shorts\". Επιλέξτε μια λειτουργία σε κάθε καρτέλα και στη συνέχεια нажмите Αποθήκευση.
-
-Το κουμπί CC αλλάζει την ορατότητα για το τρέχον βίντεο. Το επόμενο βίντεο χρησιμοποιεί την αυτόματη ρύθμισή του."</string>
   <string name="morphe_captions_about_languages_title">Προτιμήσεις γλώσσας</string>
   <string name="morphe_captions_about_languages_summary">"Διατάξτε τις Προτιμώμενες γλώσσες κατά σειρά προτεραιότητας. Χρησιμοποιείται η πρώτη διαθέσιμη επιλογή. Η γλώσσα της εφαρμογής ακολουθεί την τρέχουσα γλώσσα της εφαρμογής σας. Η γλώσσα του αρχικού βίντεο ακολουθεί το βίντεο και όχι μια σταθερή γλώσσα.
 
@@ -940,11 +943,6 @@ Second \"item\" text"</string>
 
 Χρησιμοποιήστε το μενού Αυτόματη μετάφραση για να διατάξετε τα αγαπημένα σας και να επιλέξετε εάν θα εμφανίζονται πρόσφατες ή πρόσθετες γλώσσες. Αποθηκεύστε τις αλλαγές γλώσσας πριν αποχωρήσετε."</string>
   <string name="morphe_captions_about_bilingual_title">Διγλώσσοι υπότιτλοι</string>
-  <string name="morphe_captions_about_bilingual_summary">"Επιλέξτε μια Δευτερεύουσα γλώσσα. Εάν οι Διγλωσσικοί υπότιτλοι είναι ήδη ενεργοποιημένοι στο μενού του παίκτη, αυτό μπορεί να ενεργοποιήσει τη μετάφραση μετά την επανεκκίνηση.
-
-Οι ανεβασμένοι κοινοί υπότιτλοι διατηρούν τον συγχρονισμό και τα στυλ τους. Εάν ένας κοινοί υπότιτλοι δεν είναι διαθέσιμος ή φορτώνει αργά, οποιαδήποτε γλώσσα μπορεί να μεταφραστεί από την Google ή τη Microsoft. Αυτό στέλνει το κείμενο των υπότιτλων στην υπηρεσία.
-
-Τα μηνύματα κατάστασης σας ενημερώνουν όταν η δεύτερη γλώσσα προετοιμάζεται ή δεν είναι διαθέσιμη"</string>
   <string name="morphe_captions_about_stable_title">Σταθερά τμήματα υποτίτλων</string>
   <string name="morphe_captions_about_stable_summary">"Ενεργοποιήστε τα σταθερά τμήματα υπότιτλων για να διαβάζετε τους υποστηριζόμενους αυτόματους υπότιτλους σε πλήρη τμήματα αντί για συχνά μεταβαλλόμενα αποσπάσματα. Τα τμήματα ακολουθούν τον αρχικό χρονισμό των υπότιτλων, ακόμη και μετά από αναζήτηση.
 
@@ -1890,7 +1888,7 @@ Second \"item\" text"</string>
   <string name="morphe_liquid_glass_menus_title">Μενού και αναδυόμενα παράθυρα</string>
   <string name="morphe_liquid_glass_miniplayer_summary">Εφαρμόζει υγρό γυαλί στον μινιπαίκτη με μινιμαλιστικό γυαλί</string>
   <string name="morphe_liquid_glass_navigation_bar_summary">Εφαρμόζει υγρό γυαλί στη γραμμή πλοήγησης από γυαλί</string>
-  <string name="morphe_liquid_glass_player_buttons_summary">Εφαρμόζει υγρό γυαλί στα κουμπιά του παίκτη και στον χρόνο του βίντεο</string>
+  <string name="morphe_liquid_glass_player_buttons_summary">Εφαρμόζει υγρό γυαλί στα κουμπιά του παίκτη, στον χρόνο του βίντεο και στα κείμενα των μικρογραφιών της μπάρας αναζήτησης</string>
   <string name="morphe_liquid_glass_miniplayer_buttons_summary">Εφαρμόζει υγρό γυαλί στα κουμπιά του ελαχιστοποιημένου παίκτη</string>
   <string name="morphe_liquid_glass_quick_actions_summary">Εφαρμόζει υγρό γυαλί στις γρήγορες ενέργειες πλήρους οθόνης</string>
   <string name="morphe_liquid_glass_skip_buttons_summary">Εφαρμόζει υγρό γυαλί στα κουμπιά παράλειψης του SponsorBlock</string>
@@ -2074,8 +2072,12 @@ Second \"item\" text"</string>
   <string name="morphe_fullscreen_video_alignment_entry_top">Πάνω</string>
   <string name="morphe_fullscreen_video_alignment_entry_center">Κέντρο</string>
   <string name="morphe_fullscreen_video_alignment_entry_bottom">Κάτω</string>
+  <string name="morphe_fullscreen_video_alignment_entry_automatic">Αυτόματο (αποφυγή κάμερας)</string>
+  <string name="morphe_fullscreen_video_alignment_offset_title">Προαιρετική απόκλιση 16:9</string>
+  <string name="morphe_fullscreen_video_alignment_offset_summary">Αφήστε το στο 0 εκτός αν η κάμερα καλύπτει ακόμα το βίντεο. Μετακινεί τα βίντεο 16:9 κατά αυτό το πλήθος εικονοστοιχείων σε οριζόντια προβολή, και τα βίντεο με άλλους λόγους αναλογίας αντίστοιχα. Χρησιμοποιήστε έναν αρνητικό αριθμό για να τα μετακινήσετε προς την αντίθετη κατεύθυνση. Δεν έχει αποτέλεσμα σε οθόνες όπου το Android αναφέρει την εγκοπή της κάμερας</string>
+  <string name="morphe_fullscreen_video_alignment_offset_hint">Εάν η κάμερα καλύπτει το βίντεο, αλλάξτε την \"Προαιρετική απόκλιση 16:9\" στο Βίντεο $\rightarrow$ Εικόνα</string>
   <string name="morphe_fullscreen_video_alignment_button_title">Εμφάνιση κουμπιού ευθυγράμμισης βίντεο</string>
-  <string name="morphe_fullscreen_video_alignment_button_summary">Πατήστε για εναλλαγή μεταξύ Πάνω, Κέντρο και Κάτω σε πλήρη οθόνη</string>
+  <string name="morphe_fullscreen_video_alignment_button_summary">Πατήστε για εναλλαγή μεταξύ Πάνω, Κέντρο, Κάτω και Αυτόματου σε πλήρη οθόνη</string>
   <string name="morphe_fullscreen_video_scale_title">Κλίμακα βίντεο πλήρους οθόνης</string>
   <string name="morphe_fullscreen_video_scale_ai_hint">Ζουμ ή τοποθέτηση για την αφαίρεση των μαύρων μπάρα και το γέμισμα ολόκληρης της οθόνης</string>
   <string name="morphe_fullscreen_video_scale_entry_default">Προεπιλογή</string>
@@ -2244,6 +2246,12 @@ Second \"item\" text"</string>
   <string name="morphe_hide_status_bar_mode_entry_always">Πάντα</string>
   <string name="morphe_hide_status_bar_avoid_cutout_title">Διατήρηση παίκτη κάτω από την ει cuts της οθόνης</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">Μετακινεί τον πρόγραμμα αναπαραγωγής κατακόρυφου βίντεο κάτω από την ει cuts της οθόνης όταν η γραμμή κατάστασης είναι κρυμμένη, αφήνοντας μια κενή γραμμή στο πάνω μέρος. Απενεργοποιήστε το για να επιτρέψετε στο βίντεο να γεμίσει την οθόνη πίσω από την ει cuts</string>
+  <!-- layout.topbar.glassTopBarPatch -->
+  <string name="morphe_top_bar_glass_title">Γυάλινη επάνω γραμμή</string>
+  <string name="morphe_top_bar_glass_summary">Στην Αρχική, τα βίντεο κυλίσουν πίσω από την επάνω γραμμή και τη γραμμή κατάστασης και εμφανίζονται θολά μέσα από αυτές σαν γυαλί. Απαιτείται Android 12 ή μεταγενέστερη έκδοση</string>
+  <string name="morphe_top_bar_glass_opacity_summary">Ρυθμίστε το επίπεδο διαφάνειας της γυάλινης επάνω γραμμής (0 είναι διαφανές, 100 είναι αδιαφανές)</string>
+  <string name="morphe_top_bar_glass_fade_title">Σταδιακή εξαφάνιση γυάλινης επάνω γραμμής</string>
+  <string name="morphe_top_bar_glass_fade_summary">Το γυαλί τοποθετείται λίγο κάτω από τη górγια γραμμή και σβήνει εκεί, αντί να τελειώνει με μια ακμή</string>
   <!-- layout.theme.themePatch -->
   <string name="morphe_gradient_loading_screen_title">Ενεργοποίηση διαβάθμισης οθόνης φόρτωσης</string>
   <string name="morphe_gradient_loading_screen_summary">Εμφανίζει ένα διαβαθμισμένο φόντο στην οθόνη φόρτωσης αντί για ένα συμπαγές χρώμα</string>

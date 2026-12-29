@@ -132,7 +132,7 @@ Second \"item\" text"</string>
   <string name="morphe_settings_about_links_donate">Пожертвовать</string>
   <string name="morphe_settings_about_links_translations">Переводы</string>
   <string name="morphe_settings_about_links_dev_header_up_to_date">В актуальном состоянии</string>
-  <string name="morphe_settings_about_contributors">Контрибьюторы</string>
+  <string name="morphe_settings_about_contributors">Участники</string>
   <!-- Periods the contributors are listed for, picked from a menu in the header -->
   <string name="morphe_settings_about_contributors_all_time">За все время</string>
   <string name="morphe_settings_about_contributors_6_months">6 месяцев</string>

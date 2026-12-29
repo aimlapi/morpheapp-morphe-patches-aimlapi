@@ -848,7 +848,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_player_control_buttons_title">ພື້ນຫຼັງຂອງຕົວຄວບຄຸມເຄື່ອງຫຼິ້ນແບບແກ້ວ</string>
   <string name="morphe_glass_player_control_buttons_summary">ແຕ້ມພື້ນຫຼັງຂອງການຄວບຄຸມຜູ້ຫຼິ້ນໃຫ້ເປັນແກ້ວຝ້າ. ເລືອກບ່ອນທີ່ຈະໃຊ້ງານຢູ່ລຸ່ມນີ້. ຮຽກຮ້ອງ Android 12 ຫຼື ຫຼັງຈາກນັ້ນ</string>
   <string name="morphe_glass_player_controls_player_buttons_title">ປຸ່ມຜູ້ຫຼິ້ນ</string>
-  <string name="morphe_glass_player_controls_player_buttons_summary">ແຕ້ມປຸ່ມຜູ້ຫຼິ້ນ ແລະ ເວລາຂອງວິດີໂອໃຫ້ເປັນແກ້ວ</string>
+  <string name="morphe_glass_player_controls_player_buttons_summary">ແຕ້ມປຸ່ມຂອງຜູ້ຫຼິ້ນ, ເວລາຂອງວິດີໂອ ແລະ ຂໍ້ຄວາມຂອງຮູບຕົວຢ່າງ seekbar ໃຫ້ເປັນແບບແກ້ວ</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_title">ປຸ່ມ miniplayer</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_summary">ແຕ້ມປຸ່ມຂອງ miniplayer ແບບລຽບງ່າຍໃຫ້ເປັນແກ້ວ, ແລະ ອະນຸຍາດໃຫ້ໃຊ້ແກ້ວແບບຂອງແຫຼວສຳລັບປຸ່ມຂອງ miniplayer ທັງໝົດ</string>
   <string name="morphe_glass_player_controls_quick_actions_title">ການດຳເນີນການດ່ວນແບບເຕັມຈໍ</string>
@@ -883,6 +883,16 @@ Second \"item\" text"</string>
   <string name="morphe_auto_captions_style_entry_4">ສະແດງເມື່ອປິດສຽງ</string>
   <string name="morphe_caption_known_audio_languages_title">ພາສາທີ່ຮູ້ຈັກ</string>
   <string name="morphe_caption_known_audio_languages_summary">ເຊື່ອງຄຳບັນຍາຍອັດຕະໂນມັດສຳລັບພາສາທີ່ທ່ານເຂົ້າໃຈ</string>
+  <string name="morphe_caption_channel_memory_title">ຈົດຈຳຄຳບັນຍາຍຕາມຊ່ອງ</string>
+  <string name="morphe_caption_channel_memory_summary">ຈົດຈຳທາງເລືອກການເປີດ ຫຼື ປິດຄຳບັນຍາຍດ້ວຍຕົນເອງຂອງທ່ານສຳລັບແຕ່ລະຊ່ອງໃນວິດີໂອທົ່ວໄປ. ຊ່ອງທີ່ບໍ່ມີທາງເລືອກທີ່ບັນທຶກໄວ້ຈະໃຊ້ການຕັ້ງຄ່າອັດຕະໂນມັດຂອງພວກມັນ.</string>
+  <string name="morphe_caption_channel_memory_reset_title">ຣີເຊັດທາງເລືອກຄຳບັນຍາຍຂອງຊ່ອງ</string>
+  <string name="morphe_caption_channel_memory_reset_summary">ລຶບທາງເລືອກຄຳບັນຍາຍທີ່ບັນທຶກໄວ້ສຳລັບຊ່ອງປັດຈຸບັນ ຫຼື ທຸກຊ່ອງ</string>
+  <string name="morphe_caption_channel_memory_reset_message">ລຶບທາງເລືອກຄຳບັນຍາຍທີ່ບັນທຶກໄວ້ສຳລັບຊ່ອງປັດຈຸບັນ ເພື່ອໃຫ້ມັນກັບໄປໃຊ້ການຕັ້ງຄ່າອັດຕະໂນມັດອີກຄັ້ງ, ຫຼື ລຶບທາງເລືອກສຳລັບທຸກຊ່ອງ?</string>
+  <string name="morphe_caption_channel_memory_current_channel">ຊ່ອງປັດຈຸບັນ</string>
+  <string name="morphe_caption_channel_memory_all_channels">ທຸກຊ່ອງ</string>
+  <string name="morphe_caption_channel_memory_reset_current_done">ລ້າງຕົວເລືອກຄຳບັນຍາຍຂອງຊ່ອງປັດຈຸບັນແລ້ວ</string>
+  <string name="morphe_caption_channel_memory_reset_empty">ບໍ່ມີການບັນທຶກຕົວເລືອກຄຳບັນຍາຍຂອງຊ່ອງ</string>
+  <string name="morphe_caption_channel_memory_reset_done">ລ້າງຕົວເລືອກຄຳບັນຍາຍຂອງຊ່ອງແລ້ວ</string>
   <string name="morphe_caption_regular_videos">ວິດີໂອທົ່ວໄປ</string>
   <string name="morphe_shorts_auto_captions_style_entry_inherit">ຄືກັນກັບວິດີໂອປົກກະຕິ</string>
   <string name="morphe_caption_link_shorts">ໃຊ້ການຕັ້ງຄ່າດຽວກັນສຳລັບ Shorts</string>
@@ -930,9 +940,9 @@ Second \"item\" text"</string>
   <string name="morphe_community_captions_error">ບໍ່ສາມາດໂຫຼດຄຳບັນຍາຍຊຸມຊົນໄດ້. ຄຳບັນຍາຍປັດຈຸບັນຈະຖືກຮັກສາໄວ້</string>
   <string name="morphe_community_captions_ready">ຕັ້ງຄ່າຄຳບັນຍາກຳກັບຈາກຊຸມຊົນສຳລັບວິດີໂອນີ້ແລ້ວ</string>
   <string name="morphe_captions_about_automatic_visibility_title">ການເບິ່ງເຫັນແບບອັດຕະໂນມັດ</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"ຄ່າເລີ່ມຕົ້ນຈະປະຕິບັດຕາມ YouTube. ເພື່ອເລືອກໂໝດທີ່ແຕກຕ່າງສຳລັບ Shorts, ໃຫ້ເປີດ ຄຳບັນຍາງອັດຕະໂນມັດ ແລະ ປິດ \"ໃຊ້ການຕັ້ງຄ່າດຽວກັນສຳລັບ Shorts\". ເລືອກໂໝດໃນແຕ່ລະແຖບ, ຈາກນັ້ນແຕະ ບັນທຶກ.
+  <string name="morphe_captions_about_automatic_visibility_summary">"ຄ່າເລີ່ມຕົ້ນຈະເປັນໄປຕາມ YouTube. ເພື່ອເລືອກໂໝດທີ່ແຕກຕ່າງສຳລັບ Shorts, ໃຫ້ເປີດ ຄຳບັນຍາຍອັດຕະໂນມັດ ແລະ ປິດ \"ໃຊ້ການຕັ້ງຄ່າດຽວກັນສຳລັບ Shorts\". ເລືອກໂໝດໃນແຕ່ລະແທັບ, ຈາກນັ້ນແຕະ ບັນທຶກ.
 
-ປຸ່ມ CC ຈະປ່ຽນການເບິ່ງເຫັນສຳລັບວິດີໂອປັດຈຸບັນ. ວິດີໂອຖັດໄປຈະໃຊ້ການຕັ້ງຄ່າອັດຕະໂນມັດຂອງມັນ."</string>
+ປຸ່ມ CC ຈະປ່ຽນການເບິ່ງເຫັນສຳລັບວິດີໂອປັດຈຸບັນ. ເມື່ອເປີດ ຈົດຈຳຄຳບັນຍາຍຕາມຊ່ອງ, ຕົວເລືອກວິດີໂອທົ່ວໄປຈະຖືກບັນທຶກໄວ້ສຳລັບຊ່ອງນັ້ນ ແລະ ຈະທັບການຕັ້ງຄ່າອັດຕະໂນມັດຂອງມັນ. ຊ່ອງທີ່ບໍ່ມີການບັນທຶກຕົວເລືອກຈະໃຊ້ການຕັ້ງຄ່າອັດຕະໂນມັດຂອງພວກເຂົາ. ການປ່ຽນໂໝດວິດີໂອທົ່ວໄປ ຫຼື ການໃຊ້ ລ້າງຕົວເລືອກຄຳບັນຍາຍຂອງຊ່ອງ ຈະລ້າງຕົວເລືອກຂອງຊ່ອງທີ່ບັນທຶກໄວ້."</string>
   <string name="morphe_captions_about_languages_title">ການຕັ້ງຄ່າພາສາທີ່ມັກ</string>
   <string name="morphe_captions_about_languages_summary">"ຈັດລຽງພາສາທີ່ມັກຕາມລຳດັບຄວາມສຳຄັນ. ຕົວເລືອກທຳອິດທີ່ມີຈະຖືກນຳໃຊ້. ພາສາຂອງແອັບຈະເປັນໄປຕາມພາສາຂອງແອັບໃນປັດຈຸບັນ; ພາສາວິດີໂອຕົ້ນສະບັບຈະເປັນໄປຕາມວິດີໂອ ແທນທີ່ຈະເປັນພາສາທີ່ກຳນົດໄວ້.
 
@@ -940,11 +950,13 @@ Second \"item\" text"</string>
 
 ໃຊ້ເມນູແປອັດຕະໂນມັດເພື່ອຈັດລຽງລາຍການທີ່ມັກ ແລະ ເລືອກວ່າຈະໃຫ້ພາສາທີ່ໃຊ້ຫຼ້າສຸດ ຫຼື ພາສາເພີ່ມເຕີມປາກົດຂຶ້ນຫຼືບໍ່. ບັນທຶກການປ່ຽນແປງພາສາຂອງທ່ານກ່ອນອອກ."</string>
   <string name="morphe_captions_about_bilingual_title">ຄຳບັນຍາຍສອງພາສາ</string>
-  <string name="morphe_captions_about_bilingual_summary">"ເລືອກພາສາມີຊ່ວຍ. ຖ້າຄໍາບັນຍາຍສອງພາສາມີການເປີດໃຊ້ງານແລ້ວໃນເມນູຂອງເຄື່ອງຫຼິ້ນ, ສິ່ງນີ້ສາມາດເປີດໃຊ້ການແປຫຼັງຈາກເລີ່ມຕົ້ນໃໝ່.
+  <string name="morphe_captions_about_bilingual_summary">"ເລືອກພາສາສຳຮອງ. ຖ້າຄຳບັນຍາງສອງພາສາຖືກເປີດໄວ້ແລ້ວໃນເມນູຂອງເຄື່ອງຫຼິ້ນ, ສິ່ງນີ້ສາມາດເປີດໃຊ້ການແປຫຼັງຈາກເລີ່ມຕົ້ນໃໝ່.
 
-ແທຣັກທີ່ອັບໂຫຼດຈະຮັກສາເວລາ ແລະ ຮູບແບບຂອງພວກມັນໄວ້. ຖ້າແທຣັກບໍ່ມີໃຫ້ໃຊ້ງານ ຫຼື ໂຫຼດຊ້າ, ພາສາໃດໜຶ່ງອາດຈະຖືກແປໂດຍ Google ຫຼື Microsoft. ສິ່ງນີ້ຈະສົ່ງຂໍ້ຄວາມຄໍາບັນຍາຍໄປຍັງບໍລິການດັ່ງກ່າວ.
+ແທຣັກທີ່ອັບໂຫຼດຈະຮັກສາເວລາ ແລະ ຮູບແບບຂອງພວກມັນໄວ້. ຖ້າແທຣັກບໍ່ມີໃຫ້ໃຊ້ງານ ຫຼື ໂຫຼດຊ້າ, ພາສາໃດໜຶ່ງອາດຈະຖືກແປໂດຍ Google ຫຼື Microsoft. ສິ່ງນີ້ຈະສົ່ງຂໍ້ຄວາມຄຳບັນຍາໄປຍັງບໍລິການດັ່ງກ່າວ.
 
-ຂໍ້ຄວາມສະຖານະຈະແຈ້ງໃຫ້ທ່ານຊາບເມື່ອພາສາທີສອງກໍາລັງຖືກກຽມ ຫຼື ບໍ່ມີໃຫ້ໃຊ້ງານ"</string>
+ເມື່ອເປີດ Remember bilingual captions by channel ໄວ້, ການປ່ຽນຄຳບັນຍາງສອງພາສາໃນເມນູຂອງເຄື່ອງຫຼິ້ນຈະຖືກບັນທຶກໄວ້ສະເພາະຊ່ອງນັ້ນ ໂດຍບໍ່ປ່ຽນຄ່າເລີ່ມຕົ້ນສຳລັບຊ່ອງອື່ນໆ. ຊ່ອງທີ່ບໍ່ມີການບັນທຶກທາງເລືອກໄວ້ຈະໃຊ້ຄ່າເລີ່ມຕົ້ນ.
+
+ຂໍ້ຄວາມສະຖານະຈະແຈ້ງໃຫ້ທ່ານຊາບເມື່ອພາສາທີສອງກຳລັງຖືກກຽມ ຫຼື ບໍ່ມີໃຫ້ໃຊ້ງານ"</string>
   <string name="morphe_captions_about_stable_title">ບລັອກຄຳບັນຍາຍທີ່ຄົງທີ່</string>
   <string name="morphe_captions_about_stable_summary">"ເປີດໃຊ້ບລັອກຄຳບັນຍາຍທີ່ຄົງທີ່ ເພື່ອອ່ານຄຳບັນຍາຍອັດຕະໂນມັດທີ່ຮອງຮັບໃນຮູບແບບບລັອກທີ່ສົມບູນ ແທນທີ່ຈະເປັນຊິ້ນສ່ວນທີ່ປ່ຽນແປງເລື້ອຍໆ. ບລັອກຈະເປັນໄປຕາມເວລາຂອງຄຳບັນຍາຍຕົ້ນສະບັບ, ລວມທັງຫຼັງຈາກການເລື່ອນຫາ.
 
@@ -1137,6 +1149,14 @@ Second \"item\" text"</string>
   <string name="morphe_dual_captions_enabled_title">ຄຳບັນຍາຍສອງພາສາ</string>
   <string name="morphe_secondary_caption_language_title">ພາສາສຳຮອງ</string>
   <string name="morphe_secondary_caption_language_summary">ການເລືອກພາສาสາມາດເປີດໃຊ້ການແປໄດ້ ຖ້າເປີດຄຳບັນຍາຍສອງພາສາໄວ້. ແທຣັກທີ່ອັບໂຫຼດຈະຮັກສາເວລາ ແລະ ຮູບແບບຂອງພວກມັນໄວ້. ສຳລັບການແປຈາກຜູ້ໃຫ້ບໍລິການ, ຂໍ້ຄວາມຄຳບັນຍາຍຈະຖືກສົ່ງໄປຍັງ Google ຫຼື Microsoft</string>
+  <string name="morphe_bilingual_caption_channel_memory_title">ຈື່ຄຳບັນຍາງສອງພາສາຕາມຊ່ອງ</string>
+  <string name="morphe_bilingual_caption_channel_memory_summary">ຈື່ການປ່ຽນຄຳບັນຍາງສອງພາສຳລັບແຕ່ລະຊ່ອງໃນວິດີໂອທົ່ວໄປ. ຊ່ອງທີ່ບໍ່ມີການບັນທຶກທາງເລືອກໄວ້, ແລະ Shorts, ຈະໃຊ້ການປ່ຽນຄ່າເລີ່ມຕົ້ນ.</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_title">ລ້າງທາງເລືອກສອງພາສາຂອງຊ່ອງ</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_summary">ລຶບທາງເລືອກຄຳບັນຍາງສອງພາສາທີ່ບັນທຶກໄວ້ສຳລັບຊ່ອງປັດຈຸບັນ ຫຼື ທຸກຊ່ອງ</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_message">ລຶບການເລືອກຄຳບັນຍາຍສອງພາສາທີ່ບັນທຶກໄວ້ສຳລັບຊ່ອງປັດຈຸບັນ ເພື່ອໃຫ້ມັນກັບໄປໃຊ້ການປ່ຽນແປງຕາມຄ່າເລີ່ມຕົ້ນອີກຄັ້ງ, ຫຼື ລຶບການເລືອກສຳລັບທຸກຊ່ອງ?</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_current_done">ລຶບການເລືອກສອງພາສາກັບຊ່ອງປັດຈຸບັນແລ້ວ</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_empty">ບໍ່ມີການບັນທຶກການເລືອກສອງພາສາກັບຊ່ອງໃດໆ</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_done">ລຶບການເລືອກສອງພາສາກັບຊ່ອງທັງໝົດແລ້ວ</string>
   <string name="morphe_stable_caption_blocks_title">ບລັອກຄຳບັນຍາຍທີ່ຄົງທີ່</string>
   <string name="morphe_stable_caption_blocks_ai_hint">ຈັດກຸ່ມຄຳບັນຍາຍທີ່ສ້າງຂຶ້ນໂດຍອັດຕະໂນມັດໃຫ້ເປັນບລັອກ ເພື່ອຫຼຸດຜ່ອນການປ່ຽນແປງແບບຄຳຕໍ່ຄຳ</string>
   <string name="morphe_stable_caption_blocks_summary">ສະແດງຄຳບັນຍາຍອັດຕະໂນມັດເປັນບລັອກ ເມື່ອເວລາ ແລະ ພື້ນທີ່ອະນຸຍາດ</string>
@@ -1890,7 +1910,7 @@ Second \"item\" text"</string>
   <string name="morphe_liquid_glass_menus_title">ເມນູ ແລະ ປັອບອັບ</string>
   <string name="morphe_liquid_glass_miniplayer_summary">ນຳໃຊ້ liquid glass ໃສ່ເຄື່ອງຫຼິ້ນເພງຂະໜາດນ້ອຍແບບ minimal glass</string>
   <string name="morphe_liquid_glass_navigation_bar_summary">ນຳໃຊ້ liquid glass ໃສ່ແຖບນຳທາງແບບ glass</string>
-  <string name="morphe_liquid_glass_player_buttons_summary">ນຳໃຊ້ແກ້ວຂອງແຫຼວໃສ່ປຸ່ມຂອງເຄື່ອງຫຼິ້ນ ແລະ ເວລາຂອງວິດີໂອ</string>
+  <string name="morphe_liquid_glass_player_buttons_summary">ນຳໃຊ້ແກ້ວຂອງແຫຼວໃສ່ປຸ່ມຂອງຜູ້ຫຼິ້ນ, ເວລາຂອງວິດີໂອ ແລະ ຂໍ້ຄວາມຂອງຮູບຕົວຢ່າງ seekbar</string>
   <string name="morphe_liquid_glass_miniplayer_buttons_summary">ນຳໃຊ້ແກ້ວຂອງແຫຼວໃສ່ປຸ່ມຂອງເຄື່ອງຫຼິ້ນຂະໜາດນ້ອຍ</string>
   <string name="morphe_liquid_glass_quick_actions_summary">ນຳໃຊ້ແກ້ວຂອງແຫຼວໃສ່ການດຳເນີນການດ່ວນແບບເຕັມຈໍ</string>
   <string name="morphe_liquid_glass_skip_buttons_summary">ນຳໃຊ້ແກ້ວຂອງແຫຼວໃສ່ປຸ່ມຂ້າມຂອງ SponsorBlock</string>
@@ -2074,8 +2094,12 @@ Second \"item\" text"</string>
   <string name="morphe_fullscreen_video_alignment_entry_top">ເທິງ</string>
   <string name="morphe_fullscreen_video_alignment_entry_center">ກາງ</string>
   <string name="morphe_fullscreen_video_alignment_entry_bottom">ລຸ່ມ</string>
+  <string name="morphe_fullscreen_video_alignment_entry_automatic">ອັດຕະໂນມັດ (ຫຼີກລ່ຽງກ້ອງ)</string>
+  <string name="morphe_fullscreen_video_alignment_offset_title">ໄລຍະຫ່າງ 16:9 ເສີມ</string>
+  <string name="morphe_fullscreen_video_alignment_offset_summary">ປ່ອຍໄວ້ທີ່ 0 ນອກຈາກວ່າກ້ອງຍັງບັງວິດີໂອຢູ່. ເຄື່ອນຍ້າຍວິດີໂອ 16:9 ຕາມຈຳນວນພິກເຊລນີ້ໃນແນວນອນ, ແລະ ວິດີໂອທີ່ມີອັດຕາສ່ວນອື່ນໆໃຫ້ສອດຄ່ອງກັນ. ໃຊ້ຕົວເລກລົບເພື່ອເຄື່ອນຍ້າຍພວກມັນໄປໃນທິດທາງກົງກັນຂ້າມ. ບໍ່ມີຜົນຕໍ່ໜ້າຈໍທີ່ Android ແຈ້ງເຕືອນກ່ຽວກັບຊ່ອງກ້ອງ</string>
+  <string name="morphe_fullscreen_video_alignment_offset_hint">ຖ້າກ້ອງບັງວິດີໂອ, ໃຫ້ປ່ຽນ \'ໄລຍະຫ່າງ 16:9 ເສີມ\' ໃນ ວິດີໂອ $\rightarrow$ ຮູບພາບ</string>
   <string name="morphe_fullscreen_video_alignment_button_title">ສະແດງປຸ່ມຈັດຕຳແໜ່ງວິດີໂອ</string>
-  <string name="morphe_fullscreen_video_alignment_button_summary">ແຕະເພື່ອປ່ຽນລະຫວ່າງ ດ້ານເທິງ, ກາງ, ແລະ ດ້ານລຸ່ມ ໃນໂໝດເຕັມຈໍ</string>
+  <string name="morphe_fullscreen_video_alignment_button_summary">ແຕະເພື່ອປ່ຽນ ດ້ານເທິງ, ກາງ, ດ້ານລຸ່ມ, ແລະ ອັດຕະໂນມັດ ໃນໂໝດເຕັມໜ້າຈໍ</string>
   <string name="morphe_fullscreen_video_scale_title">ຂະໜາດວິດີໂອເຕັມຈໍ</string>
   <string name="morphe_fullscreen_video_scale_ai_hint">ຊູມ ຫຼື ຕັດຂອບ ເພື່ອລຶບແຖບສີດໍາ ແລະ ໃຫ້ວິດີໂອເຕັມໜ້າຈໍ</string>
   <string name="morphe_fullscreen_video_scale_entry_default">ຄ່າເລີ່ມຕົ້ນ</string>
@@ -2244,6 +2268,12 @@ Second \"item\" text"</string>
   <string name="morphe_hide_status_bar_mode_entry_always">ສະເໝີ</string>
   <string name="morphe_hide_status_bar_avoid_cutout_title">ໃຫ້ເຄື່ອງຫຼິ້ນວິດີໂອຢູ່ລຸ່ມສ່ວນທີ່ຖືກຕັດຂອງໜ້າຈໍ</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">ຍ້າຍເຄື່ອງຫຼິ້ນວິດີໂອແນວຕັ້ງໃຫ້ຢູ່ລຸ່ມສ່ວນທີ່ຖືກຕັດຂອງໜ້າຈໍ ເມື່ອແຖບສະຖານະຖືກເຊື່ອງໄວ້, ເຊິ່ງຈະເຮັດໃຫ້ມີແຖບວ່າງຢູ່ດ້ານເທິງ. ປິດຟັງຊັນນີ້ເພື່ອໃຫ້ວິດີໂອເຕັມໜ້າຈໍຢູ່ເບື້ອງຫຼັງສ່ວນທີ່ຖືກຕັດ</string>
+  <!-- layout.topbar.glassTopBarPatch -->
+  <string name="morphe_top_bar_glass_title">ແຖບດ້ານເທິງແບບແກ້ວ</string>
+  <string name="morphe_top_bar_glass_summary">ໃນໜ້າຫຼັກ, ວິດີໂອຈະເລື່ອນຢູ່ທາງຫຼັງແຖບດ້ານເທິງ ແລະ ແຖບສະຖານະ, ແລະ ຈະມີລັກສະນະມົວຄືກັບແກ້ວ. ຮຽກຮ້ອງ Android 12 ຫຼື ໃໝ່ກວ່າ</string>
+  <string name="morphe_top_bar_glass_opacity_summary">ປັບລະດັບຄວາມໂປ່ງໃສຂອງແຖບດ້ານເທິງແບບແກ້ວ (0 ແມ່ນໂປ່ງໃສ, 100 ແມ່ນທຶບ)</string>
+  <string name="morphe_top_bar_glass_fade_title">ເຮັດໃຫ້ແຖບດ້ານເທິງແບບແກ້ວຄ່ອຍໆຈາງຫາຍໄປ</string>
+  <string name="morphe_top_bar_glass_fade_summary">ແກ້ວຈະຢູ່ຕໍ່າກວ່າແຖບດ້ານເທິງເລັກນ້ອຍ ແລະ ຄ່ອຍໆຈາງຫາຍໄປ, ແທນທີ່ຈະຈົບດ້ວຍຂອບ</string>
   <!-- layout.theme.themePatch -->
   <string name="morphe_gradient_loading_screen_title">ເປີດໃຊ້ໜ້າຈໍໂຫຼດແບບໄລ່ສີ</string>
   <string name="morphe_gradient_loading_screen_summary">ສະແດງພື້ນຫຼັງແບບໄລ່ສີໃນໜ້າຈໍກຳລັງໂຫລດ ແທນທີ່ຈະເປັນສີດຽວ</string>

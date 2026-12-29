@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Насколько сильно карточки в стопке сливаются с фоном. 0 отключает эту функцию</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Размытие стопки</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Насколько сильно размыты карточки в стопке. 0 отключает этот эффект</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Предпросмотр карточки поста</string>
+  <string name="morphe_post_card_style_title">Стиль карточки поста</string>
+  <string name="morphe_post_card_style_summary">Как выглядят посты с картинкой, галереей или видео в лентах</string>
+  <string name="morphe_post_card_style_entry_reddit">По умолчанию в Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Мягкое затухание</string>
+  <string name="morphe_post_card_style_entry_match">Подбор цвета</string>
+  <string name="morphe_post_card_style_entry_full">Полное изображение</string>
+  <string name="morphe_post_card_buttons_title">Кнопки карточки</string>
+  <string name="morphe_post_card_buttons_summary">Стекло для кнопок, парящих над изображением. Матовое и цветное размытие того, что находится за ними, в Android 14 и более новых версиях</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Матовое</string>
+  <string name="morphe_post_card_buttons_entry_clear">Очистить</string>
+  <string name="morphe_post_card_buttons_entry_color">Цветной</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Высокое качество аватаров</string>
   <string name="morphe_high_quality_avatars_summary">Отображать аватары пользователей в полном разрешении</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Сохранить</string>
   <string name="morphe_quick_button_entry_follow">Отслеживать публикацию</string>
   <string name="morphe_quick_button_entry_hide">Скрыть</string>
+  <string name="morphe_quick_buttons_action_failed">Не удалось выполнить это действие. Попробуйте кнопку «Поделиться».</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Отключить всплывающее окно снимка экрана</string>
   <string name="morphe_disable_screenshot_popup_summary">Отключает всплывающее окно, которое появляется при создании снимка экрана</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">Лента</string>
   <string name="morphe_feed_screen_summary">Вкладки главной ленты, обновление, макет, карточки постов, разделы и поиск</string>
   <string name="morphe_feed_section_layout_title">Макет</string>
+  <string name="morphe_feed_section_post_card_style_title">Стиль карточки поста</string>
   <string name="morphe_feed_section_post_card_title">Карточка поста</string>
   <string name="morphe_feed_section_refresh_title">Обновление и прокрутка</string>
   <string name="morphe_feed_section_search_title">Поиск</string>

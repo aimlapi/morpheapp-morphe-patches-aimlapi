@@ -212,6 +212,8 @@ Vientikansio: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Piilota \"Saattaisit pitää myös\" -osio</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Piilota \"Latauksesi\"-hylly</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Piilota äänen/videon vaihtokytkin</string>
+  <string name="morphe_music_hide_player_arrows_title">Piilota soittimen nuolet</string>
+  <string name="morphe_music_hide_player_arrows_summary">Piilottaa supistuspainikkeen nuolet, kappaleen nimen ja reaaliaikaiset sanoitukset. Niiden napauttaminen toimii silti</string>
   <string name="morphe_music_hide_repeat_button_title">Piilota toistopainike</string>
   <string name="morphe_music_hide_shuffle_button_title">Piilota sekoituspainike</string>
   <string name="morphe_music_hide_comments_context_title">Piilota kontekstiviesti</string>

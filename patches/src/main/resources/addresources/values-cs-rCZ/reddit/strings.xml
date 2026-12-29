@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Jak moc karty v balíčku sloučejí s pozadím. Hodnota 0 funkci vypíná</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Rozostření zásobníku</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Jak moc jsou karty v zásobníku rozostřené. Hodnota 0 funkci vypne</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Náhled karty příspěvku</string>
+  <string name="morphe_post_card_style_title">Styl karty příspěvku</string>
+  <string name="morphe_post_card_style_summary">Jak vypadají příspěvky s obrázkem, galerií nebo videem v feedech</string>
+  <string name="morphe_post_card_style_entry_reddit">Výchozí Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Jemné zmizení</string>
+  <string name="morphe_post_card_style_entry_match">Ladění barev</string>
+  <string name="morphe_post_card_style_entry_full">Celý obrázek</string>
+  <string name="morphe_post_card_buttons_title">Tlačítka karty</string>
+  <string name="morphe_post_card_buttons_summary">Sklo pro tlačítka plovoucí nad obrázkem. Efekt mraženého skla a rozostření barev pozadí v Androidu 14 a novějším</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Mražené</string>
+  <string name="morphe_post_card_buttons_entry_clear">Průhledné</string>
+  <string name="morphe_post_card_buttons_entry_color">Barva</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatary ve vysoké kvalitě</string>
   <string name="morphe_high_quality_avatars_summary">Zobrazuje avatary uživatelů v plném rozlišení</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Uložit</string>
   <string name="morphe_quick_button_entry_follow">Sledovat příspěvek</string>
   <string name="morphe_quick_button_entry_hide">Skrýt</string>
+  <string name="morphe_quick_buttons_action_failed">Tuto akci nešlo provést. Zkuste tlačítko Sdílet.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Zakázat vyskakovací okno pro screenshot</string>
   <string name="morphe_disable_screenshot_popup_summary">Zakáže vyskakovací okno, které se zobrazí při pořízení screenshotu</string>
@@ -829,6 +843,7 @@ Chcete-li použít starší verzi, musíte Reddit &lt;b&gt;odinstalovat&lt;/b&gt
   <string name="morphe_feed_screen_title">Domovská stránka</string>
   <string name="morphe_feed_screen_summary">Záložky domů, obnovení, rozvržení, karty příspěvků, police a vyhledávání</string>
   <string name="morphe_feed_section_layout_title">Rozvržení</string>
+  <string name="morphe_feed_section_post_card_style_title">Styl karty příspěvku</string>
   <string name="morphe_feed_section_post_card_title">Karta příspěvku</string>
   <string name="morphe_feed_section_refresh_title">Aktualizace a posouvání</string>
   <string name="morphe_feed_section_search_title">Hledat</string>

@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">To\'plamdagi kartalar fonda qanchalik xiralashishi. 0 qiymati uni o\'chiradi</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Stack xiraligi</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Stekdagi qancha kartalar xiralashgan bo\'lishi. 0 uni o\'chiradi</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Postkartaning oldindan ko\'rinishi</string>
+  <string name="morphe_post_card_style_title">Postkarta uslubi</string>
+  <string name="morphe_post_card_style_summary">Rasm, galereya yoki video bo\'lgan postlar lentada qanday ko\'rinishi</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit standart</string>
+  <string name="morphe_post_card_style_entry_fade">Yumshoq o\'chish</string>
+  <string name="morphe_post_card_style_entry_match">Rang mosligi</string>
+  <string name="morphe_post_card_style_entry_full">To\'liq rasm</string>
+  <string name="morphe_post_card_buttons_title">Karta tugmalari</string>
+  <string name="morphe_post_card_buttons_summary">Rasm ustida suzib yuruvchi tugmalar uchun shisha. Android 14 va undan yangi versiyalarda xira va rangli blur effektiga ega</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Xira</string>
+  <string name="morphe_post_card_buttons_entry_clear">Tozalash</string>
+  <string name="morphe_post_card_buttons_entry_color">Rang</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Yuqori sifatli avatarlar</string>
   <string name="morphe_high_quality_avatars_summary">Foydalanuvchi avatarlarini to\'liq ruxsatda ko\'rsatadi</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Saqlash</string>
   <string name="morphe_quick_button_entry_follow">Postni kuzatish</string>
   <string name="morphe_quick_button_entry_hide">Yashirish</string>
+  <string name="morphe_quick_buttons_action_failed">Ushbu amalni bajarib bo\'lmadi. \"Ulashish\" tugmasini sinab ko\'ring.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Skrinshot olinganda paydo bo\'ladigan oynani o\'chirish</string>
   <string name="morphe_disable_screenshot_popup_summary">Skrinshot qilinganda paydo bo\'ladigan oynani o\'chirib qo\'yish</string>
@@ -829,6 +843,7 @@ Eski versiyadan foydalanish uchun, Reddit ilovasini &lt;b&gt;o'chirishingiz&lt;/
   <string name="morphe_feed_screen_title">Lenta</string>
   <string name="morphe_feed_screen_summary">Bosh sahifa vkladkalari, yangilash, maket, post kartalari, javonlar va qidiruv</string>
   <string name="morphe_feed_section_layout_title">Maket</string>
+  <string name="morphe_feed_section_post_card_style_title">Post karta uslubi</string>
   <string name="morphe_feed_section_post_card_title">Post kartasi</string>
   <string name="morphe_feed_section_refresh_title">Yangilash va skroll qilish</string>
   <string name="morphe_feed_section_search_title">Qidiruv</string>

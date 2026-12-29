@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">میزان محو شدن کارت‌های دسته در پس‌زمینه. مقدار ۰ آن را غیرفعال می‌کند</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">تاری پشته</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">میزان تاری کارت‌های موجود در پشته. عدد ۰ آن را غیرفعال می‌کند</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">پیش‌نمایش یک پست کارت</string>
+  <string name="morphe_post_card_style_title">استایل پست کارت</string>
+  <string name="morphe_post_card_style_summary">نحوه نمایش پست‌های دارای تصویر، گالری یا ویدیو در فیدها</string>
+  <string name="morphe_post_card_style_entry_reddit">پیش‌فرض رددیت</string>
+  <string name="morphe_post_card_style_entry_fade">محوشدگی نرم</string>
+  <string name="morphe_post_card_style_entry_match">تطبیق رنگ</string>
+  <string name="morphe_post_card_style_entry_full">تصویر کامل</string>
+  <string name="morphe_post_card_buttons_title">دکمه‌های کارت</string>
+  <string name="morphe_post_card_buttons_summary">حالت شیشه‌ای برای دکمه‌هایی که روی تصویر شناور هستند. در اندروید ۱۴ و نسخه‌های جدیدتر، پس‌زمینه آن‌ها مات و رنگی می‌شود</string>
+  <string name="morphe_post_card_buttons_entry_frosted">مات</string>
+  <string name="morphe_post_card_buttons_entry_clear">پاک‌کردن</string>
+  <string name="morphe_post_card_buttons_entry_color">رنگی</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">آواتارهای با کیفیت بالا</string>
   <string name="morphe_high_quality_avatars_summary">آواتارهای کاربران را با رزولوشن کامل نمایش می‌دهد</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">ذخیره</string>
   <string name="morphe_quick_button_entry_follow">دنبال کردن پست</string>
   <string name="morphe_quick_button_entry_hide">پنهان‌کردن</string>
+  <string name="morphe_quick_buttons_action_failed">امکان اجرای این عملیات وجود نداشت. دکمه اشتراک‌گذاری را امتحان کنید.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">غیرفعال‌کردن پنجرهٔ بازشوی عکس صفحه</string>
   <string name="morphe_disable_screenshot_popup_summary">پنجرهٔ بازشویی را که هنگام گرفتن عکس صفحه ظاهر می‌شود غیرفعال می‌کند</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">خوراک</string>
   <string name="morphe_feed_screen_summary">تب‌های صفحه اصلی، به‌روزرسانی، چیدمان، کارت‌های پست، قفسه‌ها و جستجو</string>
   <string name="morphe_feed_section_layout_title">طرح‌بندی</string>
+  <string name="morphe_feed_section_post_card_style_title">استایل کارت پست</string>
   <string name="morphe_feed_section_post_card_title">کارت پست</string>
   <string name="morphe_feed_section_refresh_title">تازه‌سازی و پیمایش</string>
   <string name="morphe_feed_section_search_title">جست‌وجو</string>

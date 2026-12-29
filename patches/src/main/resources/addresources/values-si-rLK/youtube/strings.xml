@@ -255,6 +255,7 @@ Second \"item\" text"</string>
   <!-- layout.snackbar.snackbarPatch -->
   <!-- layout.startpage.changeStartPagePatch -->
   <!-- layout.statusbar.hideStatusBarPatch -->
+  <!-- layout.topbar.glassTopBarPatch -->
   <!-- layout.theme.themePatch -->
   <!-- layout.thumbnails.bypassImageRegionRestrictionsPatch -->
   <!-- layout.thumbnails.uncensorThumbnailsPatch -->

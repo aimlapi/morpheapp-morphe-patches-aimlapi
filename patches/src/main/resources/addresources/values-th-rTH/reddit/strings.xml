@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">ระดับที่การ์ดในชุดซ้อนจะจางลงไปในพื้นหลัง กำหนดเป็น 0 เพื่อปิดการใช้งาน</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">เบลอแบบ Stack</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">จำนวนการ์ดใน Stack ที่จะถูกทำให้เบลอ หากตั้งค่าเป็น 0 จะเป็นการปิดการใช้งาน</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">ตัวอย่างการแสดงผลของโพสต์การ์ด</string>
+  <string name="morphe_post_card_style_title">สไตล์โพสต์การ์ด</string>
+  <string name="morphe_post_card_style_summary">ลักษณะของโพสต์ที่มีรูปภาพ แกลเลอรี หรือวิดีโอในฟีด</string>
+  <string name="morphe_post_card_style_entry_reddit">ค่าเริ่มต้นของ Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">ค่อยๆ จางเข้า</string>
+  <string name="morphe_post_card_style_entry_match">จับคู่สี</string>
+  <string name="morphe_post_card_style_entry_full">รูปภาพเต็ม</string>
+  <string name="morphe_post_card_buttons_title">ปุ่มบนการ์ด</string>
+  <string name="morphe_post_card_buttons_summary">เอฟเฟกต์กระจกสำหรับปุ่มที่ลอยอยู่เหนือรูปภาพ แบบฝ้าและเบลอสีของสิ่งที่อยู่ด้านหลังใน Android 14 หรือใหม่กว่า</string>
+  <string name="morphe_post_card_buttons_entry_frosted">แบบฝ้า</string>
+  <string name="morphe_post_card_buttons_entry_clear">โปร่งใส</string>
+  <string name="morphe_post_card_buttons_entry_color">สี</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">อวตารคุณภาพสูง</string>
   <string name="morphe_high_quality_avatars_summary">แสดงอวตารของผู้ใช้ด้วยความละเอียดเต็ม</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">บันทึก</string>
   <string name="morphe_quick_button_entry_follow">ติดตามโพสต์</string>
   <string name="morphe_quick_button_entry_hide">ซ่อน</string>
+  <string name="morphe_quick_buttons_action_failed">ไม่สามารถดำเนินการนี้ได้ โปรดลองใช้ปุ่มแชร์</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">ปิดใช้งานหน้าต่างป๊อปอัพการจับภาพหน้าจอ</string>
   <string name="morphe_disable_screenshot_popup_summary">ปิดใช้งานหน้าต่างป๊อปอัพที่ปรากฏเมื่อถ่ายภาพหน้าจอ</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">ฟีด</string>
   <string name="morphe_feed_screen_summary">แท็บหน้าแรก, การรีเฟรช, เลย์เอาต์, การ์ดโพสต์, ชั้นวาง และการค้นหา</string>
   <string name="morphe_feed_section_layout_title">เลย์เอาต์</string>
+  <string name="morphe_feed_section_post_card_style_title">สไตล์การ์ดโพสต์</string>
   <string name="morphe_feed_section_post_card_title">การ์ดโพสต์</string>
   <string name="morphe_feed_section_refresh_title">การรีเฟรชและการเลื่อน</string>
   <string name="morphe_feed_section_search_title">ค้นหา</string>

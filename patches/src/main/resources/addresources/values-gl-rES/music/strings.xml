@@ -212,6 +212,8 @@ Carpeta de exportación: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Agochar a sección «Pode que che guste»</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Ocultar a estante \'As túas descargas\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Ocultar conmutador de Audio / Vídeo</string>
+  <string name="morphe_music_hide_player_arrows_title">Ocultar frechas do reprodutor</string>
+  <string name="morphe_music_hide_player_arrows_summary">Oculta as frechas do botón de colapso, o título da canción e as letras en directo. Tocar nelas segue funcionando</string>
   <string name="morphe_music_hide_repeat_button_title">Ocultar o botón Repetir</string>
   <string name="morphe_music_hide_shuffle_button_title">Ocultar o botón Aleatorio</string>
   <string name="morphe_music_hide_comments_context_title">Ocultar mensaxe de contexto</string>

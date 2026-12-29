@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Jak mocno karty w stosie wtapiają się w tło. 0 wyłącza ten efekt</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Rozmycie stosu</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Jak mocno rozmyte są karty w stosie. 0 wyłącza ten efekt</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Podgląd karty posta</string>
+  <string name="morphe_post_card_style_title">Styl karty posta</string>
+  <string name="morphe_post_card_style_summary">Jak posty ze zdjęciem, galerią lub filmem wyglądają na stronach</string>
+  <string name="morphe_post_card_style_entry_reddit">Domyślny z Reddita</string>
+  <string name="morphe_post_card_style_entry_fade">Łagodne zanikanie</string>
+  <string name="morphe_post_card_style_entry_match">Dopasowanie koloru</string>
+  <string name="morphe_post_card_style_entry_full">Pełny obraz</string>
+  <string name="morphe_post_card_buttons_title">Przyciski na karcie</string>
+  <string name="morphe_post_card_buttons_summary">Szkło dla przycisków unoszących się nad obrazem. Matowe i Kolorowe rozmywają to, co znajduje się za nimi, w systemie Android 14 i nowszym</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Matowe</string>
+  <string name="morphe_post_card_buttons_entry_clear">Przezroczyste</string>
+  <string name="morphe_post_card_buttons_entry_color">Kolorowe</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Awatary w wysokiej jakości</string>
   <string name="morphe_high_quality_avatars_summary">Wyświetla awatary użytkowników w pełnej rozdzielczości</string>
@@ -168,8 +181,8 @@ Second \"item\" text"</string>
   <string name="morphe_keep_feed_position_title">Zachowaj pozycję na stronie</string>
   <string name="morphe_keep_feed_position_summary">Zatrzymuje stronę w tym samym miejscu po zamknięciu posta, obrazu lub filmu, zamiast przewijać otwarty post na samą górę</string>
   <!-- layout.feedscroll.feedFollowSwipePatch -->
-  <string name="morphe_feed_follows_swipe_title">Feed podąża za przesuniętymi postami</string>
-  <string name="morphe_feed_follows_swipe_summary">Po przesuwaniu między postami feed znajduje się przy ostatnio wyświetlanym poście zamiast przy poście, który został otwarty jako pierwszy</string>
+  <string name="morphe_feed_follows_swipe_title">Strona podąża za przesuwanymi postami</string>
+  <string name="morphe_feed_follows_swipe_summary">Po przesuwaniu między postami strona pozostaje na ostatnio oglądanym poście zamiast na poście otwartym jako pierwszy</string>
   <!-- layout.flair.flairFiltersPatch -->
   <string name="morphe_flair_filters_title">Filtry wyróżników</string>
   <string name="morphe_flair_filters_ai_hint">Blokuj lub wyciszaj posty z określonymi tagami tematycznymi na subreddicie</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Zapisz</string>
   <string name="morphe_quick_button_entry_follow">Obserwuj post</string>
   <string name="morphe_quick_button_entry_hide">Ukryj</string>
+  <string name="morphe_quick_buttons_action_failed">Nie udało się wykonać tej akcji. Wypróbuj przycisk Udostępnij.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Wyłącz okienko zrzutu ekranu</string>
   <string name="morphe_disable_screenshot_popup_summary">Wyłącza okienko pojawiające się po zrobieniu zrzutu ekranu</string>
@@ -829,6 +843,7 @@ Aby korzystać ze starszej wersji, musisz &lt;b&gt;odinstalować&lt;/b&gt; aplik
   <string name="morphe_feed_screen_title">Strona główna</string>
   <string name="morphe_feed_screen_summary">Zakładki strony głównej, odświeżanie, układ, karty postów, sekcje i wyszukiwanie</string>
   <string name="morphe_feed_section_layout_title">Układ</string>
+  <string name="morphe_feed_section_post_card_style_title">Styl karty posta</string>
   <string name="morphe_feed_section_post_card_title">Karta posta</string>
   <string name="morphe_feed_section_refresh_title">Odświeżanie i przewijanie</string>
   <string name="morphe_feed_section_search_title">Wyszukiwanie</string>

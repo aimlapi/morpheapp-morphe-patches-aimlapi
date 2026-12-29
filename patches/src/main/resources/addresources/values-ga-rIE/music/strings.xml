@@ -212,6 +212,8 @@ Fillteán easpórtála: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Folaigh an rannán \'B’fhéadfadh suim a bheith agat ann freisin\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Folaigh an tseilf \'Do chuid íoslódálacha\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Folaigh an lascán Fuaime/Físe</string>
+  <string name="morphe_music_hide_player_arrows_title">Folaigh saigheanna an imreora</string>
+  <string name="morphe_music_hide_player_arrows_summary">Folaíonn sé saigheanna an chnaipe collaptha, teideal an amahráin agus na liricí beo. Leanann an tapáil ag obair</string>
   <string name="morphe_music_hide_repeat_button_title">Folaigh an cnaipe Athdhéanamh</string>
   <string name="morphe_music_hide_shuffle_button_title">Folaigh an cnaipe Suaitheadh</string>
   <string name="morphe_music_hide_comments_context_title">Folaigh teachtaireacht chomhthéacsúil</string>

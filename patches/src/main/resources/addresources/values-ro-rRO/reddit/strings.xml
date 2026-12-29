@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Cât de mult se estompează cardurile din stivă în fundal. 0 dezactivează această opțiune</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Estompare stivă</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Câte carduri din stivă sunt estompate. 0 dezactivează această opțiune</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Previzualizarea unei felicitări</string>
+  <string name="morphe_post_card_style_title">Stilul felicitării</string>
+  <string name="morphe_post_card_style_summary">Cum arată postările cu o imagine, galerie sau video în feed-uri</string>
+  <string name="morphe_post_card_style_entry_reddit">Implicitul Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Estompare soft</string>
+  <string name="morphe_post_card_style_entry_match">Potrivire culoare</string>
+  <string name="morphe_post_card_style_entry_full">Imagine completă</string>
+  <string name="morphe_post_card_buttons_title">Butoanele cardului</string>
+  <string name="morphe_post_card_buttons_summary">Efect de sticlă pentru butoanele plutitoare deasupra imaginii. Efect de sticlă mată și blur colorat pentru elementele de dedesubt pe Android 14 și versiuni ulterioare</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Mat</string>
+  <string name="morphe_post_card_buttons_entry_clear">Golește</string>
+  <string name="morphe_post_card_buttons_entry_color">Culoare</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatare de înaltă calitate</string>
   <string name="morphe_high_quality_avatars_summary">Afișează avatarele utilizatorilor la rezoluție completă</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Salvează</string>
   <string name="morphe_quick_button_entry_follow">Urmărește postarea</string>
   <string name="morphe_quick_button_entry_hide">Ascunde</string>
+  <string name="morphe_quick_buttons_action_failed">Această acțiune nu a putut fi executată. Încearcă butonul Partajează.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Dezactivează fereastra de notificare pentru capturi de ecran</string>
   <string name="morphe_disable_screenshot_popup_summary">Dezactivează fereastra care apare când faci o captură de ecran</string>
@@ -829,6 +843,7 @@ Pentru a utiliza o versiune mai veche, trebuie să &lt;b&gt;dezinstalați&lt;/b&
   <string name="morphe_feed_screen_title">Flux</string>
   <string name="morphe_feed_screen_summary">Karburi de start, actualizare, aspect, carduri de postare, rafturi și căutare</string>
   <string name="morphe_feed_section_layout_title">Aspect</string>
+  <string name="morphe_feed_section_post_card_style_title">Stilul cardului de postare</string>
   <string name="morphe_feed_section_post_card_title">Card de postare</string>
   <string name="morphe_feed_section_refresh_title">Actualizare și defilare</string>
   <string name="morphe_feed_section_search_title">Căutare</string>

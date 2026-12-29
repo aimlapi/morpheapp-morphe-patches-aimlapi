@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">স্তূপের কার্ডগুলি ব্যাকগ্রাউন্ডে কতটা ফিকে হয়ে যাবে। ০ দিলে এটি বন্ধ হয়ে যায়</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">স্ট্যাক ব্লার</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">স্ট্যাকের কতগুলো কার্ড ব্লার হবে। 0 দিলে এটি বন্ধ হয়ে যাবে</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">একটি পোস্ট কার্ডের প্রিভিউ</string>
+  <string name="morphe_post_card_style_title">পোস্ট কার্ড স্টাইল</string>
+  <string name="morphe_post_card_style_summary">ছবি, গ্যালারি বা ভিডিওসহ পোস্টগুলো ফিডে কেমন দেখাবে</string>
+  <string name="morphe_post_card_style_entry_reddit">রেডিট ডিফল্ট</string>
+  <string name="morphe_post_card_style_entry_fade">সফট ফেড</string>
+  <string name="morphe_post_card_style_entry_match">কালার ম্যাচ</string>
+  <string name="morphe_post_card_style_entry_full">সম্পূর্ণ ছবি</string>
+  <string name="morphe_post_card_buttons_title">কার্ড বাটন</string>
+  <string name="morphe_post_card_buttons_summary">ছবির উপর ভাসমান বাটনের জন্য গ্লাস। অ্যান্ড্রয়েড ১৪ এবং তার পরবর্তী ভার্সনে এটি ফ্রস্টেড এবং কালার ব্লার ইফেক্ট তৈরি করে</string>
+  <string name="morphe_post_card_buttons_entry_frosted">ফ্রস্টেড</string>
+  <string name="morphe_post_card_buttons_entry_clear">মুছুন</string>
+  <string name="morphe_post_card_buttons_entry_color">রং</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">উচ্চ মানের অবতার</string>
   <string name="morphe_high_quality_avatars_summary">ব্যবহারকারীর অবতারগুলো পূর্ণ রেজোলিউশনে দেখায়</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">সংরক্ষণ করুন</string>
   <string name="morphe_quick_button_entry_follow">পোস্টটি অনুসরণ করুন</string>
   <string name="morphe_quick_button_entry_hide">লুকান</string>
+  <string name="morphe_quick_buttons_action_failed">এই অ্যাকশনটি চালানো সম্ভব হয়নি। শেয়ার বোতামটি চেষ্টা করুন।</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">স্ক্রিনশট পপআপ নিষ্ক্রিয় করুন</string>
   <string name="morphe_disable_screenshot_popup_summary">স্ক্রিনশট নেওয়ার সময় যে পপআপটি দেখা যায় সেটি নিষ্ক্রিয় করা হয়েছে</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">ফিড</string>
   <string name="morphe_feed_screen_summary">হোম ট্যাব, রিফ্রেশ, লেআউট, পোস্ট কার্ড, শেল্ফ এবং অনুসন্ধান</string>
   <string name="morphe_feed_section_layout_title">লেআউট</string>
+  <string name="morphe_feed_section_post_card_style_title">পোস্ট কার্ড স্টাইল</string>
   <string name="morphe_feed_section_post_card_title">পোস্ট কার্ড</string>
   <string name="morphe_feed_section_refresh_title">রিফ্রেশ এবং স্ক্রলিং</string>
   <string name="morphe_feed_section_search_title">অনুসন্ধান</string>

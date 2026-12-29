@@ -212,6 +212,8 @@ Exportmapp: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Dölj avsnittet \"Du kanske också gillar\"</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Dölj hyllan \"Dina nedladdningar\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Dölj ljud-/video-omkopplaren</string>
+  <string name="morphe_music_hide_player_arrows_title">Dölj spelarpilar</string>
+  <string name="morphe_music_hide_player_arrows_summary">Döljer pilarna för knappen för att fälla ihop, låttiteln och texten i realtid. Det fungerar fortfarande att trycka på dem</string>
   <string name="morphe_music_hide_repeat_button_title">Dölj repeat-knappen</string>
   <string name="morphe_music_hide_shuffle_button_title">Dölj shuffle-knappen</string>
   <string name="morphe_music_hide_comments_context_title">Dölj kontextmeddelande</string>

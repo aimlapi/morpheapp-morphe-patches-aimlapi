@@ -212,6 +212,8 @@ Folder eksport: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Sembunyikan bahagian \'Anda mungkin juga suka\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Sembunyikan rak \'Muat turun anda\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Sorokkan suis Audio / Video</string>
+  <string name="morphe_music_hide_player_arrows_title">Sembunyikan anak panah pemain</string>
+  <string name="morphe_music_hide_player_arrows_summary">Menyembunyikan anak panah butang runtuh, tajuk lagu dan lirik langsung. Mengetik padanya masih berfungsi</string>
   <string name="morphe_music_hide_repeat_button_title">Sorokkan butang Ulang</string>
   <string name="morphe_music_hide_shuffle_button_title">Sorokkan butang Rawak</string>
   <string name="morphe_music_hide_comments_context_title">Sorokkan mesej konteks</string>

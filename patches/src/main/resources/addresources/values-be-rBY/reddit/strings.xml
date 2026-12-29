@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Насколько карткі ў штабельку зліваюцца з фонам. 0 выключае гэтую функцыю</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Размыццё стоса</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Колькі карт у стосе размыты. 0 выключае гэтую функцыю</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Папярэдні прагляд карткі паста</string>
+  <string name="morphe_post_card_style_title">Стыль карткі паста</string>
+  <string name="morphe_post_card_style_summary">Як выглядаюць пасты з малюнкам, галерэяй або відэа ў стужках</string>
+  <string name="morphe_post_card_style_entry_reddit">Стандартны Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Мягкі пераход</string>
+  <string name="morphe_post_card_style_entry_match">Падабраць колер</string>
+  <string name="morphe_post_card_style_entry_full">Поўнае выяўленне</string>
+  <string name="morphe_post_card_buttons_title">Кнопкі карткі</string>
+  <string name="morphe_post_card_buttons_summary">Шкло для кнопкі, якія плаваюць над выяўленнем. Эфект матавасці і размыцця колеру таго, што знаходзіцца за імі, у Android 14 і новейшых версіях</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Матавае</string>
+  <string name="morphe_post_card_buttons_entry_clear">Ачысціць</string>
+  <string name="morphe_post_card_buttons_entry_color">Колер</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Выявы аватарў высокай якасці</string>
   <string name="morphe_high_quality_avatars_summary">Паказвае аватары карыстальнікаў у поўным раздыле</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Захаваць</string>
   <string name="morphe_quick_button_entry_follow">Следзіць за пастом</string>
   <string name="morphe_quick_button_entry_hide">Схаваць</string>
+  <string name="morphe_quick_buttons_action_failed">Не ўдалося выканаць гэтую дзеяние. Паспрабуйце кнопку «Падаліцца».</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Адключыць ўсплывальнае акно скрыншота</string>
   <string name="morphe_disable_screenshot_popup_summary">Адключае ўсплывальнае акно, якое з\'яўляецца пры стварэнні скрыншота</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">Стужка</string>
   <string name="morphe_feed_screen_summary">Галоўныя ўкладкі, абнаўленне, размяшчэнне, карткі пастоў, паліцы і пошук</string>
   <string name="morphe_feed_section_layout_title">Размяшчэнне</string>
+  <string name="morphe_feed_section_post_card_style_title">Стыль карткі паста</string>
   <string name="morphe_feed_section_post_card_title">Картка паста</string>
   <string name="morphe_feed_section_refresh_title">Абнаўленне і пракрутка</string>
   <string name="morphe_feed_section_search_title">Пошук</string>

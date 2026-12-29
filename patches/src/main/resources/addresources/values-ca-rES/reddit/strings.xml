@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Quant es desvanئين les targetes de la pila cap al fons. El 0 l\'desactiva</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Desenfoque de pila</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Quantes cartes de la pila estan desenfocades. El 0 el desactiva</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Vista prèvia d\'una targeta de publicació</string>
+  <string name="morphe_post_card_style_title">Estil de la targeta de publicació</string>
+  <string name="morphe_post_card_style_summary">Com es veuen els posts amb una imatge, galeria o vídeo als feeds</string>
+  <string name="morphe_post_card_style_entry_reddit">Per defecte de Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Esvaniment suau</string>
+  <string name="morphe_post_card_style_entry_match">Correspondència de color</string>
+  <string name="morphe_post_card_style_entry_full">Imatge completa</string>
+  <string name="morphe_post_card_buttons_title">Botons de la targeta</string>
+  <string name="morphe_post_card_buttons_summary">Vidre per als botons flotants sobre la imatge. L\'efecte esmerilat i el desfoque de color afecten el que hi ha darrere a Android 14 i versions posteriors</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Esmerilat</string>
+  <string name="morphe_post_card_buttons_entry_clear">Esborra</string>
+  <string name="morphe_post_card_buttons_entry_color">Color</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatars de alta qualitat</string>
   <string name="morphe_high_quality_avatars_summary">Mostra els avatars dels usuaris en resolució completa</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Desar</string>
   <string name="morphe_quick_button_entry_follow">Seguir la publicació</string>
   <string name="morphe_quick_button_entry_hide">Ocultar</string>
+  <string name="morphe_quick_buttons_action_failed">No s\'ha pogut executar aquesta acció. Intentiu utilitzar el botó Compartir.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Desactivar la finestra emergent de captures de pantalla</string>
   <string name="morphe_disable_screenshot_popup_summary">Desactiva la finestra emergent que apareix quan es fa una captura de pantalla</string>
@@ -829,6 +843,7 @@ Per utilitzar una versió més antiga, heu de &lt;b&gt;desinstal·lar&lt;/b&gt; 
   <string name="morphe_feed_screen_title">Canal</string>
   <string name="morphe_feed_screen_summary">Pestanyes d\'inici, actualització, disposició, targetes de publicació, prestatgeries i cerca</string>
   <string name="morphe_feed_section_layout_title">Disposició</string>
+  <string name="morphe_feed_section_post_card_style_title">Estil de la targeta de publicació</string>
   <string name="morphe_feed_section_post_card_title">Targeta de publicació</string>
   <string name="morphe_feed_section_refresh_title">Actualització i desplaçament</string>
   <string name="morphe_feed_section_search_title">Cercar</string>

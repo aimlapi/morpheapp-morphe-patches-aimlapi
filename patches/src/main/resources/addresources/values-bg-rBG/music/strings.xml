@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Скриване на секцията „Може също да харесате“</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Скрий рафта \"Вашите изтегляния\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Скрий превключвател за аудио/видео</string>
+  <string name="morphe_music_hide_player_arrows_title">Скриване на стрелките в плейъра</string>
+  <string name="morphe_music_hide_player_arrows_summary">Скрива стрелките на бутона за свиване, заглавието на песента и текстовете на живо. Докосването им все още работи</string>
   <string name="morphe_music_hide_repeat_button_title">Скрий бутон \'Повтори\'</string>
   <string name="morphe_music_hide_shuffle_button_title">Скрий бутон \'Разбъркване\'</string>
   <string name="morphe_music_hide_comments_context_title">Скрий съобщението за контекст</string>

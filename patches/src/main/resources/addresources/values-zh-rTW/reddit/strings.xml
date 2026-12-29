@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">堆疊中的卡片淡入背景的程度。設定為 0 即關閉</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">堆疊模糊</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">堆疊中模糊卡片的數量。0 為關閉</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">貼文卡片預覽</string>
+  <string name="morphe_post_card_style_title">貼文卡片樣式</string>
+  <string name="morphe_post_card_style_summary">包含圖片、相簿或影片的貼文在動態消息中的顯示方式</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit 預設</string>
+  <string name="morphe_post_card_style_entry_fade">柔和淡出</string>
+  <string name="morphe_post_card_style_entry_match">色彩匹配</string>
+  <string name="morphe_post_card_style_entry_full">全圖</string>
+  <string name="morphe_post_card_buttons_title">卡片按鈕</string>
+  <string name="morphe_post_card_buttons_summary">用於懸浮在圖片上的按鈕玻璃效果。在 Android 14 及更新版本上，會對其後方的內容進行磨砂和色彩模糊處理</string>
+  <string name="morphe_post_card_buttons_entry_frosted">磨砂</string>
+  <string name="morphe_post_card_buttons_entry_clear">清除</string>
+  <string name="morphe_post_card_buttons_entry_color">色彩</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">高品質頭像</string>
   <string name="morphe_high_quality_avatars_summary">以全解析度顯示使用者頭像</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">儲存</string>
   <string name="morphe_quick_button_entry_follow">追蹤貼文</string>
   <string name="morphe_quick_button_entry_hide">隱藏</string>
+  <string name="morphe_quick_buttons_action_failed">無法執行此操作。請嘗試使用「分享」按鈕。</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">停用截圖彈出視窗</string>
   <string name="morphe_disable_screenshot_popup_summary">停用截圖彈出視窗</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">推薦內容</string>
   <string name="morphe_feed_screen_summary">首頁分頁、重新整理、版面配置、貼文卡片、層架和搜尋</string>
   <string name="morphe_feed_section_layout_title">版面配置</string>
+  <string name="morphe_feed_section_post_card_style_title">貼文卡片樣式</string>
   <string name="morphe_feed_section_post_card_title">貼文卡片</string>
   <string name="morphe_feed_section_refresh_title">重新整理與捲動</string>
   <string name="morphe_feed_section_search_title">搜尋</string>

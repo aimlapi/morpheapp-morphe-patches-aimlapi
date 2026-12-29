@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Թե որքանով են շերտի քարտերը մգնում ու միախառնվում ֆոնին: 0-ն անջատում է այս ֆունկցիան</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Շերտավոր լղոզում</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Թե որքանով են լղոզված շերտի քարտերը: 0-ն անջատում է այն</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Բացիկի նախադիտումը</string>
+  <string name="morphe_post_card_style_title">Բացիկի ոճը</string>
+  <string name="morphe_post_card_style_summary">Ինչպես են նկարով, պատկերասրահով կամ տեսանյութով գրառումները երևում ленտայում</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit-ի լռելյայն տարբերակը</string>
+  <string name="morphe_post_card_style_entry_fade">Փափուկ անհետացում</string>
+  <string name="morphe_post_card_style_entry_match">Գույնի համապատասխանեցում</string>
+  <string name="morphe_post_card_style_entry_full">Լրիվ նկար</string>
+  <string name="morphe_post_card_buttons_title">Քարտի կոճակներ</string>
+  <string name="morphe_post_card_buttons_summary">Ապակի նկարի վրա լողացող կոճակների համար: Android 14-ի և ավելի նոր տարբերակներում ապահովում է մառուխություն և գույնի լղոզում նրանց հետևում գտնվողի համար</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Մառուխ</string>
+  <string name="morphe_post_card_buttons_entry_clear">Թափանցիկ</string>
+  <string name="morphe_post_card_buttons_entry_color">Գույն</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Բարձրորակ ավատարներ</string>
   <string name="morphe_high_quality_avatars_summary">Ցուցադրում է օգտատերերի ավատարները լիարժեք роздіլ resolution-ով</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Պահպանել</string>
   <string name="morphe_quick_button_entry_follow">Հետևել գրառմանը</string>
   <string name="morphe_quick_button_entry_hide">Թաքցնել</string>
+  <string name="morphe_quick_buttons_action_failed">Չհաջողվեց կատարել այս գործողությունը: Փորձեք օգտագործել «Կիսվել» կոճակը:</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Անջատել սքրինշոթի պատուհանը</string>
   <string name="morphe_disable_screenshot_popup_summary">Անջատում է պատուհանը, որը հայտնվում է սքրինշոթ անելիս</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">Լրահոս</string>
   <string name="morphe_feed_screen_summary">Գլխավոր էջի ներդիրներ, թարմացում, դասավորություն, հրապարակման քարտեր, դարակներ և որոնում</string>
   <string name="morphe_feed_section_layout_title">Դասավորություն</string>
+  <string name="morphe_feed_section_post_card_style_title">Քարտի ոճը</string>
   <string name="morphe_feed_section_post_card_title">Հրապարակման քարտ</string>
   <string name="morphe_feed_section_refresh_title">Թարմացում և թերթում</string>
   <string name="morphe_feed_section_search_title">Որոնում</string>

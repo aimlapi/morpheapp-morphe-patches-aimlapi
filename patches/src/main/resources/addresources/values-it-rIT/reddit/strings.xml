@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Quanto le schede nella pila sfumano nello sfondo. 0 le disattiva</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Sfocatura stack</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Quante schede nello stack sono sfocate. 0 le disattiva</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Anteprima di una scheda post</string>
+  <string name="morphe_post_card_style_title">Stile scheda post</string>
+  <string name="morphe_post_card_style_summary">Come appaiono nei feed i post con un\'immagine, una galleria o un video</string>
+  <string name="morphe_post_card_style_entry_reddit">Predefinito di Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Dissolvenza morbida</string>
+  <string name="morphe_post_card_style_entry_match">Corrispondenza colore</string>
+  <string name="morphe_post_card_style_entry_full">Immagine intera</string>
+  <string name="morphe_post_card_buttons_title">Pulsanti della scheda</string>
+  <string name="morphe_post_card_buttons_summary">Vetro per i pulsanti fluttuanti sull\'immagine. Effetto satinato e sfocatura colore di ciò che sta dietro su Android 14 e versioni successive</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Satinato</string>
+  <string name="morphe_post_card_buttons_entry_clear">Cancella</string>
+  <string name="morphe_post_card_buttons_entry_color">Colore</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatar di alta qualità</string>
   <string name="morphe_high_quality_avatars_summary">Mostra gli avatar degli utenti a piena risoluzione</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Salva</string>
   <string name="morphe_quick_button_entry_follow">Segui post</string>
   <string name="morphe_quick_button_entry_hide">Nascondi</string>
+  <string name="morphe_quick_buttons_action_failed">Impossibile eseguire l\'azione. Prova il pulsante Condividi.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Disabilita la notifica di salvataggio schermata</string>
   <string name="morphe_disable_screenshot_popup_summary">Disabilita la notifica che appare quando si esegue la cattura di una schermata</string>
@@ -829,6 +843,7 @@ Per utilizzare una versione precedente, devi &lt;b&gt;disinstallare&lt;/b&gt; Re
   <string name="morphe_feed_screen_title">Feed</string>
   <string name="morphe_feed_screen_summary">Schede home, aggiornamento, layout, schede post, scaffali e ricerca</string>
   <string name="morphe_feed_section_layout_title">Layout</string>
+  <string name="morphe_feed_section_post_card_style_title">Stile della scheda post</string>
   <string name="morphe_feed_section_post_card_title">Scheda post</string>
   <string name="morphe_feed_section_refresh_title">Aggiornamento e scorrimento</string>
   <string name="morphe_feed_section_search_title">Cerca</string>

@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Do akéj miery karty v balíku splývajú s pozadím. Hodnota 0 funkciu vypne</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Rozostrenie zásobníka</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Koľko kariet v zásobníku je rozostrených. 0 túto funkciu vypne</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Ukážka karty príspevku</string>
+  <string name="morphe_post_card_style_title">Štýl karty príspevku</string>
+  <string name="morphe_post_card_style_summary">Ako vyzerajú príspevky s obrázkom, galériou alebo videom v feedoch</string>
+  <string name="morphe_post_card_style_entry_reddit">Predvolené nastavenie Redditu</string>
+  <string name="morphe_post_card_style_entry_fade">Jemné zmiešanie</string>
+  <string name="morphe_post_card_style_entry_match">Zladenie farieb</string>
+  <string name="morphe_post_card_style_entry_full">Celý obrázok</string>
+  <string name="morphe_post_card_buttons_title">Tlačidlá karty</string>
+  <string name="morphe_post_card_buttons_summary">Sklo pre tlačidlá plávajúce nad obrázkom. Efekt mračenia a rozostrenia farieb za nimi v systéme Android 14 a novších</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Zmrazené</string>
+  <string name="morphe_post_card_buttons_entry_clear">Vyčistiť</string>
+  <string name="morphe_post_card_buttons_entry_color">Farebná</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatary vo vysokej kvalite</string>
   <string name="morphe_high_quality_avatars_summary">Zobrazuje avatary používateľov v plnom rozlíšení</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Uložiť</string>
   <string name="morphe_quick_button_entry_follow">Sledovať príspevok</string>
   <string name="morphe_quick_button_entry_hide">Skryť</string>
+  <string name="morphe_quick_buttons_action_failed">Nepodarilo sa vykonať túto akciu. Skúste tlačidlo Zdieľať.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Vypnúť zobrazovanie upozornenia na snímku obrazovky</string>
   <string name="morphe_disable_screenshot_popup_summary">Vypne upozornenie, ktoré sa zobrazí pri vytváraní snímky obrazovky</string>
@@ -829,6 +843,7 @@ Ak chcete použiť staršiu verziu, musíte Reddit &lt;b&gt;odinštalovať&lt;/b
   <string name="morphe_feed_screen_title">Feed</string>
   <string name="morphe_feed_screen_summary">Karty domov, obnovenie, rozloženie, karty príspevkov, police a vyhľadávanie</string>
   <string name="morphe_feed_section_layout_title">Rozloženie</string>
+  <string name="morphe_feed_section_post_card_style_title">Štýl karty príspevku</string>
   <string name="morphe_feed_section_post_card_title">Karta príspevku</string>
   <string name="morphe_feed_section_refresh_title">Aktualizácia a skrolovanie</string>
   <string name="morphe_feed_section_search_title">Hľadať</string>

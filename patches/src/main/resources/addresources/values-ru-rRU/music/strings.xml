@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Скрыть раздел \"Вам также может понравиться\"</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Скрыть раздел \"Ваши загрузки\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Скрыть переключатель \"аудио/видео\"</string>
+  <string name="morphe_music_hide_player_arrows_title">Скрыть стрелки плеера</string>
+  <string name="morphe_music_hide_player_arrows_summary">Скрывает стрелки кнопки сворачивания, название песни и текст песни в реальном времени. Нажатие на них по-прежнему работает</string>
   <string name="morphe_music_hide_repeat_button_title">Скрыть кнопку \"Повтор\"</string>
   <string name="morphe_music_hide_shuffle_button_title">Скрыть кнопку \"Перемешать\"</string>
   <string name="morphe_music_hide_comments_context_title">Скрыть контекстное сообщение</string>
@@ -790,7 +792,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_rime_dict_ready">Списки слов готовы</string>
   <string name="morphe_music_lyrics_rime_dict_ready_toast">Списки слов готовы (записей: %s)</string>
   <string name="morphe_music_lyrics_rime_dict_building">Чтение списка слов: %s%%</string>
-  <string name="morphe_music_lyrics_rime_dict_failed">Не удалось загрузить список слов - нажмите \"Сохранить\" ещё раз, чтобы повторить</string>
+  <string name="morphe_music_lyrics_rime_dict_failed">Не удалось скачать список слов - нажмите \"Сохранить\" ещё раз, чтобы повторить</string>
   <string name="morphe_music_lyrics_clear_cache_title">Очистить сохранённые тексты песен</string>
   <string name="morphe_music_lyrics_clear_cache_done">Очищено %s МБ</string>
   <string name="morphe_music_lyrics_cache_loading_summary">Вычисление размера кэша…</string>
@@ -1052,7 +1054,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_word_anim_smooth">Плавный переход и свечение</string>
   <string name="morphe_music_lyrics_word_anim_smooth_desc">Мягкий градиент с легким приподниманием, масштабированием и свечением удерживаемых слов</string>
   <string name="morphe_music_lyrics_word_anim_sharp">Резкий переход</string>
-  <string name="morphe_music_lyrics_word_anim_sharp_desc">Постепенное перемещение по каждому слову с четкой границей и без свечения</string>
+  <string name="morphe_music_lyrics_word_anim_sharp_desc">Постепенное перемещение по каждому слову с чёткой границей и без свечения</string>
   <string name="morphe_music_lyrics_word_anim_character">Границы символов</string>
   <string name="morphe_music_lyrics_word_anim_character_desc">Подсвечивает каждое слово или единицу целиком в момент начала их временной метки</string>
   <string name="morphe_music_lyrics_word_anim_karaoke">Караоке</string>
@@ -1577,7 +1579,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_smart_downloads_recommendation_similar">Похоже на %s</string>
   <string name="morphe_music_smart_downloads_recommendation_played">Из ваших недавних прослушиваний</string>
   <string name="morphe_music_smart_downloads_activity_recommended">Рекомендовано для вас</string>
-  <string name="morphe_music_smart_downloads_action_download">Загрузить</string>
+  <string name="morphe_music_smart_downloads_action_download">Скачать</string>
   <string name="morphe_music_smart_downloads_action_not_interested">Не интересно</string>
   <string name="morphe_music_smart_downloads_action_less_like_this">Показывать меньше такого</string>
   <string name="morphe_music_smart_downloads_toast_hidden">Рекомендация скрыта</string>
@@ -1739,7 +1741,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_ask_music_voice_unavailable">Голосовой ввод недоступен</string>
   <string name="morphe_music_ask_music_voice_listening">Слушаю…</string>
   <string name="morphe_music_ask_music_voice_stop">Остановить</string>
-  <string name="morphe_music_ask_music_voice_no_match">Не расслышал. Попробуйте еще раз</string>
+  <string name="morphe_music_ask_music_voice_no_match">Не расслышал. Попробуйте снова</string>
   <string name="morphe_music_ask_music_voice_permission">Разрешите доступ к микрофону для Ask Music</string>
   <string name="morphe_music_ask_music_sound_badge">Звук изменен</string>
   <string name="morphe_music_ask_music_sound_undo">Отменить</string>

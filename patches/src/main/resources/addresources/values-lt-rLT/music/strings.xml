@@ -212,6 +212,8 @@ Eksportavimo aplankas: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Slėpti skyrių „Jums taip pat gali patikti“</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Slėpti „Jūsų atsisiuntinimai“ sekciją</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Slėpti garso / vaizdo perjungiklį</string>
+  <string name="morphe_music_hide_player_arrows_title">Slėpti grotuvo rodykles</string>
+  <string name="morphe_music_hide_player_arrows_summary">Slėpia sutraukimo mygtuko rodykles, dainos pavadinimą ir tiesioginius lyrics. Paspaudimas jų vis tiek veikia</string>
   <string name="morphe_music_hide_repeat_button_title">Slėpti kartojimo mygtuką</string>
   <string name="morphe_music_hide_shuffle_button_title">Slėpti maišymo mygtuką</string>
   <string name="morphe_music_hide_comments_context_title">Slėpti kontekstinį pranešimą</string>

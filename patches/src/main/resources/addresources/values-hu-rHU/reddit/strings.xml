@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Mennyire halványulnak el a pakliban lévő kártyák a háttérben. A 0 érték kikapcsolja</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Pakett elmosítása</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Hány kártya legyen elmosódva a pakettben. A 0 érték kikapcsolja</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Egy bejegyzési kártya előnézete</string>
+  <string name="morphe_post_card_style_title">Bejegyzési kártya stílusa</string>
+  <string name="morphe_post_card_style_summary">Hogyan néznek ki a képes, galériás vagy videós bejegyzések a feedekben</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit alapértelmezett</string>
+  <string name="morphe_post_card_style_entry_fade">Lágy elhalványítás</string>
+  <string name="morphe_post_card_style_entry_match">Színillesztés</string>
+  <string name="morphe_post_card_style_entry_full">Teljes kép</string>
+  <string name="morphe_post_card_buttons_title">Kártyagombok</string>
+  <string name="morphe_post_card_buttons_summary">Üveg hatás a képen lebegő gombokhoz. Matt és színes elmosódás az Android 14 és újabb verziókban</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Matt</string>
+  <string name="morphe_post_card_buttons_entry_clear">Törlés</string>
+  <string name="morphe_post_card_buttons_entry_color">Színes</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Kiváló minőségű avatarok</string>
   <string name="morphe_high_quality_avatars_summary">A felhasználói avatarokat teljes felbontásban jeleníti meg</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Mentés</string>
   <string name="morphe_quick_button_entry_follow">Bejegyzés követése</string>
   <string name="morphe_quick_button_entry_hide">Elrejtés</string>
+  <string name="morphe_quick_buttons_action_failed">Személyes beállítások miatt ez a művelet nem futtatható. Próbálja meg a Megosztás gombbal.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Képernyőfotó-felugró párbeszéd letiltása</string>
   <string name="morphe_disable_screenshot_popup_summary">Letiltja a képernyőfotó készítésekor megjelenő felugró párbeszédet</string>
@@ -829,6 +843,7 @@ A régebbi verzió használatához &lt;b&gt;törölnie&lt;/b&gt; kell a Redditet
   <string name="morphe_feed_screen_title">Feed</string>
   <string name="morphe_feed_screen_summary">Kezdőlap füle certeza, frissítés, elrendezés, bejegyzéskártyák, polcok és keresés</string>
   <string name="morphe_feed_section_layout_title">Elrendezés</string>
+  <string name="morphe_feed_section_post_card_style_title">Kártyastílus</string>
   <string name="morphe_feed_section_post_card_title">Bejegyzéskártya</string>
   <string name="morphe_feed_section_refresh_title">Frissítés és görgetés</string>
   <string name="morphe_feed_section_search_title">Keresés</string>

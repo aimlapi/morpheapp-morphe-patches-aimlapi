@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">ซ่อนส่วน \'คุณอาจจะชอบสิ่งนี้ด้วย\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">ซ่อนชั้นวาง \'ดาวน์โหลดของคุณ\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">ซ่อนแถบสลับเสียง / วิดีโอ</string>
+  <string name="morphe_music_hide_player_arrows_title">ซ่อนลูกศรของเครื่องเล่น</string>
+  <string name="morphe_music_hide_player_arrows_summary">ซ่อนลูกศรของปุ่มย่อ ชื่อเพลง และเนื้อเพลงแบบเรียลไทม์ แต่ยังคงสามารถแตะเพื่อใช้งานได้</string>
   <string name="morphe_music_hide_repeat_button_title">ซ่อนปุ่มเล่นซ้ำ</string>
   <string name="morphe_music_hide_shuffle_button_title">ซ่อนปุ่มสุ่ม</string>
   <string name="morphe_music_hide_comments_context_title">ซ่อนข้อความบริบท</string>

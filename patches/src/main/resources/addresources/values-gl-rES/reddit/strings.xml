@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">O canto que as tarxetas da pila se desvanecen no fondo. O 0 desactívaa</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Desfoque de pila</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Cantidade de tarxetas na pila que están desfocadas. 0 desactivaa función</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Vista previa dunha tarxeta de publicación</string>
+  <string name="morphe_post_card_style_title">Estilo da tarxeta de publicación</string>
+  <string name="morphe_post_card_style_summary">Como se ven as publicacións cunha imaxe, galería ou vídeo nos feeds</string>
+  <string name="morphe_post_card_style_entry_reddit">Predeterminada de Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Desvanecimiento suave</string>
+  <string name="morphe_post_card_style_entry_match">Coincidencia de cor</string>
+  <string name="morphe_post_card_style_entry_full">Imaxe completa</string>
+  <string name="morphe_post_card_buttons_title">Botóns da tarxeta</string>
+  <string name="morphe_post_card_buttons_summary">Cristal para os botóns que flotan sobre a imaxe. Efecto esmerilado e desenfoque de cor do que hai detrás neles en Android 14 e versións posteriores</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Esmerilado</string>
+  <string name="morphe_post_card_buttons_entry_clear">Limpar</string>
+  <string name="morphe_post_card_buttons_entry_color">Cor</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatares de alta calidade</string>
   <string name="morphe_high_quality_avatars_summary">Mostra os avatares dos usuarios en resolución completa</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Gardar</string>
   <string name="morphe_quick_button_entry_follow">Seguir publicación</string>
   <string name="morphe_quick_button_entry_hide">Ocultar</string>
+  <string name="morphe_quick_buttons_action_failed">Non foi posible realizar esta acción. Probe co botón Compartir.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Desactivar ventá emerxente de captura de pantalla</string>
   <string name="morphe_disable_screenshot_popup_summary">Desactiva a ventá emerxente ao tomar unha captura de pantalla</string>
@@ -829,6 +843,7 @@ Para usar unha versión máis antiga, debes &lt;b&gt;desinstalar&lt;/b&gt; Reddi
   <string name="morphe_feed_screen_title">Fuente</string>
   <string name="morphe_feed_screen_summary">Pestanas de Inicio, actualizar, disposición, tarxetas de publicación, estantes e busca</string>
   <string name="morphe_feed_section_layout_title">Disposición</string>
+  <string name="morphe_feed_section_post_card_style_title">Estilo da tarxeta da publicación</string>
   <string name="morphe_feed_section_post_card_title">Tarxeta de publicación</string>
   <string name="morphe_feed_section_refresh_title">Actualizar e desplazarse</string>
   <string name="morphe_feed_section_search_title">Busca</string>

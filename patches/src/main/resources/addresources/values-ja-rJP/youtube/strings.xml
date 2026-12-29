@@ -848,7 +848,7 @@ Discordアカウントでのログインが必要です"</string>
   <string name="morphe_glass_player_control_buttons_title">プレーヤーコントロールのグラス背景</string>
   <string name="morphe_glass_player_control_buttons_summary">プレーヤーコントロールの背景をすりガラス状に描画します。以下で適用場所を選択してください。Android 12以降が必要です</string>
   <string name="morphe_glass_player_controls_player_buttons_title">プレーヤーボタン</string>
-  <string name="morphe_glass_player_controls_player_buttons_summary">プレーヤーボタンとビデオ時間をガラス状に描画します</string>
+  <string name="morphe_glass_player_controls_player_buttons_summary">プレイヤーボタン、ビデオ時間、シークバーサムネイルのテキストをガラス風に描画します</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_title">ミニプレーヤーボタン</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_summary">ミニマリストなミニプレーヤーのボタンをガラス状に描画し、すべてのミニプレーヤーのボタンにリキッドガラスを適用できます</string>
   <string name="morphe_glass_player_controls_quick_actions_title">フルスクリーンのクイック アクション</string>
@@ -883,6 +883,16 @@ Discordアカウントでのログインが必要です"</string>
   <string name="morphe_auto_captions_style_entry_4">ミュート中に表示</string>
   <string name="morphe_caption_known_audio_languages_title">既知の言語</string>
   <string name="morphe_caption_known_audio_languages_summary">理解している言語の自動字幕を非表示にします</string>
+  <string name="morphe_caption_channel_memory_title">チャンネルごとに字幕設定を記憶する</string>
+  <string name="morphe_caption_channel_memory_summary">通常の動画において、チャンネルごとの字幕のオン/オフの手動設定を記憶します。設定が保存されていないチャンネルでは、自動設定が適用されます。</string>
+  <string name="morphe_caption_channel_memory_reset_title">チャンネルの字幕設定をリセット</string>
+  <string name="morphe_caption_channel_memory_reset_summary">現在のチャンネルまたはすべてのチャンネルで保存された字幕設定を解除します</string>
+  <string name="morphe_caption_channel_memory_reset_message">現在のチャンネルの保存済み字幕設定を解除して再び自動設定に従うようにしますか？それとも、すべてのチャンネルの設定を解除しますか？</string>
+  <string name="morphe_caption_channel_memory_current_channel">現在のチャンネル</string>
+  <string name="morphe_caption_channel_memory_all_channels">すべてのチャンネル</string>
+  <string name="morphe_caption_channel_memory_reset_current_done">現在のチャンネルのキャプション設定をクリアしました</string>
+  <string name="morphe_caption_channel_memory_reset_empty">保存されたチャンネルのキャプション設定はありません</string>
+  <string name="morphe_caption_channel_memory_reset_done">チャンネルのキャプション設定をクリアしました</string>
   <string name="morphe_caption_regular_videos">通常の動画</string>
   <string name="morphe_shorts_auto_captions_style_entry_inherit">通常の動画と同じ</string>
   <string name="morphe_caption_link_shorts">ショート動画でも同じ設定を使用</string>
@@ -930,9 +940,9 @@ Discordアカウントでのログインが必要です"</string>
   <string name="morphe_community_captions_error">コミュニティ字幕を読み込めませんでした。現在の字幕が維持されます</string>
   <string name="morphe_community_captions_ready">この動画にコミュニティ字幕が設定されました</string>
   <string name="morphe_captions_about_automatic_visibility_title">自動表示</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"デフォルトでは YouTube の設定に従います。ショート動画で別のモードを選択するには、「自動字幕」を開き、「ショート動画でも同じ設定を使用」をオフにしてください。各タブでモードを選択し、「保存」をタップしてください。
+  <string name="morphe_captions_about_automatic_visibility_summary">"デフォルトではYouTubeの設定に従います。ショートに別のモードを選択するには、「自動キャプション」を開き、「ショートに同じ設定を適用する」をオフにします。各タブでモードを選択し、「保存」をタップしてください。
 
-CC ボタンで、現在の動画の表示・非表示を切り替えられます。次の動画では自動設定が適用されます。"</string>
+CCボタンは、現在のビデオの表示/非表示を切り替えます。「チャンネルごとにキャプションを記憶」がオンの場合、通常のビデオの設定がそのチャンネルに保存され、自動設定より優先されます。保存された設定がないチャンネルは、自動設定が適用されます。通常のビデオモードを変更するか、「チャンネルのキャプション設定をリセット」を使用すると、保存されたチャンネル設定はクリアされます。"</string>
   <string name="morphe_captions_about_languages_title">言語設定</string>
   <string name="morphe_captions_about_languages_summary">"優先する言語を優先順位に従って配置してください。利用可能な最初の選択肢が使用されます。「アプリの言語」は現在のアプリの言語に従い、「元の動画の言語」は固定の言語ではなく動画に従います。
 
@@ -940,11 +950,13 @@ CC ボタンで、現在の動画の表示・非表示を切り替えられま�
 
 「自動翻訳」メニューを使用して、お気に入りを配置し、最近使用した言語や追加の言語を表示するかどうかを選択してください。設定を変更した後は、離れる前に保存してください。"</string>
   <string name="morphe_captions_about_bilingual_title">バイリンガル字幕</string>
-  <string name="morphe_captions_about_bilingual_summary">"補助言語を選択してください。プレイヤーメニューでバイリンガル字幕がすでにオンになっている場合、再起動後に翻訳が有効になります。
+  <string name="morphe_captions_about_bilingual_summary">"2番目の言語を選択してください。プレーヤーメニューでバイリンガル字幕がすでにオンになっている場合、再起動後に翻訳が有効になります
 
-アップロードされたトラックは、タイミングとスタイルが維持されます。トラックが利用できないか読み込みが遅い場合は、GoogleまたはMicrosoftによっていずれかの言語が翻訳されることがあります。これにより、字幕テキストがサービスに送信されます。
+アップロードされたトラックは、タイミングとスタイルが維持されます。トラックが利用できないか、読み込みが遅い場合は、GoogleまたはMicrosoftによっていずれかの言語が翻訳されることがあります。これにより、字幕テキストがサービスに送信されます
 
-ステータスメッセージで、2つ目の言語が準備中であるか、利用できないかが通知されます"</string>
+「チャンネルごとにバイリンガル字幕を記憶」をオンにすると、プレーヤーメニューのバイリンガル字幕スイッチは、他のチャンネルのデフォルトを変更せずに、そのチャンネルに対してのみ保存されます。選択内容が保存されていないチャンネルはデフォルトを維持します
+
+ステータスメッセージにより、2番目の言語が準備中であるか、または利用不可であるかが通知されます"</string>
   <string name="morphe_captions_about_stable_title">安定した字幕ブロック</string>
   <string name="morphe_captions_about_stable_summary">"安定した字幕ブロックを有効にすると、サポートされている自動字幕を、頻繁に変更される断片ではなく、完全なブロックとして読むことができます。ブロックは、シーク後を含め、元の字幕タイミングに従います。
 
@@ -1137,6 +1149,14 @@ CC ボタンで、現在の動画の表示・非表示を切り替えられま�
   <string name="morphe_dual_captions_enabled_title">二ヶ国語字幕</string>
   <string name="morphe_secondary_caption_language_title">補助言語</string>
   <string name="morphe_secondary_caption_language_summary">「2か国語字幕」がオンの場合、言語を選択すると翻訳が有効になることがあります。アップロードされたトラックはタイミングとスタイルが保持されます。プロバイダーによる翻訳の場合、字幕テキストはGoogleまたはMicrosoftに送信されます</string>
+  <string name="morphe_bilingual_caption_channel_memory_title">チャンネルごとにバイリンガル字幕を記憶</string>
+  <string name="morphe_bilingual_caption_channel_memory_summary">通常の動画において、チャンネルごとにバイリンガル字幕スイッチを記憶します。選択内容が保存されていないチャンネルおよびショートは、デフォルトのスイッチを使用します。</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_title">チャンネルのバイリンガル選択をリセット</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_summary">現在のチャンネルまたはすべてのチャンネルで保存されたバイリンガル字幕の選択内容を削除します</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_message">現在のチャンネルに保存されたバイリンガル字幕の選択を解除して再びデフォルトの切り替えに従うようにしますか？それとも、すべてのチャンネルの選択を解除しますか？</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_current_done">現在のチャンネルのバイリンガル選択をクリアしました</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_empty">保存されたチャンネルのバイリンガル選択はありません</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_done">チャンネルのバイリンガル選択をクリアしました</string>
   <string name="morphe_stable_caption_blocks_title">安定した字幕ブロック</string>
   <string name="morphe_stable_caption_blocks_ai_hint">自動生成された字幕をブロック単位でグループ化し、単語ごとの変更を減らします</string>
   <string name="morphe_stable_caption_blocks_summary">タイミングとスペースに余裕がある場合、自動字幕をブロック単位で表示します</string>
@@ -1890,7 +1910,7 @@ Automotive レイアウト
   <string name="morphe_liquid_glass_menus_title">メニューとポップアップ</string>
   <string name="morphe_liquid_glass_miniplayer_summary">ミニマリスティックなガラス製ミニプレーヤーにリキッドガラスを適用します</string>
   <string name="morphe_liquid_glass_navigation_bar_summary">ガラス製ナビゲーションバーにリキッドガラスを適用します</string>
-  <string name="morphe_liquid_glass_player_buttons_summary">プレイヤーボタンとビデオ時間にリキッドガラスを適用します</string>
+  <string name="morphe_liquid_glass_player_buttons_summary">プレイヤーボタン、ビデオ時間、シークバーサムネイルのテキストにリキッドガラスを適用します</string>
   <string name="morphe_liquid_glass_miniplayer_buttons_summary">ミニプレイヤーのボタンにリキッドガラスを適用します</string>
   <string name="morphe_liquid_glass_quick_actions_summary">フルスクリーンクイックアクションにリキッドガラスを適用します</string>
   <string name="morphe_liquid_glass_skip_buttons_summary">SponsorBlockのスキップボタンにリキッドガラスを適用します</string>
@@ -2074,8 +2094,12 @@ Automotive レイアウト
   <string name="morphe_fullscreen_video_alignment_entry_top">上</string>
   <string name="morphe_fullscreen_video_alignment_entry_center">中央</string>
   <string name="morphe_fullscreen_video_alignment_entry_bottom">下</string>
+  <string name="morphe_fullscreen_video_alignment_entry_automatic">自動 (カメラを回避)</string>
+  <string name="morphe_fullscreen_video_alignment_offset_title">オプションの 16:9 オフセット</string>
+  <string name="morphe_fullscreen_video_alignment_offset_summary">カメラがまだビデオを覆っている場合を除き、0 のままにしてください。横向きの 16:9 ビデオをこのピクセル分移動させ、その他のアスペクト比のビデオもそれに合わせて移動させます。逆方向に移動させるには負の数を入力してください。Android がカメラのカットアウトを報告している画面では効果はありません</string>
+  <string name="morphe_fullscreen_video_alignment_offset_hint">カメラがビデオを覆っている場合は、「ビデオ」→「写真」にある「オプションの 16:9 オフセット」を変更してください</string>
   <string name="morphe_fullscreen_video_alignment_button_title">「ビデオの配置」ボタンを表示</string>
-  <string name="morphe_fullscreen_video_alignment_button_summary">タップして全画面表示での上、中央、下を切り替えます</string>
+  <string name="morphe_fullscreen_video_alignment_button_summary">タップして、フルスクリーン時の「上」、「中央」、「下」、「自動」を切り替えます</string>
   <string name="morphe_fullscreen_video_scale_title">全画面ビデオのスケール</string>
   <string name="morphe_fullscreen_video_scale_ai_hint">ズームまたはクロップして黒い帯を消し、画面全体に表示します</string>
   <string name="morphe_fullscreen_video_scale_entry_default">デフォルト</string>
@@ -2244,6 +2268,12 @@ Automotive レイアウト
   <string name="morphe_hide_status_bar_mode_entry_always">常に適用</string>
   <string name="morphe_hide_status_bar_avoid_cutout_title">プレイヤーをディスプレイカットアウトの下に配置</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">ステータスバーを非表示にした際、ポートレートビデオプレイヤーをディスプレイカットアウトの下に移動させ、上部に空白のバーを残します。これをオフにすると、ビデオがカットアウトの背後まで画面いっぱいに表示されます</string>
+  <!-- layout.topbar.glassTopBarPatch -->
+  <string name="morphe_top_bar_glass_title">ガラス風トップバー</string>
+  <string name="morphe_top_bar_glass_summary">ホーム画面で、ビデオがトップバーとステータスバーの背後でスクロールし、ガラス越しのようにぼかして表示されます。Android 12以降が必要です</string>
+  <string name="morphe_top_bar_glass_opacity_summary">ガラス風トップバーの透明度を設定します (0が透明、100が不透明)</string>
+  <string name="morphe_top_bar_glass_fade_title">ガラス風トップバーをフェードアウトさせる</string>
+  <string name="morphe_top_bar_glass_fade_summary">ガラス部分がトップバーの少し下まで配置され、端で終わるのではなく、そこでフェードアウトします</string>
   <!-- layout.theme.themePatch -->
   <string name="morphe_gradient_loading_screen_title">グラデーションの読み込み画面を有効化</string>
   <string name="morphe_gradient_loading_screen_summary">読み込み画面の背景を、「単色の背景」から「グラデーションの背景」に変更します</string>

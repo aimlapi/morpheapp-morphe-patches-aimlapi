@@ -212,6 +212,8 @@ Folder ekspor: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Sembunyikan bagian \'Anda mungkin juga suka\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Sembunyikan rak \'Unduhan Anda\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Sembunyikan tombol pengalih Audio / Video</string>
+  <string name="morphe_music_hide_player_arrows_title">Sembunyikan panah pemutar</string>
+  <string name="morphe_music_hide_player_arrows_summary">Menyembunyikan panah tombol ciut, judul lagu, dan lirik langsung. Mengetuknya tetap berfungsi</string>
   <string name="morphe_music_hide_repeat_button_title">Sembunyikan tombol Ulangi</string>
   <string name="morphe_music_hide_shuffle_button_title">Sembunyikan tombol Acak</string>
   <string name="morphe_music_hide_comments_context_title">Sembunyikan pesan konteks</string>

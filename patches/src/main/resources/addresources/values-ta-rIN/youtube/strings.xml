@@ -500,7 +500,7 @@ Settings-ஐ அணுக, Navigation → Toolbar → Show Settings button வ�
   <string name="morphe_glass_player_control_buttons_title">கண்ணாடி பிளேயர் கட்டுப்பாடுகளின் பின்னணி</string>
   <string name="morphe_glass_player_control_buttons_summary">பிளேயர் கட்டுப்பாடுகளின் பின்னணியை உறைந்த கண்ணாடி போல வரையும். அதை எங்கு பயன்படுத்த வேண்டும் என்பதை கீழே தேர்வு செய்யவும். இதற்கு ஆண்ட்ராய்டு 12 அல்லது அதற்குப் பிந்தைய பதிப்பு தேவைப்படுகிறது</string>
   <string name="morphe_glass_player_controls_player_buttons_title">பிளேயர் பொத்தான்கள்</string>
-  <string name="morphe_glass_player_controls_player_buttons_summary">பிளேயர் பொத்தான்களையும் வீடியோ நேரத்தையும் கண்ணாடி போல வரையும்</string>
+  <string name="morphe_glass_player_controls_player_buttons_summary">பிளேயர் பொத்தான்கள், வீடியோ நேரம் மற்றும் சீக் பார் தம்ப்நெயில்களின் உரைகளை கண்ணாடி போன்ற தோற்றத்தில் வரைகிறது</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_title">மினிபிளேயர் பொத்தான்கள்</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_summary">குறைந்தபட்ச மினிபிளேயரின் பொத்தான்களை கண்ணாடி போல வரையும், மற்றும் அனைத்து மினிபிளேயர்களின் பொத்தான்களுக்கும் திரவக் கண்ணாடியை அனுமதிக்கிறது</string>
   <string name="morphe_glass_player_controls_quick_actions_title">முழுத்திரை விரைவுச் செயல்கள்</string>
@@ -531,6 +531,11 @@ Settings-ஐ அணுக, Navigation → Toolbar → Show Settings button வ�
   <string name="morphe_auto_captions_style_entry_default">இயல்பானது</string>
   <string name="morphe_caption_known_audio_languages_title">தெரிந்த மொழிகள்</string>
   <string name="morphe_caption_known_audio_languages_summary">உங்களுக்குப் புரிந்த மொழிகளுக்கான தானியங்கி தலைப்புகளை மறைக்கவும்</string>
+  <string name="morphe_caption_channel_memory_title">சேனல் வாரியாகப் பயன்பாட்டுக்குரப்புகளை நினைவில் கொள்க</string>
+  <string name="morphe_caption_channel_memory_summary">சாதாரண வீடியோக்களில் ஒவ்வொரு சேனலுக்கும் நீங்கள் தேர்ந்தெடுத்த பயன்பாட்டுக்குரப்புகள் ஆன் அல்லது ஆஃப் என்பதை இது நினைவில் கொள்கிறது. தேர்வு சேமிக்கப்படாத சேனல்கள் அவற்றின் தானியங்கி அமைப்பைப் பயன்படுத்தும்.</string>
+  <string name="morphe_caption_channel_memory_reset_title">சேனல் பயன்பாட்டுக்குரப்பு தேர்வுகளை மீட்டமைக்கவும்</string>
+  <string name="morphe_caption_channel_memory_reset_summary">தற்போதைய சேனல் அல்லது அனைத்து சேனல்களுக்கும் சேமிக்கப்பட்ட பயன்பாட்டுக்குரப்பு தேர்வுகளை மறந்துவிடுங்கள்</string>
+  <string name="morphe_caption_channel_memory_reset_message">தற்போதைய சேனலுக்கான சேமிக்கப்பட்ட பயன்பாட்டுக்குரப்பு தேர்வை மறந்துவிட்டு மீண்டும் தானியங்கி அமைப்புகளைப் பின்பற்ற வேண்டுமா, அல்லது அனைத்து சேனல்களுக்கான தேர்வுகளையும் மறந்துவிட வேண்டுமா?</string>
   <string name="morphe_caption_regular_videos">சாதாரண வீடியோக்கள்</string>
   <string name="morphe_shorts_auto_captions_style_entry_inherit">சாதாரண வீடியோக்களைப் போலவே</string>
   <string name="morphe_caption_link_shorts">Shorts-க்கு இதே அமைப்பைப் பயன்படுத்தவும்</string>
@@ -565,9 +570,6 @@ Settings-ஐ அணுக, Navigation → Toolbar → Show Settings button வ�
   <string name="morphe_community_captions_error">சமூக துணைத்தலைப்புகளை ஏற்ற முடியவில்லை. தற்போதைய துணைத்தலைப்புகள் அப்படியே வைக்கப்படும்</string>
   <string name="morphe_community_captions_ready">இந்த வீடியோவிற்கு சமூக துணைத்தலைப்புகள் அமைக்கப்பட்டுள்ளன</string>
   <string name="morphe_captions_about_automatic_visibility_title">தானியங்கி தெரிவுத்திறன்</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"இயல்பானது YouTube-ஐப் பின்பற்றும். Shorts-க்கு வேறு பயன்முறையைத் தேர்ந்தெடுக்க, தானியங்கி தலைப்புகளைத் திறந்து \"Shorts-க்கு இதே அமைப்பைப் பயன்படுத்தவும்\" என்பதை முடக்கவும். ஒவ்வொரு தாவலிலும் ஒரு பயன்முறையைத் தேர்ந்தெடுத்து, சேமி என்பதைத் தட்டவும்.
-
-CC பொத்தான் தற்போதைய வீடியோவின் தெரிவுத்திறனை மாற்றும். அடுத்த வீடியோ அதன் தானியங்கி அமைப்பைப் பயன்படுத்தும்."</string>
   <string name="morphe_captions_about_languages_title">மொழி விருப்பத்தேர்வுகள்</string>
   <string name="morphe_captions_about_languages_summary">"விருப்பமான மொழிகளை முன்னுரிமை வரிசையில் அடுக்குங்கள். முதலில் கிடைக்கும் தேர்வு பயன்படுத்தப்படும். ஆப் மொழி உங்கள் தற்போதைய ஆப் மொழியைப் பின்பற்றுகிறது; அசல் வீடியோ மொழி ஒரு நிலையான மொழியை விட வீடியோவைப் பின்பற்றுகிறது.
 
@@ -1129,7 +1131,7 @@ YouTube CC ஆஃப் செய்யப்பட்டிருந்தா�
   <string name="morphe_liquid_glass_menus_title">மெனுக்கள் மற்றும் பாப்அப்கள்</string>
   <string name="morphe_liquid_glass_miniplayer_summary">கிளாஸ் மினிமலிஸ்டிக் மினிபிளேயருக்கு லிக்விட் கிளாஸைப் பயன்படுத்துகிறது</string>
   <string name="morphe_liquid_glass_navigation_bar_summary">கிளாஸ் நேவிகேஷன் பாரிற்கு லிக்விட் கிளாஸைப் பயன்படுத்துகிறது</string>
-  <string name="morphe_liquid_glass_player_buttons_summary">பிளேயர் பொத்தான்கள் மற்றும் வீடியோ நேரத்திற்கு லிக்விட் கிளாஸைப் பயன்படுத்துகிறது</string>
+  <string name="morphe_liquid_glass_player_buttons_summary">பிளேயர் பொத்தான்கள், வீடியோ நேரம் மற்றும் சீக் பார் தம்ப்நெயில்களின் உரைகளுக்கு லிக்விட் கிளாஸ் விளைவை வழங்குகிறது</string>
   <string name="morphe_liquid_glass_miniplayer_buttons_summary">மினிபிளேயர் பொத்தான்களுக்கு லிக்விட் கிளாஸைப் பயன்படுத்துகிறது</string>
   <string name="morphe_liquid_glass_quick_actions_summary">முழுத்திரை விரைவு செயல்களுக்கு லிக்விட் கிளாஸைப் பயன்படுத்துகிறது</string>
   <string name="morphe_liquid_glass_skip_buttons_summary">SponsorBlock ஸ்கிப் பொத்தான்களுக்கு லிக்விட் கிளாஸைப் பயன்படுத்துகிறது</string>
@@ -1248,8 +1250,12 @@ YouTube CC ஆஃப் செய்யப்பட்டிருந்தா�
   <string name="morphe_fullscreen_video_alignment_entry_top">மேலே</string>
   <string name="morphe_fullscreen_video_alignment_entry_center">மையம்</string>
   <string name="morphe_fullscreen_video_alignment_entry_bottom">கீழே</string>
+  <string name="morphe_fullscreen_video_alignment_entry_automatic">தானியங்கி (கேமராவைத் தவிர்க்கவும்)</string>
+  <string name="morphe_fullscreen_video_alignment_offset_title">விருப்பத்தேர்வு 16:9 ஆஃப்செட்</string>
+  <string name="morphe_fullscreen_video_alignment_offset_summary">கேமரா இன்னும் வீடியோவை மறைத்தால் ஒழிய 0-லேயே விடவும். இது லேண்ட்ஸ்கேப் பயன்முறையில் 16:9 வீடியோக்களை இத்தனை பிக்சல்கள் நகர்த்தும், மேலும் பிற ஆஸ்பெக்ட் ரேஷியோ கொண்ட வீடியோக்களை அதற்கேற்ப சரிசெய்யும். அவற்றை மறுதிசையில் நகர்த்த எதிர்மறை எண்ணைப் பயன்படுத்தவும். ஆண்ட்ராய்டு கேமரா கட்-அவுட்டை அறிவிக்கும் திரைகளில் இது எந்த விளைவையும் ஏற்படுத்தாது</string>
+  <string name="morphe_fullscreen_video_alignment_offset_hint">கேமரா வீடியோவை மறைத்தால், வீடியோ → படம் என்பதில் \'விருப்பத்தேர்வு 16:9 ஆஃப்செட்\'-ஐ மாற்றவும்</string>
   <string name="morphe_fullscreen_video_alignment_button_title">வீடியோ சீரமைப்பு பொத்தானைக் காட்டு</string>
-  <string name="morphe_fullscreen_video_alignment_button_summary">முழுத்திரையில் மேல், மையம் மற்றும் கீழ் ஆகியவற்றை மாற்றத் தட்டுங்கள்</string>
+  <string name="morphe_fullscreen_video_alignment_button_summary">முழுத்திரையில் மேல், மையம், கீழ் மற்றும் தானியங்கி ஆகியவற்றை மாற்றத் தட்டவும்</string>
   <string name="morphe_fullscreen_video_scale_ai_hint">கருப்புப் பட்டைகளை நீக்கி முழுத் திரையையும் நிரப்ப ஜூம் அல்லது கிராப் செய்யவும்</string>
   <!-- layout.player.fullscreen.openVideosFullscreenPatch -->
   <string name="morphe_open_videos_fullscreen_ai_hint">ஒவ்வொரு வீடியோவையும் முழுத் திரை லேண்ட்ஸ்கேப் முறையில் தொடங்கவும்</string>
@@ -1354,6 +1360,12 @@ YouTube CC ஆஃப் செய்யப்பட்டிருந்தா�
   <!-- layout.statusbar.hideStatusBarPatch -->
   <string name="morphe_hide_status_bar_avoid_cutout_title">டிஸ்ப்ளே கட்அவுட்டுக்கு கீழே பிளேயரை வைத்திருங்கள்</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">ஸ்டேட்டஸ் பார் மறைக்கப்பட்டிருக்கும் போது, போர்ட்ரெய்ட் வீடியோ பிளேயரை டிஸ்ப்ளே கட்அவுட்டுக்கு கீழே நகர்த்தும், இதனால் மேலே ஒரு காலியான பார் இருக்கும். வீடியோ கட்அவுட்டுக்கு பின்னால் திரையை முழுமையாக நிரப்ப இதை ஆஃப் செய்யவும்</string>
+  <!-- layout.topbar.glassTopBarPatch -->
+  <string name="morphe_top_bar_glass_title">கண்ணாடி மேல் பட்டை</string>
+  <string name="morphe_top_bar_glass_summary">முகப்புப் பக்கத்தில், வீடியோக்கள் மேல் பட்டை மற்றும் நிலைப்பட்டைக்குப் பின்னால் நகரும், மேலும் அவை கண்ணாடியைப் போல அவற்றின் வழியாக மங்கலாகத் தோன்றும். இதற்கு ஆண்ட்ராய்டு 12 அல்லது அதற்குப் பிந்தைய பதிப்பு தேவை</string>
+  <string name="morphe_top_bar_glass_opacity_summary">கண்ணாடி மேல் பட்டையின் வெளிப்படைத்தன்மை அளவை மாற்றியமைக்கவும் (0 என்பது வெளிப்படையானது, 100 என்பது ஒளிபுகாதது)</string>
+  <string name="morphe_top_bar_glass_fade_title">கண்ணாடி மேல் பட்டையை மங்கச் செய்யவும்</string>
+  <string name="morphe_top_bar_glass_fade_summary">கண்ணாடி மேல் பட்டைக்கு சற்று கீழே அமைந்து அங்கிருந்து மறைந்து போகிறது, ஒரு விளிம்புடன் முடிவதற்குப் பதிலாக</string>
   <!-- layout.theme.themePatch -->
   <string name="morphe_seekbar_custom_color_ai_hint">வீடியோ முன்னேற்றப் பட்டையின் நிறம், இது இயல்பாக சிவப்பு நிறத்தில் இருக்கும்</string>
   <string name="morphe_splash_screen_duration_title">தொடக்க அனிமேஷன் கால அளவு</string>

@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">O quanto os cartões na pilha desaparecem no plano de fundo. 0 desativa a função</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Desfoque da pilha</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Quantos cartões na pilha ficam desfocados. 0 desativa a função</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Prévia de um cartão de postagem</string>
+  <string name="morphe_post_card_style_title">Estilo do cartão de postagem</string>
+  <string name="morphe_post_card_style_summary">Como as postagens com imagem, galeria ou vídeo aparecem nos feeds</string>
+  <string name="morphe_post_card_style_entry_reddit">Padrão do Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Fade suave</string>
+  <string name="morphe_post_card_style_entry_match">Combinação de cores</string>
+  <string name="morphe_post_card_style_entry_full">Imagem completa</string>
+  <string name="morphe_post_card_buttons_title">Botões do cartão</string>
+  <string name="morphe_post_card_buttons_summary">Vidro para os botões flutuantes sobre a imagem. Fosco e Desfoque de Cor do que está atrás deles no Android 14 e versões mais recentes</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Fosco</string>
+  <string name="morphe_post_card_buttons_entry_clear">Transparente</string>
+  <string name="morphe_post_card_buttons_entry_color">Cor</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatares de alta qualidade</string>
   <string name="morphe_high_quality_avatars_summary">Mostra os avatares dos usuários em resolução total</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Guardar</string>
   <string name="morphe_quick_button_entry_follow">Seguir publicação</string>
   <string name="morphe_quick_button_entry_hide">Ocultar</string>
+  <string name="morphe_quick_buttons_action_failed">Não foi possível executar esta ação. Tente o botão Compartilhar.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Desativar janela pop-up de captura de ecrã</string>
   <string name="morphe_disable_screenshot_popup_summary">Desativa a janela pop-up que aparece ao tirar uma captura de ecrã</string>
@@ -829,6 +843,7 @@ Para usar uma versão mais antiga, você deve &lt;b&gt;desinstalar&lt;/b&gt; o R
   <string name="morphe_feed_screen_title">Recomendações</string>
   <string name="morphe_feed_screen_summary">Abas iniciais, atualização, layout, cartões de post, prateleiras e pesquisa</string>
   <string name="morphe_feed_section_layout_title">Layout</string>
+  <string name="morphe_feed_section_post_card_style_title">Estilo do cartão do post</string>
   <string name="morphe_feed_section_post_card_title">Cartão de post</string>
   <string name="morphe_feed_section_refresh_title">Atualização e rolagem</string>
   <string name="morphe_feed_section_search_title">Pesquisar</string>

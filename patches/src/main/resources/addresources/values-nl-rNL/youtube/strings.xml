@@ -846,7 +846,7 @@ Om toegang te krijgen tot Instellingen, schakel de Instellingen-knop in via:
   <string name="morphe_glass_player_control_buttons_title">Achtergrond van glazen spelerbediening</string>
   <string name="morphe_glass_player_control_buttons_summary">Tekent de achtergrond van de spelersbediening als matglas. Kies hieronder waar dit moet worden gebruikt. Vereist Android 12 of hoger</string>
   <string name="morphe_glass_player_controls_player_buttons_title">Spelerknoppen</string>
-  <string name="morphe_glass_player_controls_player_buttons_summary">Tekent de spelerknoppen en de videotijd als glas</string>
+  <string name="morphe_glass_player_controls_player_buttons_summary">Tekent de spelersknoppen, de videotijd en de teksten van de seekbar-miniaturen als glas</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_title">Miniplayer-knoppen</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_summary">Tekent de knoppen van de minimalistische miniplayer als glas, en staat vloeibaar glas toe voor de knoppen van alle miniplayers</string>
   <string name="morphe_glass_player_controls_quick_actions_title">Snelle acties voor volledig scherm</string>
@@ -881,6 +881,16 @@ Om toegang te krijgen tot Instellingen, schakel de Instellingen-knop in via:
   <string name="morphe_auto_captions_style_entry_4">Weergeven wanneer gedempt</string>
   <string name="morphe_caption_known_audio_languages_title">Bekende talen</string>
   <string name="morphe_caption_known_audio_languages_summary">Verberg automatische ondertitels voor talen die je begrijpt</string>
+  <string name="morphe_caption_channel_memory_title">Ondertiteling per kanaal onthouden</string>
+  <string name="morphe_caption_channel_memory_summary">Onthoudt of je handmatige ondertiteling voor elk kanaal in reguliere video\'s aan of uit hebt staan. Kanalen zonder opgeslagen keuze gebruiken hun automatische instelling.</string>
+  <string name="morphe_caption_channel_memory_reset_title">Keuzes voor ondertiteling per kanaal resetten</string>
+  <string name="morphe_caption_channel_memory_reset_summary">Vergeet opgeslagen keuzes voor ondertiteling voor het huidige kanaal of alle kanalen</string>
+  <string name="morphe_caption_channel_memory_reset_message">Vergeet de opgeslagen keuze voor ondertiteling voor het huidige kanaal zodat deze opnieuw de automatische instellingen volgt, of vergeet de keuzes voor alle kanalen?</string>
+  <string name="morphe_caption_channel_memory_current_channel">Huidig kanaal</string>
+  <string name="morphe_caption_channel_memory_all_channels">Alle kanalen</string>
+  <string name="morphe_caption_channel_memory_reset_current_done">Huidige keuze voor ondertiteling van kanaal gewist</string>
+  <string name="morphe_caption_channel_memory_reset_empty">Geen keuzes voor ondertiteling van kanalen opgeslagen</string>
+  <string name="morphe_caption_channel_memory_reset_done">Keuzes voor ondertiteling van kanalen gewist</string>
   <string name="morphe_caption_regular_videos">Gewone video\'s</string>
   <string name="morphe_shorts_auto_captions_style_entry_inherit">Hetzelfde als bij gewone video\'s</string>
   <string name="morphe_caption_link_shorts">Gebruik dezelfde instelling voor Shorts</string>
@@ -928,9 +938,9 @@ Om toegang te krijgen tot Instellingen, schakel de Instellingen-knop in via:
   <string name="morphe_community_captions_error">Community-ondertitelingen konden niet worden geladen. De huidige ondertitelingen worden behouden</string>
   <string name="morphe_community_captions_ready">Community-ondertitels zijn ingesteld voor deze video</string>
   <string name="morphe_captions_about_automatic_visibility_title">Zichtbaarheid van automatische ondertitels</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"De standaardinstelling volgt YouTube. Om een andere modus voor Shorts te kiezen, open je Automatische ondertitels en schakel je \"Gebruik dezelfde instelling voor Shorts\" uit. Kies een modus op elk tabblad en tik vervolgens op Opslaan.
+  <string name="morphe_captions_about_automatic_visibility_summary">"Standaard volgt YouTube. Om een andere modus voor Shorts te kiezen, open je Automatische ondertiteling en schakel je \"Dezelfde instelling voor Shorts gebruiken\" uit. Kies een modus op elk tabblad en tik op Opslaan.
 
-De CC-knop wijzigt de zichtbaarheid voor de huidige video. De volgende video gebruikt de automatische instelling."</string>
+De CC-knop wijzigt de zichtbaarheid voor de huidige video. Als 'Ondertitels per kanaal onthouden' is ingeschakeld, worden keuzes voor normale video's voor dat kanaal opgeslagen en overschrijven deze de automatische instelling. Kanalen zonder opgeslagen keuze gebruiken hun automatische instelling. Het wijzigen van de modus voor normale video's of het gebruiken van 'Keuzes voor ondertiteling van kanalen resetten' wist opgeslagen kanaalkeuzes."</string>
   <string name="morphe_captions_about_languages_title">Taalvoorkeuren</string>
   <string name="morphe_captions_about_languages_summary">"Rangschik de voorkeurstalen op volgorde van prioriteit. De eerste beschikbare keuze wordt gebruikt. De app-taal volgt je huidige app-taal; de oorspronkelijke videotaal volgt de video in plaats van een vaste taal.
 
@@ -938,9 +948,11 @@ Bekende talen verbergt automatisch ingeschakelde ondertitels wanneer de huidige 
 
 Gebruik het menu 'Automatisch vertalen' om favorieten te rangschikken en te kiezen of recente of aanvullende talen verschijnen. Sla je taalwijzigingen op voordat je het scherm verlaat."</string>
   <string name="morphe_captions_about_bilingual_title">Tweetalige ondertitels</string>
-  <string name="morphe_captions_about_bilingual_summary">"Kies een secundaire taal. Als tweetalige ondertitels al zijn ingeschakeld in het spelermenu, kan dit na een herstart de vertaling activeren.
+  <string name="morphe_captions_about_bilingual_summary">"Kies een secundaire taal. Als tweetalige ondertiteling al is ingeschakeld in het spelermenu, kan dit na een herstart de vertaling activeren.
 
-Geüploade tracks behouden hun timing en stijlen. Als een track niet beschikbaar is of traag laadt, kan elke taal worden vertaald door Google of Microsoft. Hiervoor wordt de tekst van de ondertitels naar de service verzonden.
+Geüploade tracks behouden hun timing en stijlen. Als een track niet beschikbaar is of traag laadt, kan een van beide talen worden vertaald door Google of Microsoft. Hiervoor wordt de tekst van de ondertiteling naar de service verzonden.
+
+Met de optie 'Tweetalige ondertiteling per kanaal onthouden' wordt de schakelaar voor tweetalige ondertiteling in het spelermenu alleen voor dat kanaal opgeslagen, zonder de standaardinstelling voor andere kanalen te wijzigen. Kanalen zonder opgeslagen keuze behouden de standaardinstelling.
 
 Statusberichten laten u weten wanneer de tweede taal wordt voorbereid of niet beschikbaar is"</string>
   <string name="morphe_captions_about_stable_title">Stabiele blokken ondertiteling</string>
@@ -1135,6 +1147,14 @@ Er moet een transcript beschikbaar zijn. SRT en WebVTT maken gebruik van de besc
   <string name="morphe_dual_captions_enabled_title">Tweetalige ondertitelingen</string>
   <string name="morphe_secondary_caption_language_title">Secundaire taal</string>
   <string name="morphe_secondary_caption_language_summary">Het kiezen van een taal kan vertaling activeren als Tweetalige ondertitelingen is ingeschakeld. Geüploade tracks behouden hun timing en stijlen. Voor providervertaling wordt de tekst van de ondertiteling naar Google of Microsoft verzonden</string>
+  <string name="morphe_bilingual_caption_channel_memory_title">Tweetalige ondertiteling per kanaal onthouden</string>
+  <string name="morphe_bilingual_caption_channel_memory_summary">Onthoudt de schakelaar voor tweetalige ondertiteling voor elk kanaal in reguliere video\'s. Kanalen zonder opgeslagen keuze en Shorts gebruiken de standaardschakelaar.</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_title">Tweetalige kanaalkeuzes resetten</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_summary">Vergeet opgeslagen keuzes voor tweetalige ondertiteling voor het huidige kanaal of alle kanalen</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_message">Vergeet de opgeslagen keuze voor tweetalige ondertiteling voor het huidige kanaal zodat deze opnieuw de standaardschakelaar volgt, of vergeet de keuzes voor alle kanalen?</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_current_done">Tweetalige keuze voor het huidige kanaal gewist</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_empty">Geen tweetalige kanaalkeuzes opgeslagen</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_done">Tweetalige kanaalkeuzes gewist</string>
   <string name="morphe_stable_caption_blocks_title">Stabiele bijschriftblokken</string>
   <string name="morphe_stable_caption_blocks_ai_hint">Groepeer automatisch gegenereerde ondertitelingen in blokken om woord-voor-woord wijzigingen te verminderen</string>
   <string name="morphe_stable_caption_blocks_summary">Toon automatische ondertitelingen in blokken wanneer de timing en ruimte dat toelaten</string>
@@ -1888,7 +1908,7 @@ Om het 'Audio Track'-menu weer te geven, wijzig 'Spoof video streams' naar elke 
   <string name="morphe_liquid_glass_menus_title">Menu\'s en pop-ups</string>
   <string name="morphe_liquid_glass_miniplayer_summary">Past liquid glass toe aan de minimalistische glazen miniplayer</string>
   <string name="morphe_liquid_glass_navigation_bar_summary">Past liquid glass toe aan de glazen navigatiebalk</string>
-  <string name="morphe_liquid_glass_player_buttons_summary">Past vloeibaar glas toe op de knoppen van de speler en de videotijd</string>
+  <string name="morphe_liquid_glass_player_buttons_summary">Past vloeibaar glas toe op de spelersknoppen, de videotijd en de teksten van de seekbar-miniaturen</string>
   <string name="morphe_liquid_glass_miniplayer_buttons_summary">Past vloeibaar glas toe op de knoppen van de geminimaliseerde speler</string>
   <string name="morphe_liquid_glass_quick_actions_summary">Past vloeibaar glas toe op de snelacties in volledig scherm</string>
   <string name="morphe_liquid_glass_skip_buttons_summary">Past vloeibaar glas toe op de SponsorBlock-overslaapknoppen</string>
@@ -2072,8 +2092,12 @@ Om het 'Audio Track'-menu weer te geven, wijzig 'Spoof video streams' naar elke 
   <string name="morphe_fullscreen_video_alignment_entry_top">Boven</string>
   <string name="morphe_fullscreen_video_alignment_entry_center">Midden</string>
   <string name="morphe_fullscreen_video_alignment_entry_bottom">Onder</string>
+  <string name="morphe_fullscreen_video_alignment_entry_automatic">Automatisch (camera vermijden)</string>
+  <string name="morphe_fullscreen_video_alignment_offset_title">Optionele 16:9 offset</string>
+  <string name="morphe_fullscreen_video_alignment_offset_summary">Laat op 0 staan, tenzij de camera de video nog steeds bedekt. Verplaatst 16:9 video\'s met dit aantal pixels in landschapsmodus, en video\'s met andere beeldverhoudingen naar overeenkomst. Gebruik een negatief getal om ze de andere kant op te verplaatsen. Heeft geen effect op schermen waarop Android de camera-uitsparing rapporteert</string>
+  <string name="morphe_fullscreen_video_alignment_offset_hint">Als de camera de video bedekt, wijzig dan \'Optionele 16:9 offset\' onder Video → Afbeelding</string>
   <string name="morphe_fullscreen_video_alignment_button_title">Toon video-uitlijningsknop</string>
-  <string name="morphe_fullscreen_video_alignment_button_summary">Tik om te wisselen tussen Boven, Midden en Onder in volledig scherm</string>
+  <string name="morphe_fullscreen_video_alignment_button_summary">Tik om te wisselen tussen Boven, Midden, Onder en Automatisch in volledig scherm</string>
   <string name="morphe_fullscreen_video_scale_title">Videoschaal op volledig scherm</string>
   <string name="morphe_fullscreen_video_scale_ai_hint">Zoom in of crop om de zwarte balken te verwijderen en het hele scherm te vullen</string>
   <string name="morphe_fullscreen_video_scale_entry_default">Standaard</string>
@@ -2242,6 +2266,12 @@ Om het 'Audio Track'-menu weer te geven, wijzig 'Spoof video streams' naar elke 
   <string name="morphe_hide_status_bar_mode_entry_always">Altijd</string>
   <string name="morphe_hide_status_bar_avoid_cutout_title">Houd speler onder display-uitsparing</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">Verplaatst de portretvideospeler onder de display-uitsparing wanneer de statusbalk is verborgen, waardoor er een lege balk aan de bovenkant overblijft. Schakel dit uit om de video het scherm achter de uitsparing te laten vullen</string>
+  <!-- layout.topbar.glassTopBarPatch -->
+  <string name="morphe_top_bar_glass_title">Glazen bovenbalk</string>
+  <string name="morphe_top_bar_glass_summary">Op Home scrollen de video\'s achter de bovenbalk en de statusbalk en worden ze daar doorheen vervaagd als glas. Vereist Android 12 of nieuwer</string>
+  <string name="morphe_top_bar_glass_opacity_summary">Pas het transparantieniveau van de glazen bovenbalk aan (0 is transparant, 100 is ondoorzichtig)</string>
+  <string name="morphe_top_bar_glass_fade_title">Glazen bovenbalk uitfaden</string>
+  <string name="morphe_top_bar_glass_fade_summary">Het glas komt iets onder de bovenste balk en vervaagt daar, in plaats van te eindigen met een rand</string>
   <!-- layout.theme.themePatch -->
   <string name="morphe_gradient_loading_screen_title">Schakel het laden van het verloopscherm in</string>
   <string name="morphe_gradient_loading_screen_summary">Toont een verloop achtergrond op het laadscherm in plaats van een effen kleur</string>

@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Fela hlutann „Þér gæti líkað“</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Fela „Þínar niðurhalingar“-hilluna</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Fela Audio / Video rofann</string>
+  <string name="morphe_music_hide_player_arrows_title">Fela örvar spilarans</string>
+  <string name="morphe_music_hide_player_arrows_summary">Felur örvar samanbrotunarhnappins, lagatitilinn og beina texta laga. Smellið á þau virkar samt</string>
   <string name="morphe_music_hide_repeat_button_title">Fela endurtaka-hnappinn</string>
   <string name="morphe_music_hide_shuffle_button_title">Fela handahófshnappinn</string>
   <string name="morphe_music_hide_comments_context_title">Fela samhengis skilaboð</string>

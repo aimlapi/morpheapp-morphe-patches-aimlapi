@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Жинақтағы карточкалардың фонға қаншалықты сіңіп кететіні. 0 мәні оны өшіреді</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Стек бұлыңғыртылығы</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Стектегі карталардың қаншалықты бұлыңғырт болатыны. 0 мәні оны өшіреді</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Пост карточкасының алдын ала қарауы</string>
+  <string name="morphe_post_card_style_title">Пост карточкасының стилі</string>
+  <string name="morphe_post_card_style_summary">Суреті, галереясы немесе видеосы бар посттардың ленталарда қалай көрінетіні</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit әдепкі мәні</string>
+  <string name="morphe_post_card_style_entry_fade">Жұмсақ жойылу</string>
+  <string name="morphe_post_card_style_entry_match">Түсті сәйкестендіру</string>
+  <string name="morphe_post_card_style_entry_full">Толық сурет</string>
+  <string name="morphe_post_card_buttons_title">Карточка батырмалары</string>
+  <string name="morphe_post_card_buttons_summary">Сурет үстіндегі батырмаларға арналған шыны. Android 14 және одан жоғары нұсқаларда олардың артындағылар үшін күңгірт және түсті бұлдырлық</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Күңгірт</string>
+  <string name="morphe_post_card_buttons_entry_clear">Мөлдір</string>
+  <string name="morphe_post_card_buttons_entry_color">Түсті</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Жоғары сапалы аватарлар</string>
   <string name="morphe_high_quality_avatars_summary">Пайдаланушы аватарларын толық разрешениеде көрсетеді</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Сақтау</string>
   <string name="morphe_quick_button_entry_follow">Жазбаны бақылау</string>
   <string name="morphe_quick_button_entry_hide">Жасыру</string>
+  <string name="morphe_quick_buttons_action_failed">Бұл әрекетті орындау мүмкін болмады. «Бөлісу» батырмасын қолданып көріңіз.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Скриншот терезесін өшіру</string>
   <string name="morphe_disable_screenshot_popup_summary">Скриншот жасағанда пайда болатын терезені өшіреді</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">Лента</string>
   <string name="morphe_feed_screen_summary">Басты бет қойындылары, жаңарту, макет, жазба карточкалары, сөрелер және іздеу</string>
   <string name="morphe_feed_section_layout_title">Макет</string>
+  <string name="morphe_feed_section_post_card_style_title">Пост карточкасының стилі</string>
   <string name="morphe_feed_section_post_card_title">Жазба карточкасы</string>
   <string name="morphe_feed_section_refresh_title">Жаңарту және айналдыру</string>
   <string name="morphe_feed_section_search_title">Іздеу</string>

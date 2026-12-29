@@ -212,6 +212,8 @@ Izvozna mapa: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Skrij razdelek »Morda vam bodo všeč tudi«</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Skrij polico \"Vaši prenosovi\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Skrij Avdio / Video gumb za vklop/izklop</string>
+  <string name="morphe_music_hide_player_arrows_title">Skrij puščice predvajalnika</string>
+  <string name="morphe_music_hide_player_arrows_summary">Skrije puščice gumba za zapiranje, naslov pesmi in besedilo v živo. Dotikanje teh elementov še vedno deluje</string>
   <string name="morphe_music_hide_repeat_button_title">Skrij gumb Ponovi</string>
   <string name="morphe_music_hide_shuffle_button_title">Skrij gumb Naključno</string>
   <string name="morphe_music_hide_comments_context_title">Skrij kontekst sporočila</string>

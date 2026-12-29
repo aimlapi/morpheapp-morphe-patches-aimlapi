@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Թաքցնել «Ձեզ դուր կարող է գալ նաև» բաժինը</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Թաքցնել \"Ձեր ներբեռնումները\" դիպակը</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Թաքցնել Աուդիո / Վիդեո փոխանցիչը</string>
+  <string name="morphe_music_hide_player_arrows_title">Թաքցնել նվագարկիչի սլաքները</string>
+  <string name="morphe_music_hide_player_arrows_summary">Թաքցնում է փոքրացման կոճակի սլաքները, երգի վերնագիրը և ուղիղ եթերային տեքստերը: Դրանց վրա սեղմելը դեռևս աշխատում է</string>
   <string name="morphe_music_hide_repeat_button_title">Թաքցնել \"Կրկնել\" կոճակը</string>
   <string name="morphe_music_hide_shuffle_button_title">Թաքցնել \"Խառնել\" կոճակը</string>
   <string name="morphe_music_hide_comments_context_title">Թաքցնել համատեքստի հաղորդագրությունը</string>

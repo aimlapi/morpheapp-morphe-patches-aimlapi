@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Sejauh mana kad dalam tumpukan pudar ke latar belakang. 0 untuk menutupnya</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Kabur timbunan</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Berapa banyak kad dalam timbunan yang dikaburkan. 0 untuk mematikannya</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Pratonton pos kad</string>
+  <string name="morphe_post_card_style_title">Gaya pos kad</string>
+  <string name="morphe_post_card_style_summary">Cara hantaran dengan gambar, galeri atau video kelihatan dalam feed</string>
+  <string name="morphe_post_card_style_entry_reddit">Lalai Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Pudar lembut</string>
+  <string name="morphe_post_card_style_entry_match">Padanan warna</string>
+  <string name="morphe_post_card_style_entry_full">Gambar penuh</string>
+  <string name="morphe_post_card_buttons_title">Butang kad</string>
+  <string name="morphe_post_card_buttons_summary">Kaca untuk butang yang terapung di atas gambar. Kabur fros dan Warna apa yang ada di belakangnya pada Android 14 dan versi yang lebih baharu</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Fros</string>
+  <string name="morphe_post_card_buttons_entry_clear">Jelas</string>
+  <string name="morphe_post_card_buttons_entry_color">Warna</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatar berkualiti tinggi</string>
   <string name="morphe_high_quality_avatars_summary">Menunjukkan avatar pengguna dalam resolusi penuh</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Simpan</string>
   <string name="morphe_quick_button_entry_follow">Ikuti hantaran</string>
   <string name="morphe_quick_button_entry_hide">Sembunyi</string>
+  <string name="morphe_quick_buttons_action_failed">Tidak dapat menjalankan tindakan ini. Cuba butang Kongsi.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Nyahaktifkan popup tangkapan skrin</string>
   <string name="morphe_disable_screenshot_popup_summary">Nyahaktifkan popup yang muncul apabila mengambil tangkapan skrin</string>
@@ -829,6 +843,7 @@ Untuk menggunakan versi yang lebih lama, anda mesti &lt;b&gt;nyahpasang&lt;/b&gt
   <string name="morphe_feed_screen_title">Suapan</string>
   <string name="morphe_feed_screen_summary">Tab Utama, segar semula, tata letak, kad hantaran, rak dan carian</string>
   <string name="morphe_feed_section_layout_title">Tata letak</string>
+  <string name="morphe_feed_section_post_card_style_title">Gaya kad hantaran</string>
   <string name="morphe_feed_section_post_card_title">Kad hantaran</string>
   <string name="morphe_feed_section_refresh_title">Segar semula dan skrol</string>
   <string name="morphe_feed_section_search_title">Carian</string>

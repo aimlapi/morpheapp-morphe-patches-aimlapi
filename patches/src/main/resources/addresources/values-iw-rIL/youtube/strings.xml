@@ -848,7 +848,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_player_control_buttons_title">רקע זכוכית לפקדי הנגן</string>
   <string name="morphe_glass_player_control_buttons_summary">מצייר את הרקע של בקרים הנגן כזכוכית חלבית. בחרו למטה היכן להשתמש בזה. דורש Android 12 ומעלה</string>
   <string name="morphe_glass_player_controls_player_buttons_title">כפתורי נגן</string>
-  <string name="morphe_glass_player_controls_player_buttons_summary">מצייר את כפתורי הנגן ואת זמן הווידאו כזכוכית</string>
+  <string name="morphe_glass_player_controls_player_buttons_summary">מצייר את כפתורי הנגן, את זמן הווידאו ואת הטקסטים של התמונות הממוזערות בסרגל החיפוש כזכוכית</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_title">כפתורי מיני-נגן</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_summary">מצייר את הכפתורים של המיני-נגן המינימליסטי כזכוכית, ומאפשר זכוכית נוזלית עבור הכפתורים של כל המיני-נגנים</string>
   <string name="morphe_glass_player_controls_quick_actions_title">פעולות מהירות במסך מלא</string>
@@ -883,6 +883,16 @@ Second \"item\" text"</string>
   <string name="morphe_auto_captions_style_entry_4">הצג כשהשמע מושתק</string>
   <string name="morphe_caption_known_audio_languages_title">שפות מוכרות</string>
   <string name="morphe_caption_known_audio_languages_summary">הסתר כתוביות אוטומטיות לשפות שאתם מבינים</string>
+  <string name="morphe_caption_channel_memory_title">זכור כתוביות לפי ערוץ</string>
+  <string name="morphe_caption_channel_memory_summary">זוכר את הבחירה שלך להפעלה או כיבוי של כתוביות ידניות עבור כל ערוץ בסרטונים רגילים. ערוצים ללא בחירה שמורה ישתמשו בהגדרות האוטומטיות שלהם.</string>
+  <string name="morphe_caption_channel_memory_reset_title">איפוס בחירות כתוביות של ערוצים</string>
+  <string name="morphe_caption_channel_memory_reset_summary">שכח בחירות כתוביות שמורות עבור הערוץ הנוכחי או עבור כל הערוצים</string>
+  <string name="morphe_caption_channel_memory_reset_message">האם לשכוח את בחירת הכתוביות השמורה עבור הערוץ הנוכחי כך שיעקוב שוב אחר הגדרות אוטומטיות, או לשכוח בחירות עבור כל הערוצים?</string>
+  <string name="morphe_caption_channel_memory_current_channel">ערוץ נוכחי</string>
+  <string name="morphe_caption_channel_memory_all_channels">כל הערוצים</string>
+  <string name="morphe_caption_channel_memory_reset_current_done">בחירת הכתוביות לערוץ הנוכחי בוטלה</string>
+  <string name="morphe_caption_channel_memory_reset_empty">לא נשמרו בחירות כתוביות לערוצים</string>
+  <string name="morphe_caption_channel_memory_reset_done">בחירות הכתוביות לערוצים בוטלו</string>
   <string name="morphe_caption_regular_videos">סרטונים רגילים</string>
   <string name="morphe_shorts_auto_captions_style_entry_inherit">כמו בסרטונים רגילים</string>
   <string name="morphe_caption_link_shorts">השתמש באותה הגדרה עבור Shorts</string>
@@ -930,9 +940,9 @@ Second \"item\" text"</string>
   <string name="morphe_community_captions_error">לא ניתן היה לטעון כתוביות קהילה. הכתוביות הנוכחיות יישמרו</string>
   <string name="morphe_community_captions_ready">כתוביות קהילה הוגדרו לסרטון זה</string>
   <string name="morphe_captions_about_automatic_visibility_title">נראות אוטומטית</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"ברירת המחדל עוקבת אחרי YouTube. כדי לבחור מצב שונה עבור Shorts, פתח את \"כתוביות אוטומטיות\" וכבה את האפשרות \"השתמש באותה הגדרה עבור Shorts\". בחר מצב בכל לשונית, ואז הקש על שמירה.
+  <string name="morphe_captions_about_automatic_visibility_summary">"ברירת המחדל עוקבת אחר YouTube. כדי לבחור מצב שונה עבור Shorts, פתח את \"כתוביות אוטומטיות\" וכבה את \"השתמש באותה הגדרה עבור Shorts\". בחר מצב בכל לשונית, ולאחר מכן הקש על שמירה.
 
-כפתור ה-CC משנה את הנראות עבור הסרטון הנוכחי. הסרטון הבא ישתמש בהגדרת האוטומציה שלו."</string>
+כפתור ה-CC משנה את הנראות עבור הסרטון הנוכחי. כאשר האפשרות \"זכור כתוביות לפי ערוץ\" מופעלת, הבחירות עבור סרטונים רגילים נשמרות עבור אותו ערוץ ודורסות את ההגדרה האוטומטית שלו. ערוצים ללא בחירה שמורה משתמשים בהגדרה האוטומטית שלהם. שינוי מצב הסרטונים הרגילים או שימוש ב\"איפוס בחירות כתוביות לערוץ\" מנקה את בחירות הערוץ השמורות."</string>
   <string name="morphe_captions_about_languages_title">העדפות שפה</string>
   <string name="morphe_captions_about_languages_summary">"סדרו את השפות המועדפות לפי סדר עדיפויות. הבחירה הראשונה הזמינה היא זו שתשמש. שפת האפליקציה תتبع את שפת האפליקציה הנוכחית שלך; שפת הווידאו המקורית תتبع את הווידאו ולא שפה קבועה.
 
@@ -942,9 +952,11 @@ Second \"item\" text"</string>
   <string name="morphe_captions_about_bilingual_title">כתוביות דו-לשוניות</string>
   <string name="morphe_captions_about_bilingual_summary">"בחר שפה משנית. אם כתוביות דו-לשוניות כבר מופעלות בתפריט הנגן, פעולה זו עשויה להפעיל תרגום לאחר הפעלה מחדש.
 
-רצועות שהועלו שומרות על התזמון והסגנונות שלהן. אם רצועה אינה זמינה או נטענת לאט, ייתכן שאחת השפות תתורגם על ידי Google או Microsoft. פעולה זו שולחת את טקסט הכתוביות לשירות.
+רצועות שהועלו שומרות על התזמון והסגנון שלהן. אם רצועה אינה זמינה או נטענת באיטיות, ייתכן שאחת השפות תתורגם על ידי Google או Microsoft. פעולה זו שולחת את טקסט הכתוביות לשירות.
 
-הודעות סטטוס מיידעות אותך כאשר השפה השנייה נערכת או אינה זמינה"</string>
+כאשר האפשרות \"זכור כתוביות דו-לשוניות לפי ערוץ\" מופעלת, מתג הכתוביות הדו-לשוניות בתפריט הנגן נשמר רק עבור אותו ערוץ מבלי לשנות את ברירת המחדל עבור ערוצים אחרים. ערוצים ללא בחירה שמורה ישמרו על ברירת המחדל.
+
+הודעות סטטוס יעדכנו אותך כאשר השפה השנייה נערכת או אינה זמינה"</string>
   <string name="morphe_captions_about_stable_title">בלוקי כתוביות יציבים</string>
   <string name="morphe_captions_about_stable_summary">"הפעל את 'בלוקים יציבים לכתוביות' כדי לקרוא כתוביות אוטומטיות נתמכות בבלוקים שלמים במקום במקטעים המשתנים בתדירות גבוהה. הבלוקים עוקבים אחר תזמון הכתוביות המקורי, כולל לאחר קפיצה במיקום הסרטון.
 
@@ -1137,6 +1149,14 @@ Second \"item\" text"</string>
   <string name="morphe_dual_captions_enabled_title">כתוביות דו-לשוניות</string>
   <string name="morphe_secondary_caption_language_title">שפה משנית</string>
   <string name="morphe_secondary_caption_language_summary">בחירת שפה עשויה להפעיל תרגום אם אפשרות כתוביות דו-לשוניות מופעלת. ערוצים שהועלו שומרים על התזמון והסגנונות שלהם. עבור תרגום של ספק, טקסט הכתוביות נשלח ל-Google או ל-Microsoft</string>
+  <string name="morphe_bilingual_caption_channel_memory_title">זכור כתוביות דו-לשוניות לפי ערוץ</string>
+  <string name="morphe_bilingual_caption_channel_memory_summary">זוכר את מתג הכתוביות הדו-לשוניות עבור כל ערוץ בסרטונים רגילים. ערוצים ללא בחירה שמורה, ו-Shorts, משתמשים במתג ברירת המחדל.</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_title">איפוס בחירות דו-לשוניות של ערוצים</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_summary">שכח בחירות שמורות של כתוביות דו-לשוניות עבור הערוץ הנוכחי או עבור כל הערוצים</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_message">האם למחוק את בחירת הכתוביות הדו-לשוניות השמורה עבור הערוץ הנוכחי כדי שיעקוב שוב אחר ברירת המחדל, או למחוק את הבחירות עבור כל הערוצים?</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_current_done">בחירת הכתוביות הדו-לשוניות של הערוץ הנוכחי נמחקה</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_empty">לא נשמרו בחירות כתוביות דו-לשוניות עבור ערוצים</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_done">בחירות הכתוביות הדו-לשוניות של הערוצים נמחקו</string>
   <string name="morphe_stable_caption_blocks_title">בלוקים יציבים של כתוביות</string>
   <string name="morphe_stable_caption_blocks_ai_hint">קבץ כתוביות שנוצרו אוטומטית לבלוקים כדי להפחית שינויים ממילה למילה</string>
   <string name="morphe_stable_caption_blocks_summary">הצג כתוביות אוטומטיות בבלוקים כאשר התזמון והמקום מאפשרים זאת</string>
@@ -1890,7 +1910,7 @@ Second \"item\" text"</string>
   <string name="morphe_liquid_glass_menus_title">תפריטים וחלונות קופצים</string>
   <string name="morphe_liquid_glass_miniplayer_summary">מחיל זכוכית נוזלית על נגן המינימליסט הממוזער מזכוכית</string>
   <string name="morphe_liquid_glass_navigation_bar_summary">מחיל זכוכית נוזלית על סרגל הניווט מזכוכית</string>
-  <string name="morphe_liquid_glass_player_buttons_summary">מחיל זכוכית נוזלית על כפתורי הנגן ועל זמן הווידאו</string>
+  <string name="morphe_liquid_glass_player_buttons_summary">מחיל זכוכית נוזלית על כפתורי הנגן, על זמן הווידאו ועל הטקסטים של התמונות הממוזערות בסרגל החיפוש</string>
   <string name="morphe_liquid_glass_miniplayer_buttons_summary">מחיל זכוכית נוזלית על כפתורי הנגן הממוזער</string>
   <string name="morphe_liquid_glass_quick_actions_summary">מחיל זכוכית נוזלית על פעולות מהירות במסך מלא</string>
   <string name="morphe_liquid_glass_skip_buttons_summary">מחיל זכוכית נוזלית על כפתורי הדילוג של SponsorBlock</string>
@@ -2074,8 +2094,12 @@ Second \"item\" text"</string>
   <string name="morphe_fullscreen_video_alignment_entry_top">למעלה</string>
   <string name="morphe_fullscreen_video_alignment_entry_center">מרכז</string>
   <string name="morphe_fullscreen_video_alignment_entry_bottom">למטה</string>
+  <string name="morphe_fullscreen_video_alignment_entry_automatic">אוטומטי (הימנעות ממצלמה)</string>
+  <string name="morphe_fullscreen_video_alignment_offset_title">היסט 16:9 אופציונלי</string>
+  <string name="morphe_fullscreen_video_alignment_offset_summary">השאר על 0 אלא אם המצלמה עדיין מסתירה את הווידאו. מזיז סרטוני 16:9 במספר פיקסלים זה במצב לרוחב, וסרטונים ביחסי גובה-רוחב אחרים כדי להתאים. השתמש במספר שלילי כדי להזיז אותם לכיוון השני. אין לכך השפעה במסכים שבהם Android מדווח על חיתוך המצלמה</string>
+  <string name="morphe_fullscreen_video_alignment_offset_hint">אם המצלמה מסתירה את הווידאו, שנה את \'היסט 16:9 אופציונלי\' תחת וידאו $\rightarrow$ תמונה</string>
   <string name="morphe_fullscreen_video_alignment_button_title">הצג לחצן יישור סרטון</string>
-  <string name="morphe_fullscreen_video_alignment_button_summary">הקש כדי למעבר בין למעלה, מרכז ולמטה במסך מלא</string>
+  <string name="morphe_fullscreen_video_alignment_button_summary">הקש כדי לעבור בין למעלה, מרכז, למטה ואוטומטי במסך מלא</string>
   <string name="morphe_fullscreen_video_scale_title">קנה מידה של וידאו במסך מלא</string>
   <string name="morphe_fullscreen_video_scale_ai_hint">בצע זום או חיתוך כדי להסיר את הפסים השחורים ולמלא את כל המסך</string>
   <string name="morphe_fullscreen_video_scale_entry_default">ברירת מחדל</string>
@@ -2244,6 +2268,12 @@ Second \"item\" text"</string>
   <string name="morphe_hide_status_bar_mode_entry_always">תמיד</string>
   <string name="morphe_hide_status_bar_avoid_cutout_title">השאר את נגן הווידאו מתחת למגרעת התצוגה</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">מעביר את נגן הווידאו במצב פורטרט אל מתחת למגרעת התצוגה כאשר סרגל המצב מוסתר, מה שמותיר פס ריק בחלק העליון. כבה אפשרות זו כדי לאפשר לווידאו למלא את המסך מאחורי המגרעת</string>
+  <!-- layout.topbar.glassTopBarPatch -->
+  <string name="morphe_top_bar_glass_title">סרגל עליון מזכוכית</string>
+  <string name="morphe_top_bar_glass_summary">במסך הבית, הסרטונים נגללים מאחורי הסרגל העליון ושורת המצב, ומוטשטשים דרכם כמו זכוכית. דורש Android 12 ומעלה</string>
+  <string name="morphe_top_bar_glass_opacity_summary">התאם את רמת השקיפות של הסרגל העליון מזכוכית (0 הוא שקוף, 100 הוא אטום)</string>
+  <string name="morphe_top_bar_glass_fade_title">הדמדום של הסרגל העליון מזכוכית</string>
+  <string name="morphe_top_bar_glass_fade_summary">הזכוכית ממוקמת מעט מתחת לסרגל העליון ודוהה שם, במקום להסתיים בקצה</string>
   <!-- layout.theme.themePatch -->
   <string name="morphe_gradient_loading_screen_title">הפעל מסך טעינה עם מעבר צבע</string>
   <string name="morphe_gradient_loading_screen_summary">מציג רקע מעבר על מסך הטעינה במקום צבע אחיד</string>

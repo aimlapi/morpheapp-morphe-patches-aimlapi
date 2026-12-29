@@ -212,6 +212,8 @@ Ekspordikaust: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Peida jaotis „Võite pidada huvitavaks ka“</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Peita riiul \"Sinu allalaaditud failid\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Peida heli/video lüliti</string>
+  <string name="morphe_music_hide_player_arrows_title">Peida mängija nooled</string>
+  <string name="morphe_music_hide_player_arrows_summary">Peidab kokkupressimise nupu nooled, laulu pealkirja ja live-lyriikat. Nende puudutamine toimib ikka veel</string>
   <string name="morphe_music_hide_repeat_button_title">Peida kordusnupp</string>
   <string name="morphe_music_hide_shuffle_button_title">Peida juhuesituse nuppu</string>
   <string name="morphe_music_hide_comments_context_title">Peida kontekstisõnum</string>
@@ -650,8 +652,8 @@ Taustal esitamise ajal töötamise tagamiseks sea YouTube Musicu akukasutus vali
   <string name="morphe_discord_rpc_hide_when_paused_summary">Eemalda lug profiilist, kui esitus on peatatud</string>
   <string name="morphe_music_discord_rpc_metadata_cleanup_title">Korrasta metaandmed</string>
   <string name="morphe_music_discord_rpc_metadata_cleanup_summary">Eemalda üleliigne info nagu \"Official Video\", \"Remastered\" ja \"- Topic\"</string>
-  <string name="morphe_discord_rpc_animated_artwork_title">Kuva animeeritud kunstiteost</string>
-  <string name="morphe_discord_rpc_animated_artwork_summary">"Kuva laulu animeeritud kunstiteost, kui animeeritud kunstiteos on sisse lülitatud, või lühikest animeeritud eelvaadet, kui esitatakse videot
+  <string name="morphe_discord_rpc_animated_artwork_title">Kuva animeeritud kunstiteos</string>
+  <string name="morphe_discord_rpc_animated_artwork_summary">"Kuva laulu animeeritud kunstiteos, kui animeeritud kunstiteos on sisse lülitatud, või lühikest animeeritud eelvaadet, kui esitatakse videot
 
 Nõuab sisselogimist oma Discordi kontoga"</string>
   <string name="morphe_discord_rpc_show_album_title">Kuva albumi nimi</string>

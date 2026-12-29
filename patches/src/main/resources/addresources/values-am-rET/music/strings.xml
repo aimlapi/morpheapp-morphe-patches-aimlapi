@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">\'ሊወዱ ይችላሉ\' የሚለውን ክፍል ደብቅ</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">\'የእርስዎ አወርደቶች\' የመደርደሪያውን ክፍል ደብቅ</string>
   <string name="morphe_music_hide_audio_video_toggle_title">የድምጽ / ቪዲዮ መቀያየሪያውን ደብቅ</string>
+  <string name="morphe_music_hide_player_arrows_title">የተጫዋቹን ቀስቶች ደብቅ</string>
+  <string name="morphe_music_hide_player_arrows_summary">የመዝጋጊያውን ቁልፍ ቀስቶች፣ የዘፈኑን ርዕስ እና የቀጥታ ግጥሞችን ይደብቃል። እነሱን መንካት አሁንም ይሰራል</string>
   <string name="morphe_music_hide_repeat_button_title">የድጋሚ ማጫወቻ ቁልፍን ደብቅ</string>
   <string name="morphe_music_hide_shuffle_button_title">የመቀላቀያ ቁልፍን ደብቅ</string>
   <string name="morphe_music_hide_comments_context_title">የዐውዳዊ መልእክቱን ደብቅ</string>

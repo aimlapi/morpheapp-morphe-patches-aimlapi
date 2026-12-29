@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Nombre de cartes de la pile qui s\'estompent en arrière-plan. 0 pour désactiver</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Flou de la pile</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Nombre de cartes de la pile qui sont floutées. 0 pour désactiver</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Aperçu d\'une carte de publication</string>
+  <string name="morphe_post_card_style_title">Style de la carte de publication</string>
+  <string name="morphe_post_card_style_summary">Apparence des publications avec une image, une galerie ou une vidéo dans les flux</string>
+  <string name="morphe_post_card_style_entry_reddit">Par défaut Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Fondu doux</string>
+  <string name="morphe_post_card_style_entry_match">Correspondance des couleurs</string>
+  <string name="morphe_post_card_style_entry_full">Image complète</string>
+  <string name="morphe_post_card_buttons_title">Boutons de la carte</string>
+  <string name="morphe_post_card_buttons_summary">Effet de verre pour les boutons flottant au-dessus de l\'image. \'Dépoli\' et \'Couleur\' floutent ce qui se trouve derrière eux sur Android 14 et versions ultérieures</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Dépoli</string>
+  <string name="morphe_post_card_buttons_entry_clear">Effacé</string>
+  <string name="morphe_post_card_buttons_entry_color">Couleur</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatars en haute qualité</string>
   <string name="morphe_high_quality_avatars_summary">Affiche les avatars des utilisateurs en pleine résolution</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Enregistrer</string>
   <string name="morphe_quick_button_entry_follow">Suivre la publication</string>
   <string name="morphe_quick_button_entry_hide">Masquer</string>
+  <string name="morphe_quick_buttons_action_failed">Impossible d\'exécuter cette action. Essayez le bouton \'Partager\'.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Désactiver le pop-up de capture d\'écran</string>
   <string name="morphe_disable_screenshot_popup_summary">Désactive le pop-up qui apparaît lors de la capture d\'écran</string>
@@ -829,6 +843,7 @@ Pour utiliser une ancienne version, vous devez &lt;b&gt;désinstaller&lt;/b&gt; 
   <string name="morphe_feed_screen_title">Flux</string>
   <string name="morphe_feed_screen_summary">Onglets d\'accueil, actualisation, mise en page, cartes de publication, étagères et recherche</string>
   <string name="morphe_feed_section_layout_title">Mise en page</string>
+  <string name="morphe_feed_section_post_card_style_title">Style de la carte de publication</string>
   <string name="morphe_feed_section_post_card_title">Carte de publication</string>
   <string name="morphe_feed_section_refresh_title">Actualisation et défilement</string>
   <string name="morphe_feed_section_search_title">Rechercher</string>

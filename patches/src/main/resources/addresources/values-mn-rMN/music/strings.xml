@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">\'Танд бас таалагдаж магадгүй\' хэсгийг нуух</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">\'Таны татаж авсан файлууд\' хэсгийг нуух</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Аудио / Видео шилжүүлэгчийг нуух</string>
+  <string name="morphe_music_hide_player_arrows_title">Тоглуулагчийн сумнуудыг нуух</string>
+  <string name="morphe_music_hide_player_arrows_summary">Хумигддаг товчлуур, дууны нэр болон шууд үгсийн сумнуудыг нууна. Тэдгээрт дарах үйлдэл хэвээрээ ажиллах болно</string>
   <string name="morphe_music_hide_repeat_button_title">Давтах товчийг нуух</string>
   <string name="morphe_music_hide_shuffle_button_title">Холих товчийг нуух</string>
   <string name="morphe_music_hide_comments_context_title">Контекст зурвасыг нуух</string>

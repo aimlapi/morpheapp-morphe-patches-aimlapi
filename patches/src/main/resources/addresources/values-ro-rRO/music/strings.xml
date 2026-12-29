@@ -212,6 +212,8 @@ Folder de export: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Ascunde secțiunea „Vă poate plăcea și”</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Ascunde raftul „Descărcările tale”</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Ascunde comutatorul Audio / Video</string>
+  <string name="morphe_music_hide_player_arrows_title">Ascunde săgețile playerului</string>
+  <string name="morphe_music_hide_player_arrows_summary">Ascunde săgețile butonului de colapsare, titlul melodiei și versurile în timp real. Atingerea lor funcționează în continuare</string>
   <string name="morphe_music_hide_repeat_button_title">Ascunde butonul Repetare</string>
   <string name="morphe_music_hide_shuffle_button_title">Ascunde butonul Aleatoriu</string>
   <string name="morphe_music_hide_comments_context_title">Ascunde mesajul de context</string>

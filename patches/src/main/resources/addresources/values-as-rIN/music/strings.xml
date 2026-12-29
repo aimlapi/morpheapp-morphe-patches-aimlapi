@@ -210,6 +210,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">\'আপুনি ভাল পাব পাৰে\' অংশটো লুকুৱাওক</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">\'আপোনাৰ ডাউনলোডসমূহ\' শ্বেলটো লুকুৱাওক</string>
   <string name="morphe_music_hide_audio_video_toggle_title">অডিও / ভিডিঅ\' টগেলটো লুকুৱাই ৰাখক</string>
+  <string name="morphe_music_hide_player_arrows_title">প্লেয়াৰৰ তীৰবোৰ লুকুৱাওক</string>
+  <string name="morphe_music_hide_player_arrows_summary">কল্যাপছ বুটাম, গানৰ শিৰোনাম আৰু লাইভ লৰিক্সৰ তীৰবোৰ লুকুৱায়। সেইবোৰত টিপিবলৈ পৰিলেও কাম কৰিব</string>
   <string name="morphe_music_hide_repeat_button_title">ৰিপিট বুটামটো লুকুৱাওক</string>
   <string name="morphe_music_hide_shuffle_button_title">শ্বাফেল বুটামটো লুকুৱাওক</string>
   <string name="morphe_music_hide_comments_context_title">প্ৰসংগ বাৰ্তাটো লুকুৱাওক</string>

@@ -212,6 +212,8 @@ Carpeta d'exportació: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Oculta la secció \'També et pot agradar\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Ocultar l\'estanteria \'Les teves descàrregues\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Ocultar el selector d\'Àudio / Vídeo</string>
+  <string name="morphe_music_hide_player_arrows_title">Ocultar fletxes del reproductor</string>
+  <string name="morphe_music_hide_player_arrows_summary">Oculta les fletxes del botó de col·lapsar, el títol de la cançó i les lletres en directe. Tocar-les segueix funcionant</string>
   <string name="morphe_music_hide_repeat_button_title">Ocultar el botó de Repetir</string>
   <string name="morphe_music_hide_shuffle_button_title">Amaga el botó de Reproducció aleatòria</string>
   <string name="morphe_music_hide_comments_context_title">Ocultar missatge de context</string>

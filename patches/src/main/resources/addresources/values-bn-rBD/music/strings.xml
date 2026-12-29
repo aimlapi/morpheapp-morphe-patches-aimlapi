@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">\'আপনার পছন্দ হতে পারে\' বিভাগটি লুকান</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">\'আপনার ডাউনলোড\' শেল্ফ লুকান</string>
   <string name="morphe_music_hide_audio_video_toggle_title">অডিও / ভিডিও টগল লুকান</string>
+  <string name="morphe_music_hide_player_arrows_title">প্লেয়ারের অ্যারো হাইড করুন</string>
+  <string name="morphe_music_hide_player_arrows_summary">কোল্যাপস বাটনের অ্যারো, গানের শিরোনাম এবং লাইভ লিরিক্স হাইড করে। সেগুলোতে ট্যাপ করলে আগের মতোই কাজ করবে</string>
   <string name="morphe_music_hide_repeat_button_title">রিপিট বোতাম লুকান</string>
   <string name="morphe_music_hide_shuffle_button_title">শাফল বোতাম লুকান</string>
   <string name="morphe_music_hide_comments_context_title">প্রসঙ্গ বার্তা লুকান</string>

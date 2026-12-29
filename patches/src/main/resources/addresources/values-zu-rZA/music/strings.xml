@@ -212,6 +212,8 @@ Ifolder yokuthumela: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Fihla isigaba esithi \'Mhlawumbe ungakuthanda futhi\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Fihla ishelfu ethi \'Okulandishwe kwakho\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Fihla ukushintsha phakathi kwe-Audio / Video</string>
+  <string name="morphe_music_hide_player_arrows_title">Fihla imishayelo yomdlali</string>
+  <string name="morphe_music_hide_player_arrows_summary">Kufihla imishayelo yenkinobho yokuvutha, isihloko sengoma namagama engoma aqondile. Ukuchofoza kuzobona isenzo</string>
   <string name="morphe_music_hide_repeat_button_title">Fihla inkinobho ye-Repeat</string>
   <string name="morphe_music_hide_shuffle_button_title">Fihla inkinobho ye-Shuffle</string>
   <string name="morphe_music_hide_comments_context_title">Fihla umlayezo we-context</string>

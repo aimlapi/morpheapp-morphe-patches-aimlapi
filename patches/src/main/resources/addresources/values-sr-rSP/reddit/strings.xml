@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Колико картице у слоју бледе у позадину. 0 их искључује</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Замућење стога</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Колико картица у стогу је замућено. 0 га искључује</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Преглед разгледнице</string>
+  <string name="morphe_post_card_style_title">Стил разгледнице</string>
+  <string name="morphe_post_card_style_summary">Како објаве са сликом, галеријом или видеозаписом изгледају у фидовима</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit подразмевано</string>
+  <string name="morphe_post_card_style_entry_fade">Меки прелаз</string>
+  <string name="morphe_post_card_style_entry_match">Усклађивање боја</string>
+  <string name="morphe_post_card_style_entry_full">Цела слика</string>
+  <string name="morphe_post_card_buttons_title">Дугмад на картици</string>
+  <string name="morphe_post_card_buttons_summary">Стакло за дугмад које левитирају изнад слике. Матно и замућење боје онога што је иза њих на Android 14 и новијим верзијама</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Матно</string>
+  <string name="morphe_post_card_buttons_entry_clear">Јасно</string>
+  <string name="morphe_post_card_buttons_entry_color">Боја</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Аватари високог квалитета</string>
   <string name="morphe_high_quality_avatars_summary">Приказује аватаре корисника у пуној резолуцији</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Сачувај</string>
   <string name="morphe_quick_button_entry_follow">Прати објаву</string>
   <string name="morphe_quick_button_entry_hide">Сакриј</string>
+  <string name="morphe_quick_buttons_action_failed">Ова акција није могла да се изврши. Пробајте дугме „Дели“.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Онемогући искачући прозор за снимак екрана</string>
   <string name="morphe_disable_screenshot_popup_summary">Онемогућава искачући прозор који се појављује при снимању екрана</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">Фид</string>
   <string name="morphe_feed_screen_summary">Почетне картице, освежавање, изглед, картице објава, полице и претрага</string>
   <string name="morphe_feed_section_layout_title">Изглед</string>
+  <string name="morphe_feed_section_post_card_style_title">Стил картице објаве</string>
   <string name="morphe_feed_section_post_card_title">Картица објаве</string>
   <string name="morphe_feed_section_refresh_title">Освежавање и скроловање</string>
   <string name="morphe_feed_section_search_title">Претрага</string>

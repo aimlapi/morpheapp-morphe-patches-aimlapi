@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">شاردنەوەی بەشی \'ڕەنگە حەزت لێ بێت\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">شەلفی \'داگرتنییەکانت\' بشارە</string>
   <string name="morphe_music_hide_audio_video_toggle_title">گۆڕەری Audio / Video بشارەوە</string>
+  <string name="morphe_music_hide_player_arrows_title">شاردەکانی پلەیەر بشارەوە</string>
+  <string name="morphe_music_hide_player_arrows_summary">شاردەکانی دوگمەی کۆکردنەوە، ناونیشانی گۆرانی و تێکستە ڕاستەوخۆکانی گۆرانییەکە دەشارێتەوە. کلیککردن لەسەر ئەوان هەر ئێستا کاردەکات</string>
   <string name="morphe_music_hide_repeat_button_title">دوگمەی دووبارەکردنەوە بشارەوە</string>
   <string name="morphe_music_hide_shuffle_button_title">شاردنەوەی دوگمەی تێکەڵکردن</string>
   <string name="morphe_music_hide_comments_context_title">نامەی کۆنتێکست بشارەوە</string>

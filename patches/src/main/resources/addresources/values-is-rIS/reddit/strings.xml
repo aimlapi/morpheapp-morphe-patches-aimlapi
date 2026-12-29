@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Hversu mikið kortin í staplanum dofna út í bakgrunni. 0 slökkvir á þessu</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Súfslóð</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Hversu mikið kortin í súfunni eru slóðuð. 0 slökkvir á þessu</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Forskoðun á póstkortu</string>
+  <string name="morphe_post_card_style_title">Stíll póstkortu</string>
+  <string name="morphe_post_card_style_summary">Hvernig póstur með mynd, galleríi eða myndbandi lítur út í feed-um</string>
+  <string name="morphe_post_card_style_entry_reddit">Sjálfgefið hjá Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Mjúk hverfing</string>
+  <string name="morphe_post_card_style_entry_match">Litasamræmi</string>
+  <string name="morphe_post_card_style_entry_full">Fullmynd</string>
+  <string name="morphe_post_card_buttons_title">Hnappar á kortum</string>
+  <string name="morphe_post_card_buttons_summary">Gler fyrir hnappa sem svífa yfir myndinni. Frosted og Color blur óskýra það sem er fyrir þeim á Android 14 og nýrri</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Frostað</string>
+  <string name="morphe_post_card_buttons_entry_clear">Gagnsætt</string>
+  <string name="morphe_post_card_buttons_entry_color">Litur</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Hágæða myndavatör</string>
   <string name="morphe_high_quality_avatars_summary">Sýnir myndavatör notenda í fullri upplausn</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Vista</string>
   <string name="morphe_quick_button_entry_follow">Fylgja færslu</string>
   <string name="morphe_quick_button_entry_hide">Fela</string>
+  <string name="morphe_quick_buttons_action_failed">Gat ekki framkvæmt þessa aðgerð. Prófaðu deiluhnappinn.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Slökkva á sprettiglugga við skjámynd</string>
   <string name="morphe_disable_screenshot_popup_summary">Slekkur á sprettiglugganum sem birtist þegar skjámynd er tekin</string>
@@ -829,6 +843,7 @@ Til að nota eldri útgáfu þarftu að &lt;b&gt;fjarlægja&lt;/b&gt; Reddit og 
   <string name="morphe_feed_screen_title">Straumur</string>
   <string name="morphe_feed_screen_summary">Heima-rekkjur, endurnýjun, uppsetning, færslukort, hillur og leit</string>
   <string name="morphe_feed_section_layout_title">Útlit</string>
+  <string name="morphe_feed_section_post_card_style_title">Stíll á póstkortum</string>
   <string name="morphe_feed_section_post_card_title">Færslukort</string>
   <string name="morphe_feed_section_refresh_title">Uppfrjörun og skrolling</string>
   <string name="morphe_feed_section_search_title">Leit</string>

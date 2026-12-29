@@ -212,6 +212,8 @@ Export folder: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Itago ang seksyon na \'Baka magustuhan mo rin\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Itago ang \"Your downloads\" shelf</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Itago ang Audio / Video toggle</string>
+  <string name="morphe_music_hide_player_arrows_title">Itago ang mga arrow ng player</string>
+  <string name="morphe_music_hide_player_arrows_summary">Itinatago ang mga arrow ng collapse button, ang pamagat ng kanta at ang live lyrics. Gagana pa rin ang pag-tap sa mga ito</string>
   <string name="morphe_music_hide_repeat_button_title">Itago ang Repeat button</string>
   <string name="morphe_music_hide_shuffle_button_title">Itago ang Shuffle button</string>
   <string name="morphe_music_hide_comments_context_title">Itago ang mensahe ng konteksto</string>

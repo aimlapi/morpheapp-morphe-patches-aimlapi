@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">In hoeverre kaarten in de stapel in de achtergrond vervagen. 0 schakelt dit uit</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Stack blur</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Hoeveel kaarten in de stapel vervaagd zijn. 0 schakelt het uit</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Voorbeeld van een postkaart</string>
+  <string name="morphe_post_card_style_title">Postkaartstijl</string>
+  <string name="morphe_post_card_style_summary">Hoe posts met een afbeelding, galerij of video eruitzien in feeds</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit-standaard</string>
+  <string name="morphe_post_card_style_entry_fade">Zachte vervaging</string>
+  <string name="morphe_post_card_style_entry_match">Kleurmatch</string>
+  <string name="morphe_post_card_style_entry_full">Volledige afbeelding</string>
+  <string name="morphe_post_card_buttons_title">Kaartknoppen</string>
+  <string name="morphe_post_card_buttons_summary">Glas voor de knoppen die over de afbeelding zweven. Mat en Kleurvervaging van wat erachter ligt op Android 14 en nieuwer</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Mat</string>
+  <string name="morphe_post_card_buttons_entry_clear">Helder</string>
+  <string name="morphe_post_card_buttons_entry_color">Kleur</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Hoogwaardige avatars</string>
   <string name="morphe_high_quality_avatars_summary">Toont gebruikersavatars in volledige resolutie</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Opslaan</string>
   <string name="morphe_quick_button_entry_follow">Post volgen</string>
   <string name="morphe_quick_button_entry_hide">Verbergen</string>
+  <string name="morphe_quick_buttons_action_failed">Deze actie kon niet worden uitgevoerd. Probeer de knop Delen.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Screenshot-popup uitschakelen</string>
   <string name="morphe_disable_screenshot_popup_summary">Schakelt het popup-venster uit dat verschijnt bij het maken van een screenshot</string>
@@ -829,6 +843,7 @@ Om een oudere versie te gebruiken, moet je Reddit &lt;b&gt;deïnstalleren&lt;/b&
   <string name="morphe_feed_screen_title">Feed</string>
   <string name="morphe_feed_screen_summary">Starttabbladen, vernieuwen, lay-out, berichtkaarten, planken en zoeken</string>
   <string name="morphe_feed_section_layout_title">Lay-out</string>
+  <string name="morphe_feed_section_post_card_style_title">Stijl van kaart</string>
   <string name="morphe_feed_section_post_card_title">Berichtkaart</string>
   <string name="morphe_feed_section_refresh_title">Vernieuwen en scrollen</string>
   <string name="morphe_feed_section_search_title">Zoeken</string>

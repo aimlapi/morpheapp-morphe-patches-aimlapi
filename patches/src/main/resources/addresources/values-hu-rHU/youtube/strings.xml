@@ -848,7 +848,7 @@ A Beállítások eléréséhez engedélyezze a Beállítások gombot itt:
   <string name="morphe_glass_player_control_buttons_title">Üveg efektusú lejátszóvezérlők háttér</string>
   <string name="morphe_glass_player_control_buttons_summary">A lejátszóvezérlők hátterét matt üvegeként rajzolja. Válassza alább, hol deseja használni. Android 12 vagy újabb verziót igényel</string>
   <string name="morphe_glass_player_controls_player_buttons_title">Lejátszó gombok</string>
-  <string name="morphe_glass_player_controls_player_buttons_summary">A lejátszó gombokat és a videó időtartamát üvegeként rajzolja</string>
+  <string name="morphe_glass_player_controls_player_buttons_summary">Üveg hatást ad a lejátszó gombokjához, a videó időjéhez és a keresősáv bélyegképeinek szövegeihez</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_title">Minilejátszó gombok</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_summary">A minimalista minilejátszó gombjait üvegeként rajzolja, és lehetővé teszi a folyékony üveget minden minilejátszó gombjaihoz</string>
   <string name="morphe_glass_player_controls_quick_actions_title">Teljes képernyős gyorsműveletek</string>
@@ -883,6 +883,16 @@ A Beállítások eléréséhez engedélyezze a Beállítások gombot itt:
   <string name="morphe_auto_captions_style_entry_4">Némításkor jelenjen meg</string>
   <string name="morphe_caption_known_audio_languages_title">Ismertek nyelvek</string>
   <string name="morphe_caption_known_audio_languages_summary">Rejtse az automatikus feliratokat olyan nyelveknél, amelyeket már ismeri</string>
+  <string name="morphe_caption_channel_memory_title">Feliratosok megjegyzése csatornánként</string>
+  <string name="morphe_caption_channel_memory_summary">Jegyzéke a feliratosok manuális be- és kikapcsolási választást minden egyes csatornára a szokványos videóknál. Azok a csatornák, amelyeknél nincs mentett választás, az automatikus beállítást használják.</string>
+  <string name="morphe_caption_channel_memory_reset_title">Csatornák feliratválasztásainak alapbeállítása</string>
+  <string name="morphe_caption_channel_memory_reset_summary">A mentett feliratválasztások törlése az aktuális csatornán vagy az összes csatornán</string>
+  <string name="morphe_caption_channel_memory_reset_message">Törölje a mentett feliratválasztást az aktuális csatornán, hogy az ismét az automatikus beállításokat kövesse, vagy törölje a választásokat az összes csatornán?</string>
+  <string name="morphe_caption_channel_memory_current_channel">Jelenlegi csatorna</string>
+  <string name="morphe_caption_channel_memory_all_channels">Összes csatorna</string>
+  <string name="morphe_caption_channel_memory_reset_current_done">Az aktuális csatorna feliratválasztása törölve</string>
+  <string name="morphe_caption_channel_memory_reset_empty">Nincs mentett csatorna feliratválasztás</string>
+  <string name="morphe_caption_channel_memory_reset_done">A csatorna feliratválasztásai törölve</string>
   <string name="morphe_caption_regular_videos">Rendes videók</string>
   <string name="morphe_shorts_auto_captions_style_entry_inherit">Ugyanaz, mint a szokásos videóknál</string>
   <string name="morphe_caption_link_shorts">Ugyanaz a beállítás használata a Shorts videókhoz</string>
@@ -930,9 +940,9 @@ A Beállítások eléréséhez engedélyezze a Beállítások gombot itt:
   <string name="morphe_community_captions_error">Nem sikerült betölteni a közösségi feliratokat. Az aktuális feliratok megmaradnak</string>
   <string name="morphe_community_captions_ready">Közösségi feliratok beállítva ehhez a videóhoz</string>
   <string name="morphe_captions_about_automatic_visibility_title">Automatikus láthatóság</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"Az alapértelmezett beállítás a YouTube-ot követi. Ha más módot szeretne választani a Shorts videókhoz, nyissa meg az Automatikus feliratok menüt, és kapcsolja ki az \"Ugyanaz a beállítás használata a Shorts videókhoz\" opciót. Válasszon egy módot minden fülön, majd koppintson a Mentés gombra.
+  <string name="morphe_captions_about_automatic_visibility_summary">"Az alapértelmezett beállítás a YouTube-ot követi. A Shorts esetében egy másik mód választásához nyissa meg az Automatikus feliratok menüt, és kapcsolja ki a \"Ugyanaz a beállítás érvényes a Shorts videókra is\" opciót. Válasszon egy módot minden fülön, majd koppintson a Mentés gombra.
 
-A CC gomb módosítja a láthatóságot az aktuális videónál. A következő videónál az automatikus beállítás kerül alkalmazásra."</string>
+A CC gomb módosítja a jelenlegi videó láthatóságát. Ha a Csatornánkénti feliratok jegyzése be van kapcsolva, a rendszer menti a szokványos videók beállításait a csatornára, amelyek felülírják annak automatikus beállításait. A mentett választással nem rendelkező csatornák az automatikus beállításukat használják. A szokványos videómód 변경ése vagy a Csatorna feliratválasztásai törlése törli a mentett csatornaválasztásokat."</string>
   <string name="morphe_captions_about_languages_title">Nyelvi preferenciák</string>
   <string name="morphe_captions_about_languages_summary">"Rendezze a preferált nyelveket prioritási sorrendbe. Az első elérhető választás kerül alkalmazásra. Az alkalmazás nyelve a jelenlegi alkalmazásnyelvet követi; az eredeti videónyelv pedig a videót követi a fix nyelv helyett.
 
@@ -940,9 +950,11 @@ Az ismert nyelvek automatikusan elrejtik a feliratokat, ha a jelenlegi audionyel
 
 Használja az Automatikus fordítás menüt a kedvencek rendezéséhez, és válassza ki, hogy a legutóbbi vagy a további nyelvek jelenjenek-e meg. Mielőtt kilépne, mentse a nyelvbeállítási módosításokat."</string>
   <string name="morphe_captions_about_bilingual_title">Kétszáraz feliratok</string>
-  <string name="morphe_captions_about_bilingual_summary">"Válasszon egy másodlagos nyelvet. Ha a kétnyelvű feliratok már be vannak kapcsolva a lejátszó menüben, ez a beállítás újraindítás után aktiválhatja a fordítást.
+  <string name="morphe_captions_about_bilingual_summary">"Válasszon egy másodlagos nyelvet. Ha a kétnyelvű felirat már bekapcsolva van a lejátszó menüben, ez újraindítás után aktiválhatja a fordítást.
 
-A feltöltött sávok megőrzik az időzítésüket és stílusukat. Ha egy sáv nem érhető el vagy lassú a betöltése, bármelyik nyelvet is lefordíthatja a Google vagy a Microsoft. Ez a felirat szövegének továbbítását jelenti a szolgáltatásnak.
+A feltöltött sávok megőrzik az időzítésüket és stílusaikat. Ha egy sáv nem érhető el vagy lassú a betöltése, bármelyik nyelvet is lefordíthatja a Google vagy a Microsoft. Ez a feliratszöveg elküldését jelenti a szolgáltatásnak.
+
+Ha a „Kétnyelvű feliratok megjegyzése csatornánként” opció bekapcsolva van, a lejátszó menüben lévő kétnyelvű felirat kapcsoló csak annak a csatornának zostanie mentve, anélkül, hogy megváltoztatná az alapértelmezett beállítást a többi csatorna számára. A mentett választás nélküli csatornák az alapértelmezett beállítást használják.
 
 Az állapotüzenetek tájékoztatják Önt, amikor a második nyelv előkészítése zajlik vagy nem érhető el"</string>
   <string name="morphe_captions_about_stable_title">Stabil feliratszigetek</string>
@@ -1137,6 +1149,14 @@ A szöveges átiratnak elérhetőnek kell lennie. Az SRT és a WebVTT a rendelke
   <string name="morphe_dual_captions_enabled_title">Kétnyelvű feliratok</string>
   <string name="morphe_secondary_caption_language_title">Másodlagos nyelv</string>
   <string name="morphe_secondary_caption_language_summary">A nyelv kiválasztása aktiválhatja a fordítást, ha a kétnyelvű feliratok be vannak kapcsolva. A feltöltött sávok megőrzik az időzítésüket és stílusukat. A szolgáltató fordítása esetén a felirat szövege a Google-nek vagy a Microsoftnak kerül továbbítva</string>
+  <string name="morphe_bilingual_caption_channel_memory_title">Kétnyelvű feliratok megjegyzése csatornánként</string>
+  <string name="morphe_bilingual_caption_channel_memory_summary">Jegyezi a kétnyelvű feliratok kapcsolójának állapotát minden egyes csatornán a hagyományos videók esetén. A mentett választás nélküli csatornák és a Shorts videók az alapértelmezett kapcsolót használják.</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_title">Csatorna kétnyelvű választások alaphelyzetbe állítása</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_summary">Törölje a mentett kétnyelvű feliratválasztásokat az aktuális csatornára vagy minden csatornára</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_message">Töröljük a jelenlegi csatorna mentett kétnyelvű feliratszabását, hogy újra a rendszer alapértelmezett váltást kövesse, vagy töröljük a választásokat minden csatornán?</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_current_done">A jelenlegi csatorna kétnyelvű választása törölve</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_empty">Nincsenek mentett kétnyelvű csatornaválasztások</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_done">A csatornák kétnyelvű választásai törölve</string>
   <string name="morphe_stable_caption_blocks_title">Stabil feliratsorok</string>
   <string name="morphe_stable_caption_blocks_ai_hint">Csoportosítsa az automatikusan generált feliratokat blokkokba, hogy csökkentse a szó alapú változtatásokat</string>
   <string name="morphe_stable_caption_blocks_summary">Mutassa az automatikus feliratokat blokkokban, ha az időzítés és a hely ezt lehetővé teszi</string>
@@ -1890,7 +1910,7 @@ Az 'Audio Track' menü megjelenítéséhez állítsa a 'Videóstream-ek megtéve
   <string name="morphe_liquid_glass_menus_title">Menük és felugró ablakok</string>
   <string name="morphe_liquid_glass_miniplayer_summary">Folyékony üveg effektet alkalmaz a minimalista üveg minilejátszóra</string>
   <string name="morphe_liquid_glass_navigation_bar_summary">Folyékony üveg effektet alkalmaz az üveg navigációs sávra</string>
-  <string name="morphe_liquid_glass_player_buttons_summary">Folytekvéget alkalmaz a lejátszó gombjaira és a videó idejére</string>
+  <string name="morphe_liquid_glass_player_buttons_summary">Folyékony üveg hatást alkalmaz a lejátszó gombokjához, a videó időjéhez és a keresősáv bélyegképeinek szövegeihez</string>
   <string name="morphe_liquid_glass_miniplayer_buttons_summary">Folytekvéget alkalmaz a minimalizált lejátszó gombjaira</string>
   <string name="morphe_liquid_glass_quick_actions_summary">Folytekvéget alkalmaz a teljes képernyős gyors műveletekre</string>
   <string name="morphe_liquid_glass_skip_buttons_summary">Folytekvéget alkalmaz a SponsorBlock átugrás gombjaira</string>
@@ -2074,8 +2094,12 @@ Az 'Audio Track' menü megjelenítéséhez állítsa a 'Videóstream-ek megtéve
   <string name="morphe_fullscreen_video_alignment_entry_top">Felső</string>
   <string name="morphe_fullscreen_video_alignment_entry_center">Közep</string>
   <string name="morphe_fullscreen_video_alignment_entry_bottom">Alsó</string>
+  <string name="morphe_fullscreen_video_alignment_entry_automatic">Automatikus (kerüli a kamerát)</string>
+  <string name="morphe_fullscreen_video_alignment_offset_title">Opcionális 16:9 eltolás</string>
+  <string name="morphe_fullscreen_video_alignment_offset_summary">Hagyadja 0-n, hacsak a kamera továbbra is takarja a videót. Tájékozott módban ennyi pixellel tolja el a 16:9-es videókat, a többi képarányú videót pedig arányosan. Negatív számot használjon az ellenirányú eltoláshoz. Nincs hatása olyan képernyőkre, ahol az Android jelzi a kamerakivágást</string>
+  <string name="morphe_fullscreen_video_alignment_offset_hint">Ha a kamera takarja a videót, módosítsa az \"Opcionális 16:9 eltolás\" beállítást a Videó → Kép menüben</string>
   <string name="morphe_fullscreen_video_alignment_button_title">Videó igazítás gombjának megjelenítése</string>
-  <string name="morphe_fullscreen_video_alignment_button_summary">Koppintson a felül, közép és alul közötti váltáshoz teljes képernyőben</string>
+  <string name="morphe_fullscreen_video_alignment_button_summary">Koppintson a teljes képernyős módban a Felül, Közép, Alul és Automatikus opciók közötti váltáshoz</string>
   <string name="morphe_fullscreen_video_scale_title">Teljes képernyős videó mérete</string>
   <string name="morphe_fullscreen_video_scale_ai_hint">Nagyítsa vagy vágja ki a képet a fekete sávok eltávolításához és a teljes képernyő kitöltéséhez</string>
   <string name="morphe_fullscreen_video_scale_entry_default">Alapértelmezett</string>
@@ -2244,6 +2268,12 @@ Az 'Audio Track' menü megjelenítéséhez állítsa a 'Videóstream-ek megtéve
   <string name="morphe_hide_status_bar_mode_entry_always">Mindig</string>
   <string name="morphe_hide_status_bar_avoid_cutout_title">Lejátszó tartása a kijelző kiszaladás alatt</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">Elcsúsztatja a portré módú videolejátszót a kijelző kiszaladása alá, amikor az állapotruharecsze el vanrejtve, így egy üres sáv marad a tetején. Kapcsolja ki ezt, hogy a videó kitöltse a képernyőt a kiszaladás mögött is</string>
+  <!-- layout.topbar.glassTopBarPatch -->
+  <string name="morphe_top_bar_glass_title">Üveg felső sáv</string>
+  <string name="morphe_top_bar_glass_summary">A Kezdőlapon a videók a felső sáv és az állapotjelző sáv mögött görgésnek indulnak, és üveghöz hasonlóan homályosítva jelennek meg rajtuk. Android 12 vagy újabb verziót igényel</string>
+  <string name="morphe_top_bar_glass_opacity_summary">Állítsd be az üveg felső sáv átlátszágyságát (0 az átlátszó, 100 az átláthatatlan)</string>
+  <string name="morphe_top_bar_glass_fade_title">Üveg felső sáv fokozatos eltűnteése</string>
+  <string name="morphe_top_bar_glass_fade_summary">Az üveg egy kicsivel a felső sáv alatt helyezkedik el, és ott fokozatosan eltűnik, nem pedig egy éllél ér véget</string>
   <!-- layout.theme.themePatch -->
   <string name="morphe_gradient_loading_screen_title">Színátmenetes betöltési képernyő engedélyezése</string>
   <string name="morphe_gradient_loading_screen_summary">Árnyékoló háttér megjelenítése a betöltési képernyőn a tömör szín helyett</string>

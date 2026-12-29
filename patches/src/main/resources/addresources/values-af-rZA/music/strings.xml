@@ -212,6 +212,8 @@ Uitvoergids: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Versteek \'Jy hou dalk ook van\'-afdeling</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Steek \'Jou aflaaiings\'-rak weg</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Verberg Klank/Video-wisselknoppie</string>
+  <string name="morphe_music_hide_player_arrows_title">Versteek speler-pyle</string>
+  <string name="morphe_music_hide_player_arrows_summary">Versteek die pyle van die incollapse-knoppie, die songtitel en die regstreekse lirieke. Tik daarop werk steeds</string>
   <string name="morphe_music_hide_repeat_button_title">Verberg Herhaal-knoppie</string>
   <string name="morphe_music_hide_shuffle_button_title">Verberg Skommel-knoppie</string>
   <string name="morphe_music_hide_comments_context_title">Versteek konteksboodskap</string>

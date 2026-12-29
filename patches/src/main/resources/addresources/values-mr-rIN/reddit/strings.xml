@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">थप्पीतील कार्ड्स बॅकग्राउंडमध्ये किती फिकट होतात. 0 हे बंद करते</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">स्टॅक ब्लर</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">स्टॅकमधील किती कार्ड्स ब्लर करायचे आहेत. 0 मुळे ते बंद होते</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">पोस्ट कार्डची प्रिव्ह्यू</string>
+  <string name="morphe_post_card_style_title">पोस्ट कार्ड शैली</string>
+  <string name="morphe_post_card_style_summary">चित्र, गॅलरी किंवा व्हिडिओ असलेल्या पोस्ट फीडमध्ये कशा दिसतात</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit डीफॉल्ट</string>
+  <string name="morphe_post_card_style_entry_fade">सॉफ्ट फेड</string>
+  <string name="morphe_post_card_style_entry_match">रंग मॅच</string>
+  <string name="morphe_post_card_style_entry_full">पूर्ण चित्र</string>
+  <string name="morphe_post_card_buttons_title">कार्ड बटणे</string>
+  <string name="morphe_post_card_buttons_summary">चित्रावर तरंगणाऱ्या बटणांसाठी ग्लास. अँड्रॉइड १४ आणि नवीन आवृत्तीत त्यांच्या मागे असलेले फ्रॉस्टेड आणि कलर ब्लर दिसते</string>
+  <string name="morphe_post_card_buttons_entry_frosted">फ्रॉस्टेड</string>
+  <string name="morphe_post_card_buttons_entry_clear">क्लिअर</string>
+  <string name="morphe_post_card_buttons_entry_color">रंग</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">उच्च दर्जाचे अवतार</string>
   <string name="morphe_high_quality_avatars_summary">वापरकर्त्याचे अवतार पूर्ण रिझोल्यूशनमध्ये दाखवते</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">जतन करा</string>
   <string name="morphe_quick_button_entry_follow">पोस्ट फॉलो करा</string>
   <string name="morphe_quick_button_entry_hide">लपावा</string>
+  <string name="morphe_quick_buttons_action_failed">ही कृती पूर्ण होऊ शकली नाही. शेअर बटण वापरून पहा.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">स्क्रीनशॉट पॉपअप अक्षम करा</string>
   <string name="morphe_disable_screenshot_popup_summary">स्क्रीनशॉट काढताना दिसणारा पॉपअप अक्षम करते</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">फीड</string>
   <string name="morphe_feed_screen_summary">होम टॅब्स, रिफ्रेश, लेआउट, पोस्ट कार्ड्स, शेल्व्ह्स आणि सर्च</string>
   <string name="morphe_feed_section_layout_title">लेआउट</string>
+  <string name="morphe_feed_section_post_card_style_title">पोस्ट कार्ड शैली</string>
   <string name="morphe_feed_section_post_card_title">पोस्ट कार्ड</string>
   <string name="morphe_feed_section_refresh_title">रिफ्रेश आणि स्क्रोलिंग</string>
   <string name="morphe_feed_section_search_title">शोध</string>

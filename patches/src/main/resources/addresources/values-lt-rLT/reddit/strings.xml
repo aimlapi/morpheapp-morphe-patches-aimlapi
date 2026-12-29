@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Kiek kortelės kalvoje išbluksta į foną. 0 išjungia šią funkciją</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Krūvos aptrumpinimas</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Kokia krūvos kortelių dalis yra aptrumpinta. 0 išjungia šią funkciją</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Pašto kortelės peržiūra</string>
+  <string name="morphe_post_card_style_title">Pašto kortelės stilius</string>
+  <string name="morphe_post_card_style_summary">Kaip įrašai su nuotrauka, galerija arba vaizdo įrašu atrodo srautuose</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit numatytasis</string>
+  <string name="morphe_post_card_style_entry_fade">Švelnus išnykdymą</string>
+  <string name="morphe_post_card_style_entry_match">Spalvų sutapimą</string>
+  <string name="morphe_post_card_style_entry_full">Visą nuotrauką</string>
+  <string name="morphe_post_card_buttons_title">Kortelės mygtukai</string>
+  <string name="morphe_post_card_buttons_summary">Stiklo efektas mygtukams, kurie plaukia virš nuotraukos. \"Android 14\" ir naujesnėse versijose veikia „Frosted“ ir „Color blur“ efektų</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Matuminis</string>
+  <string name="morphe_post_card_buttons_entry_clear">Valyti</string>
+  <string name="morphe_post_card_buttons_entry_color">Spalva</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Aukštos kokybės avatarai</string>
   <string name="morphe_high_quality_avatars_summary">Rodo vartotojų avatarus pilna raišyba</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Išsaugoti</string>
   <string name="morphe_quick_button_entry_follow">Sekti įrašą</string>
   <string name="morphe_quick_button_entry_hide">Slėpti</string>
+  <string name="morphe_quick_buttons_action_failed">Nepavyko atlikti šios veiksmo. Pabandykite naudoti bendrinimo mygtuką.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Išjungti ekrano nuotraukos išokantį langą</string>
   <string name="morphe_disable_screenshot_popup_summary">Išjungia išokanį langą kuris pasirodo kai padarai ekrano nuotrauką</string>
@@ -829,6 +843,7 @@ Norėdami naudoti senesnę versiją, turite &lt;b&gt;pašalinti&lt;/b&gt; „Red
   <string name="morphe_feed_screen_title">Srautas</string>
   <string name="morphe_feed_screen_summary">Pagrindinės skirtukės, atnaujinimas, išdėstymas, įrašų kortelės, lentynos ir paieška</string>
   <string name="morphe_feed_section_layout_title">Išdėstymas</string>
+  <string name="morphe_feed_section_post_card_style_title">Įrašo kortelės stilius</string>
   <string name="morphe_feed_section_post_card_title">Įrašo kortelė</string>
   <string name="morphe_feed_section_refresh_title">Atnaujinimas ir ritinimas</string>
   <string name="morphe_feed_section_search_title">Ieškoti</string>

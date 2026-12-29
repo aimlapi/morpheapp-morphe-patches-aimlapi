@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Hvor mye kortene i stabelen skal tones ut i bakgrunnen. 0 slår det av</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Stabel-uskarphet</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Hvor mange kort i stabelen som er uskarpe. 0 slår det av</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Forhåndsvisning av et innleggskort</string>
+  <string name="morphe_post_card_style_title">Stil for innleggskort</string>
+  <string name="morphe_post_card_style_summary">Hvordan innlegg med bilde, galleri eller video ser ut i feeder</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit-standard</string>
+  <string name="morphe_post_card_style_entry_fade">Myk toning</string>
+  <string name="morphe_post_card_style_entry_match">Fargematching</string>
+  <string name="morphe_post_card_style_entry_full">Fullt bilde</string>
+  <string name="morphe_post_card_buttons_title">Kortknapper</string>
+  <string name="morphe_post_card_buttons_summary">Glass for knappene som flyter over bildet. Frostet og fargeuskarphet på det som er bak dem på Android 14 og nyere</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Frostet</string>
+  <string name="morphe_post_card_buttons_entry_clear">Klar</string>
+  <string name="morphe_post_card_buttons_entry_color">Farge</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Høykvalitetsavatarer</string>
   <string name="morphe_high_quality_avatars_summary">Viser brukeravatarer i full oppløsning</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Lagre</string>
   <string name="morphe_quick_button_entry_follow">Følg innlegg</string>
   <string name="morphe_quick_button_entry_hide">Skjul</string>
+  <string name="morphe_quick_buttons_action_failed">Kunne ikke utføre denne handlingen. Prøv Del-knappen.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Deaktiver skjermbilde-popup</string>
   <string name="morphe_disable_screenshot_popup_summary">Deaktiverer popup-vinduet som vises når du tar et skjermbilde</string>
@@ -829,6 +843,7 @@ For å bruke en eldre versjon må du &lt;b&gt;avinstallere&lt;/b&gt; Reddit og d
   <string name="morphe_feed_screen_title">Feed</string>
   <string name="morphe_feed_screen_summary">Hjem-faner, oppdatering, oppsett, innleggskort, hyller og søk</string>
   <string name="morphe_feed_section_layout_title">Oppsett</string>
+  <string name="morphe_feed_section_post_card_style_title">Kortstil</string>
   <string name="morphe_feed_section_post_card_title">Innleggskort</string>
   <string name="morphe_feed_section_refresh_title">Oppdatering og rulling</string>
   <string name="morphe_feed_section_search_title">Søk</string>

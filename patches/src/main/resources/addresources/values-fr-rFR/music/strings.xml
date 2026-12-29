@@ -212,6 +212,8 @@ Dossier d'exportation : %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Masquer la section \'Vous aimerez aussi\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Masquer l\'étagère \'Vos téléchargements\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Masquer le sélecteur \'Audio / Vidéo\'</string>
+  <string name="morphe_music_hide_player_arrows_title">Masquer les flèches du lecteur</string>
+  <string name="morphe_music_hide_player_arrows_summary">Masque les flèches du bouton de réduction, le titre de la chanson et les paroles en temps réel. Le fait d\'appuyer dessus fonctionne toujours</string>
   <string name="morphe_music_hide_repeat_button_title">Masquer le bouton \'Répéter\'</string>
   <string name="morphe_music_hide_shuffle_button_title">Masquer le bouton \'Aléatoire\'</string>
   <string name="morphe_music_hide_comments_context_title">Masquer le message de contexte</string>
@@ -674,7 +676,7 @@ Nécessite de se connecter avec son compte Discord"</string>
   <string name="morphe_music_soundproof_minimum_votes_title">Nombre minimum de votes</string>
   <string name="morphe_music_soundproof_minimum_votes_summary">Les artistes ayant moins de votes que ce nombre ne sont jamais passés</string>
   <!-- %1$s is the artist name, %2$s the share of AI votes. Example: Skipped 10mm (AI, 100%) -->
-  <string name="morphe_music_soundproof_skipped_toast">Ignoré : %1$s (IA, %2$s%%)</string>
+  <string name="morphe_music_soundproof_skipped_toast">Passé : %1$s (IA, %2$s%%)</string>
   <string name="morphe_music_soundproof_button_description">Votes SoundProof pour cet artiste</string>
   <string name="morphe_music_soundproof_sheet_verified">Vérifié</string>
   <!-- Share of the votes on the majority side. Example: 93% AI -->
@@ -1131,10 +1133,10 @@ Cookies nécessaires : SID, HSID, SSID, SAPISID, __Secure-3PAPISID, __Secure-1PA
   <string name="morphe_music_lyrics_lyricinfo_lockscreen_summary">Publie les paroles synchronisées dans les métadonnées lyricInfo pour l\'affichage sur l\'écran de verrouillage de ColorOS (systèmes OPPO) ainsi que pour d\'autres applications ou modules qui lisent lyricInfo ; certains systèmes nécessitent de l\'activer pour un nom de paquet spécifique</string>
   <string name="morphe_music_lyrics_miniplayer_title">Afficher les paroles dans le mini-lecteur</string>
   <string name="morphe_music_lyrics_miniplayer_summary">Affiche la ligne en cours dans le mini-lecteur, avec le titre déplacé vers le sous-titre</string>
-  <string name="morphe_music_lyrics_player_live_title">Afficher les paroles en direct sous le titre du morceau</string>
+  <string name="morphe_music_lyrics_player_live_title">Afficher les paroles en temps réel sous le titre du morceau</string>
   <string name="morphe_music_lyrics_player_live_summary">Affiche un aperçu karaoké synchronisé sur une seule ligne sous le titre de la chanson et nom de l\'artiste. Suit le mode actif : traduction uniquement, romanisation uniquement ou mode double</string>
   <string name="morphe_music_lyrics_player_live_hide_artist_title">Masquer le nom de l\'artiste</string>
-  <string name="morphe_music_lyrics_player_live_hide_artist_summary">Masque la ligne de l\'artiste sous le titre du morceau lorsque les paroles en direct sont affichées</string>
+  <string name="morphe_music_lyrics_player_live_hide_artist_summary">Masque la ligne de l\'artiste sous le titre du morceau lorsque les paroles en temps réel sont affichées</string>
   <string name="morphe_music_lyrics_player_live_fetching">Récupération des paroles</string>
   <string name="morphe_music_lyrics_player_live_gap_intro_1">La chanson commence</string>
   <string name="morphe_music_lyrics_player_live_gap_intro_2">Démarrage de la musique</string>

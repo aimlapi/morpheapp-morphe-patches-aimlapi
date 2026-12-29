@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Скриј го делот „Можеби ќе ви се допадне и ова“</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Скриј ја полицата \"Ваши преземања\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Скриј прекинувач за аудио / видео</string>
+  <string name="morphe_music_hide_player_arrows_title">Скриј ги стрелките на плејачот</string>
+  <string name="morphe_music_hide_player_arrows_summary">Ги крие стрелките на копчето за натропнување, насловот на песната и текстот во живо. Допирањето на нив сè уште работи</string>
   <string name="morphe_music_hide_repeat_button_title">Скриј копче за повторување</string>
   <string name="morphe_music_hide_shuffle_button_title">Скриј копче за Shuffle</string>
   <string name="morphe_music_hide_comments_context_title">Скриј порака за контекст</string>

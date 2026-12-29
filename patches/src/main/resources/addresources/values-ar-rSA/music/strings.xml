@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">إخفاء قسم \"قد يعجبك أيضاً\"</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">إخفاء رف \'تنزيلاتك\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">إخفاء زر تبديل الصوت/الفيديو</string>
+  <string name="morphe_music_hide_player_arrows_title">إخفاء أسهم المشغل</string>
+  <string name="morphe_music_hide_player_arrows_summary">يخفي أسهم زر التصغير، وعنوان الأغنية، وكلمات الأغاني المباشرة. يظل النقر عليها فعالاً</string>
   <string name="morphe_music_hide_repeat_button_title">إخفاء زر التكرار</string>
   <string name="morphe_music_hide_shuffle_button_title">إخفاء زر التشغيل العشوائي</string>
   <string name="morphe_music_hide_comments_context_title">إخفاء رسالة سياق</string>

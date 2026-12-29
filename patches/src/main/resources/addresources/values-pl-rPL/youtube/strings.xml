@@ -846,19 +846,19 @@ Aby uzyskać dostęp do Ustawień, włącz przycisk Ustawienia w:
   <string name="morphe_player_top_buttons_background_summary">Wyświetla tło przycisków sterowania również za przyciskami u góry odtwarzacza, dzięki czemu pozostają czytelne na jasnym filmie</string>
   <!-- layout.buttons.overlay.glassPlayerControlButtonsPatch -->
   <string name="morphe_glass_player_control_buttons_title">Szklane tło przycisków odtwarzacza</string>
-  <string name="morphe_glass_player_control_buttons_summary">Rysuje tło sterowania odtwarzaczem jako matowe szkło. Wybierz poniżej, gdzie go użyć. Wymaga systemu Android 12 lub nowszego</string>
+  <string name="morphe_glass_player_control_buttons_summary">Rysuje tło elementów sterowania odtwarzacza jako matowe szkło. Wybierz poniżej, gdzie go używać. Wymaga systemu Android 12 lub nowszego</string>
   <string name="morphe_glass_player_controls_player_buttons_title">Przyciski odtwarzacza</string>
-  <string name="morphe_glass_player_controls_player_buttons_summary">Rysuje przyciski odtwarzacza i czas filmu jako szkło</string>
+  <string name="morphe_glass_player_controls_player_buttons_summary">Rysuje przyciski odtwarzacza, czas filmu oraz teksty na miniaturkach paska postępu jako szkło</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_title">Przyciski miniodtwarzacza</string>
-  <string name="morphe_glass_player_controls_miniplayer_buttons_summary">Rysuje przyciski minimalistycznego miniplayera jako szklane i umożliwia efekt płynnego szkła dla przycisków wszystkich miniplayerów</string>
-  <string name="morphe_glass_player_controls_quick_actions_title">Szybkie akcje w trybie pełnoekranowym</string>
-  <string name="morphe_glass_player_controls_quick_actions_summary">Wyświetla szybkie akcje w trybie pełnoekranowym jako szkło</string>
+  <string name="morphe_glass_player_controls_miniplayer_buttons_summary">Rysuje przyciski minimalnego miniodtwarzacza jako szkło i umożliwia stosowanie płynnego szkła dla przycisków wszystkich miniodtwarzaczy</string>
+  <string name="morphe_glass_player_controls_quick_actions_title">Szybkie akcje na pełnym ekranie</string>
+  <string name="morphe_glass_player_controls_quick_actions_summary">Rysuje szybkie akcje na pełnym ekranie jako szkło</string>
   <string name="morphe_glass_player_controls_skip_buttons_title">Przyciski pomijania SponsorBlock</string>
-  <string name="morphe_glass_player_controls_skip_buttons_summary">Wyświetla przyciski pomijania SponsorBlock jako szkło</string>
+  <string name="morphe_glass_player_controls_skip_buttons_summary">Rysuje przyciski pomijania SponsorBlock jako szkło</string>
   <string name="morphe_glass_player_controls_swipe_overlay_title">Nakładka sterowania gestami</string>
-  <string name="morphe_glass_player_controls_swipe_overlay_summary">Wyświetla nakładkę sterowania gestami jako szkło</string>
-  <string name="morphe_glass_player_controls_heatmap_title">Mapa cieplna paska przewijania</string>
-  <string name="morphe_glass_player_controls_heatmap_summary">Rysuje mapę cieplną wyświetlaną podczas przewijania jako szkło</string>
+  <string name="morphe_glass_player_controls_swipe_overlay_summary">Rysuje nakładkę sterowania gestami jako szkło</string>
+  <string name="morphe_glass_player_controls_heatmap_title">Mapa ciepła paska postępu</string>
+  <string name="morphe_glass_player_controls_heatmap_summary">Rysuje mapę ciepła wyświetlaną podczas przewijania jako szkło</string>
   <string name="morphe_glass_player_control_buttons_edge_title">Krawędź szklanych przycisków odtwarzacza</string>
   <string name="morphe_glass_player_control_buttons_edge_summary">Rysuje jasną krawędź wokół szklanych przycisków odtwarzacza</string>
   <string name="morphe_glass_player_control_buttons_tint_title">Zabarwienie szklanych przycisków odtwarzacza</string>
@@ -883,6 +883,16 @@ Aby uzyskać dostęp do Ustawień, włącz przycisk Ustawienia w:
   <string name="morphe_auto_captions_style_entry_4">Pokazuj przy wyciszonym dźwięku</string>
   <string name="morphe_caption_known_audio_languages_title">Znane języki</string>
   <string name="morphe_caption_known_audio_languages_summary">Ukrywaj automatyczne napisy dla języków, które rozumiesz</string>
+  <string name="morphe_caption_channel_memory_title">Zapamiętuj napisy dla kanału</string>
+  <string name="morphe_caption_channel_memory_summary">Zapamiętuje ręczne włączenie lub wyłączenie napisów dla każdego kanału w zwykłych filmach. Kanały bez zapisanego wyboru używają swojego automatycznego ustawienia</string>
+  <string name="morphe_caption_channel_memory_reset_title">Zresetuj wybory napisów dla kanałów</string>
+  <string name="morphe_caption_channel_memory_reset_summary">Zapomnij zapisane wybory napisów dla bieżącego kanału lub wszystkich kanałów</string>
+  <string name="morphe_caption_channel_memory_reset_message">Zapomnieć zapisany wybór napisów dla bieżącego kanału, aby znów korzystał z automatycznych ustawień, czy zapomnieć wybory dla wszystkich kanałów?</string>
+  <string name="morphe_caption_channel_memory_current_channel">Bieżący kanał</string>
+  <string name="morphe_caption_channel_memory_all_channels">Wszystkie kanały</string>
+  <string name="morphe_caption_channel_memory_reset_current_done">Wyczyszczono wybór napisów dla bieżącego kanału</string>
+  <string name="morphe_caption_channel_memory_reset_empty">Brak zapisanych wyborów napisów dla kanałów</string>
+  <string name="morphe_caption_channel_memory_reset_done">Wyczyszczono wybory napisów dla kanałów</string>
   <string name="morphe_caption_regular_videos">Zwykłe filmy</string>
   <string name="morphe_shorts_auto_captions_style_entry_inherit">Tak jak w zwykłych filmach</string>
   <string name="morphe_caption_link_shorts">Użyj tego samego ustawienia dla Shorts</string>
@@ -930,9 +940,9 @@ Aby uzyskać dostęp do Ustawień, włącz przycisk Ustawienia w:
   <string name="morphe_community_captions_error">Nie udało się wczytać napisów społeczności. Bieżące napisy zostaną zachowane</string>
   <string name="morphe_community_captions_ready">Ustawiono napisy społeczności dla tego filmu</string>
   <string name="morphe_captions_about_automatic_visibility_title">Automatyczna widoczność</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"Ustawienie domyślne jest zgodne z YouTube. Aby wybrać inny tryb dla Shorts, otwórz \"Automatyczne napisy\" i wyłącz opcję \"Użyj tego samego ustawienia dla Shorts\". Wybierz tryb na każdej karcie, a następnie dotknij \"Zapisz\".
+  <string name="morphe_captions_about_automatic_visibility_summary">"Domyślne ustawienie podąża za YouTube. Aby wybrać inny tryb dla Shorts, otwórz Automatyczne napisy i wyłącz opcję \"Użyj tego samego ustawienia dla Shorts\". Wybierz tryb na każdej karcie, a następnie dotknij Zapisz.
 
-​Przycisk napisów zmienia widoczność dla bieżącego filmu. Następny film użyje swojego ustawienia automatycznego."</string>
+Przycisk CC zmienia widoczność dla bieżącego filmu. Gdy włączona jest opcja \"Zapamiętuj napisy dla kanału\", wybory w zwykłych filmach są zapisywane dla danego kanału i nadpisują jego automatyczne ustawienie. Kanały bez zapisanego wyboru używają swojego automatycznego ustawienia. Zmiana trybu zwykłych filmów lub użycie opcji \"Zresetuj wybory napisów dla kanałów\" czyści zapisane wybory dla kanałów"</string>
   <string name="morphe_captions_about_languages_title">Ustawienia języka</string>
   <string name="morphe_captions_about_languages_summary">"Ułóż \"Preferowane języki\" w kolejności priorytetów. Używany jest pierwszy dostępny wybór. \"Język aplikacji\" podąża za bieżącym językiem aplikacji, a \"Oryginalny język filmu\" dostosowuje się do filmu zamiast stałego języka
 
@@ -940,11 +950,13 @@ Opcja \"Znane języki\" ukrywa automatycznie włączane napisy, gdy bieżący j�
 
 Użyj opcji \"Menu automatycznego tłumaczenia\", aby uporządkować ulubione i wybrać, czy mają być wyświetlane ostatnie lub dodatkowe języki. Zapisz zmiany języka przed wyjściem"</string>
   <string name="morphe_captions_about_bilingual_title">Napisy dwujęzyczne</string>
-  <string name="morphe_captions_about_bilingual_summary">"Wybierz drugi język. Jeśli napisy dwujęzyczne są już włączone w menu odtwarzacza, może to aktywować tłumaczenie po ponownym uruchomieniu.
+  <string name="morphe_captions_about_bilingual_summary">"Wybierz drugi język. Jeśli opcja \"Napisy dwujęzyczne\" jest już włączona w menu odtwarzacza, może to aktywować tłumaczenie po ponownym uruchomieniu.
 
-​Przesłane ścieżki zachowują swoje czasy wyświetlania i style. Jeśli ścieżka jest niedostępna lub wolno się wczytuje, dowolny z języków może zostać przetłumaczony przez Google lub Microsoft. Powoduje to wysłanie tekstu napisów do tej usługi.
+Przesłane ścieżki zachowują swoje czasy i style. Jeśli ścieżka jest niedostępna lub wolno się wczytuje, dowolny z języków może zostać przetłumaczony przez Google lub Microsoft. Powoduje to wysłanie tekstu napisów do tej usługi.
 
-​Komunikaty o stanie informują, kiedy drugi język jest przygotowywany lub niedostępny"</string>
+Gdy włączona jest opcja \"Zapamiętuj napisy dwujęzyczne dla kanału\", przełącznik \"Napisy dwujęzyczne\" w menu odtwarzacza jest zapisywany tylko dla tego kanału, bez zmiany ustawienia domyślnego dla innych kanałów. Kanały bez zapisanego wyboru zachowują ustawienie domyślne.
+
+Komunikaty stanu informują, kiedy drugi język jest przygotowywany lub niedostępny"</string>
   <string name="morphe_captions_about_stable_title">Stabilne bloki napisów</string>
   <string name="morphe_captions_about_stable_summary">"Włącz \"Stabilne bloki napisów\", aby czytać obsługiwane automatyczne napisy w pełnych blokach zamiast często zmieniających się fragmentów. Bloki zachowują oryginalny czas wyświetlania napisów, także po przewinięciu
 
@@ -1137,6 +1149,14 @@ Transkrypcja musi być dostępna. Pliki SRT i WebVTT wykorzystują jej dostępne
   <string name="morphe_dual_captions_enabled_title">Napisy dwujęzyczne</string>
   <string name="morphe_secondary_caption_language_title">Drugi język</string>
   <string name="morphe_secondary_caption_language_summary">Wybór języka może aktywować tłumaczenie, jeśli włączone są napisy dwujęzyczne. Przesłane ścieżki zachowują swoje czasy wyświetlania i style. W przypadku tłumaczenia przez dostawcę tekst napisów jest wysyłany do Google lub Microsoft</string>
+  <string name="morphe_bilingual_caption_channel_memory_title">Zapamiętuj napisy dwujęzyczne dla kanału</string>
+  <string name="morphe_bilingual_caption_channel_memory_summary">Zapamiętuje przełącznik \"Napisy dwujęzyczne\" dla każdego kanału w zwykłych filmach. Kanały bez zapisanego wyboru oraz Shorts używają domyślnego przełącznika</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_title">Zresetuj wybory napisów dwujęzycznych dla kanałów</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_summary">Zapomnij zapisane wybory napisów dwujęzycznych dla bieżącego kanału lub wszystkich kanałów</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_message">Zapomnieć zapisany wybór napisów dwujęzycznych dla bieżącego kanału, aby ponownie korzystał z przełącznika domyślnego, czy zapomnieć wyborów dla wszystkich kanałów?</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_current_done">Wyczyszczono wybór napisów dwujęzycznych dla bieżącego kanału</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_empty">Brak zapisanych wyborów napisów dwujęzycznych dla kanałów</string>
+  <string name="morphe_bilingual_caption_channel_memory_reset_done">Wyczyszczono wybory napisów dwujęzycznych dla kanałów</string>
   <string name="morphe_stable_caption_blocks_title">Stabilne bloki napisów</string>
   <string name="morphe_stable_caption_blocks_ai_hint">Grupuj napisy generowane automatycznie w bloki, aby ograniczyć zmiany słowo po słowie</string>
   <string name="morphe_stable_caption_blocks_summary">Wyświetlaj napisy automatyczne w blokach, gdy pozwalają na to czas wyświetlania i miejsce</string>
@@ -1889,12 +1909,12 @@ Ograniczenia:
   <string name="morphe_liquid_glass_menus_title">Menu i wyskakujące okienka</string>
   <string name="morphe_liquid_glass_miniplayer_summary">Stosuje efekt płynnego szkła do szklanego minimalnego miniodtwarzacza</string>
   <string name="morphe_liquid_glass_navigation_bar_summary">Stosuje efekt płynnego szkła do szklanego paska nawigacji</string>
-  <string name="morphe_liquid_glass_player_buttons_summary">Stosuje efekt płynnego szkła do przycisków odtwarzacza i czasu trwania wideo</string>
-  <string name="morphe_liquid_glass_miniplayer_buttons_summary">Stosuje efekt płynnego szkła do przycisków zminimalizowanego odtwarzacza</string>
-  <string name="morphe_liquid_glass_quick_actions_summary">Stosuje efekt płynnego szkła do szybkich akcji w trybie pełnoekranowym</string>
+  <string name="morphe_liquid_glass_player_buttons_summary">Stosuje efekt płynnego szkła do przycisków odtwarzacza, czasu filmu oraz tekstów na miniaturkach paska postępu</string>
+  <string name="morphe_liquid_glass_miniplayer_buttons_summary">Stosuje efekt płynnego szkła do przycisków miniodtwarzacza</string>
+  <string name="morphe_liquid_glass_quick_actions_summary">Stosuje efekt płynnego szkła do szybkich akcji na pełnym ekranie</string>
   <string name="morphe_liquid_glass_skip_buttons_summary">Stosuje efekt płynnego szkła do przycisków pomijania SponsorBlock</string>
-  <string name="morphe_liquid_glass_swipe_overlay_summary">Stosuje efekt płynnego szkła do nakładki sterowania przesunięciem</string>
-  <string name="morphe_liquid_glass_heatmap_summary">Stosuje efekt płynnego szkła do mapy cieplnej wyświetlanej podczas przesuwania osi czasu</string>
+  <string name="morphe_liquid_glass_swipe_overlay_summary">Stosuje efekt płynnego szkła do nakładki sterowania gestami</string>
+  <string name="morphe_liquid_glass_heatmap_summary">Stosuje efekt płynnego szkła do mapy ciepła wyświetlanej podczas przewijania</string>
   <string name="morphe_liquid_glass_snackbar_summary">Stosuje efekt płynnego szkła do szklanego paska powiadomień</string>
   <string name="morphe_liquid_glass_studio_detached_search_summary">Wyświetla przycisk wyszukiwania w osobnym szklanym kółku</string>
   <string name="morphe_liquid_glass_studio_detached_search_title">Oddzielony przycisk wyszukiwania</string>
@@ -2073,8 +2093,12 @@ Ograniczenia:
   <string name="morphe_fullscreen_video_alignment_entry_top">Góra</string>
   <string name="morphe_fullscreen_video_alignment_entry_center">Środek</string>
   <string name="morphe_fullscreen_video_alignment_entry_bottom">Dół</string>
+  <string name="morphe_fullscreen_video_alignment_entry_automatic">Automatycznie (omijaj aparat)</string>
+  <string name="morphe_fullscreen_video_alignment_offset_title">Opcjonalne przesunięcie 16:9</string>
+  <string name="morphe_fullscreen_video_alignment_offset_summary">Pozostaw 0, chyba że aparat nadal zasłania film. Przesuwa filmy 16:9 o tyle pikseli w orientacji poziomej, a filmy o innych proporcjach odpowiednio dopasowuje. Użyj liczby ujemnej, aby przesunąć w drugą stronę. Nie działa na ekranach, na których Android zgłasza wycięcie aparatu</string>
+  <string name="morphe_fullscreen_video_alignment_offset_hint">Jeśli aparat zasłania film, zmień \"Opcjonalne przesunięcie 16:9\" w Filmy → Obraz</string>
   <string name="morphe_fullscreen_video_alignment_button_title">Pokaż przycisk wyrównania filmu</string>
-  <string name="morphe_fullscreen_video_alignment_button_summary">Dotknij, aby przełączać między górą, środkiem i dołem na pełnym ekranie</string>
+  <string name="morphe_fullscreen_video_alignment_button_summary">Dotknij, aby przełączać między opcjami Góra, Środek, Dół i Automatycznie na pełnym ekranie</string>
   <string name="morphe_fullscreen_video_scale_title">Skalowanie filmu na pełnym ekranie</string>
   <string name="morphe_fullscreen_video_scale_ai_hint">Powiększ lub przytnij, aby usunąć czarne paski i wypełnić cały ekran</string>
   <string name="morphe_fullscreen_video_scale_entry_default">Domyślne</string>
@@ -2243,6 +2267,12 @@ Ograniczenia:
   <string name="morphe_hide_status_bar_mode_entry_always">Zawsze</string>
   <string name="morphe_hide_status_bar_avoid_cutout_title">Utrzymuj odtwarzacz poniżej wycięcia ekranu</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">Przesuwa odtwarzacz filmów w pionie poniżej wycięcia ekranu, gdy pasek stanu jest ukryty, pozostawiając pusty pasek u góry. Wyłącz tę opcję, aby film wypełniał ekran za wycięciem</string>
+  <!-- layout.topbar.glassTopBarPatch -->
+  <string name="morphe_top_bar_glass_title">Szklany górny pasek</string>
+  <string name="morphe_top_bar_glass_summary">Na stronie głównej filmy przewijają się za górnym paskiem i paskiem stanu, rozmywając się przez nie jak przez szkło. Wymaga systemu Android 12 lub nowszego</string>
+  <string name="morphe_top_bar_glass_opacity_summary">Dostosuj poziom krycia szklanego górnego paska (0 to pełna przezroczystość, 100 to brak przezroczystości)</string>
+  <string name="morphe_top_bar_glass_fade_title">Zanikanie szklanego górnego paska</string>
+  <string name="morphe_top_bar_glass_fade_summary">Szkło sięga nieco poniżej górnego paska i tam zanika, zamiast kończyć się krawędzią</string>
   <!-- layout.theme.themePatch -->
   <string name="morphe_gradient_loading_screen_title">Włącz gradientowy ekran ładowania</string>
   <string name="morphe_gradient_loading_screen_summary">Wyświetla gradientowe tło na ekranie ładowania zamiast jednolitego koloru</string>

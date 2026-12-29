@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Pilean dauden kartak zein guztiz fundildu egiten diren atzealderean. 0-ak desaktibatzen du</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Pilu blurratzea</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Piluko txartel zenbat blurratzen diren. 0-k desaktibatzen du</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Postaltik bataren aurbitzia</string>
+  <string name="morphe_post_card_style_title">Postaltik estiloa</string>
+  <string name="morphe_post_card_style_summary">Irudi, galeria edo bideo duten postak nola agertzen diren feed-etan</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit lehenetsia</string>
+  <string name="morphe_post_card_style_entry_fade">Itxalpen leun</string>
+  <string name="morphe_post_card_style_entry_match">Kolorekoa</string>
+  <string name="morphe_post_card_style_entry_full">Irudi osoa</string>
+  <string name="morphe_post_card_buttons_title">Txartel botoiak</string>
+  <string name="morphe_post_card_buttons_summary">Irudiaren gainean flotatzen diren botoientzako beira. Android 14 eta bertsio berriagoetan, Frosted eta Color aukeruek hauen atzean dagoena blurratzen dute</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Frosted</string>
+  <string name="morphe_post_card_buttons_entry_clear">Garbia</string>
+  <string name="morphe_post_card_buttons_entry_color">Kolorea</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Kalitate handiko avatarrak</string>
   <string name="morphe_high_quality_avatars_summary">Erabiltzaileen avatarrak ebazpen osoan erakusten ditu</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Gorde</string>
   <string name="morphe_quick_button_entry_follow">Jarraitu postua</string>
   <string name="morphe_quick_button_entry_hide">Ezkutatu</string>
+  <string name="morphe_quick_buttons_action_failed">Ezin izan da ekintza honek egin. Probatu Partekatzeko botoia.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Desaktibu pantaila-argazkiaren popup-a</string>
   <string name="morphe_disable_screenshot_popup_summary">Pantaila-argazkia egitean agertzen den popup-a desaktibatzen du</string>
@@ -829,6 +843,7 @@ Bertsio zaharragoa erabiltzeko, Reddit &lt;b&gt;desinstalatu&lt;/b&gt; behar duz
   <string name="morphe_feed_screen_title">Feed</string>
   <string name="morphe_feed_screen_summary">Etxe-tabak, freskatzea, layouta, post-txartelak, estanteak eta bilaketa</string>
   <string name="morphe_feed_section_layout_title">Diseinua</string>
+  <string name="morphe_feed_section_post_card_style_title">Argitalpen txartelaren estiloa</string>
   <string name="morphe_feed_section_post_card_title">Post-txartela</string>
   <string name="morphe_feed_section_refresh_title">Eguneratzea eta scrollatzea</string>
   <string name="morphe_feed_section_search_title">Bilaketa</string>

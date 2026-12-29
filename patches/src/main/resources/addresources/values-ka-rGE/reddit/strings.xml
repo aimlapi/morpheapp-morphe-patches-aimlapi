@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">რამდენად გაფერმკრთალდეს დასტაში არსებული ბარათები ფონზე. 0 რთავს ამ ფუნქციას</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">სტეკის გაბლურება</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">რამდენ ბარათია გაბლურებული სტეკში. 0 რთავს მას</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">საბრძოლო ბარათის წინასწარი просмоტვას</string>
+  <string name="morphe_post_card_style_title">საბრძოლო ბარათის სტილი</string>
+  <string name="morphe_post_card_style_summary">როგორ ჩანს სურათის, გალერეის ან ვიდეოს მქონე პოსტები ფიდებში</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit-ის ნაგულისხმევი</string>
+  <string name="morphe_post_card_style_entry_fade">რბილი გაქრობა</string>
+  <string name="morphe_post_card_style_entry_match">ფერის შესაბამისობა</string>
+  <string name="morphe_post_card_style_entry_full">სრული სურათი</string>
+  <string name="morphe_post_card_buttons_title">ბარათის ღილაკები</string>
+  <string name="morphe_post_card_buttons_summary">შუშის ეფექტი სურათზე მოტივტივე ღილაკებისთვის. Android 14-სა და უფრო ახალ ვერსიებზე მათ უკან არსებული ფონი იქნება მქრალი ან ფერადად გაბუნდოვანი</string>
+  <string name="morphe_post_card_buttons_entry_frosted">მქრალი</string>
+  <string name="morphe_post_card_buttons_entry_clear">გამჭვირვალე</string>
+  <string name="morphe_post_card_buttons_entry_color">ფერი</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">მაღალი ხარისხის ავატარები</string>
   <string name="morphe_high_quality_avatars_summary">აჩვენებს მომხმარებლის ავატარებს სრული რეზოლუციით</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">შენახვა</string>
   <string name="morphe_quick_button_entry_follow">პოსტის თვალყურის დევნება</string>
   <string name="morphe_quick_button_entry_hide">დამალვა</string>
+  <string name="morphe_quick_buttons_action_failed">ამ მოქმედების შესრულება ვერ მოხერხდა. სცადეთ გაზიარების ღილაკი.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">სქრინშოთის ფანჯრის გამორთვა</string>
   <string name="morphe_disable_screenshot_popup_summary">გამორთავს ფანჯარას, რომელიც ჩნდება სქრინშოთის გადაღებისას</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">ფიდი</string>
   <string name="morphe_feed_screen_summary">მთავარი ჩანართები, განახლება, განლაგება, პოსტის ბარათები, თვლები და ძებნა</string>
   <string name="morphe_feed_section_layout_title">განლაგება</string>
+  <string name="morphe_feed_section_post_card_style_title">პოსტ-ბარათის სტილი</string>
   <string name="morphe_feed_section_post_card_title">პოსტის ბარათი</string>
   <string name="morphe_feed_section_refresh_title">განახლება და სქროლვა</string>
   <string name="morphe_feed_section_search_title">ძებნა</string>

@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Laghdaítear infheictheacht na gcártaí sa chruach de réir a chéile. Má shocraítear ar 0 é, díghníomhachtófar an ghné seo.</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Doiléiriú cruachta</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Cé mhéad cárta sa chruach atá doiléir? Má shocraíonn tú ar 0 é, múchfar an ghné seo.</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Réamvhiseo an phostchárta</string>
+  <string name="morphe_post_card_style_title">Stíl phostchárta</string>
+  <string name="morphe_post_card_style_summary">Conas a bhfeiceann postanna le pictiúr, gallaire nó físeán i sruthanna</string>
+  <string name="morphe_post_card_style_entry_reddit">Réamhshocrú Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Fade bog</string>
+  <string name="morphe_post_card_style_entry_match">Meaitse datha</string>
+  <string name="morphe_post_card_style_entry_full">Pictiúr iomlán</string>
+  <string name="morphe_post_card_buttons_title">Cnaipí cárta</string>
+  <string name="morphe_post_card_buttons_summary">Gloine do na cnaipí atá ag snámh os cionn an phictiúir. Frosted agus Blur datha ar an méid atá taobh thiar acu ar Android 14 agus níos nua</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Gloine reoite</string>
+  <string name="morphe_post_card_buttons_entry_clear">Soiléir</string>
+  <string name="morphe_post_card_buttons_entry_color">Dath</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Abhatáir ardchaighdeáin</string>
   <string name="morphe_high_quality_avatars_summary">Taispeánann sé abhatár úsáideoirí i réiteach iomlán</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Sábháil</string>
   <string name="morphe_quick_button_entry_follow">Lean an post</string>
   <string name="morphe_quick_button_entry_hide">Folaigh</string>
+  <string name="morphe_quick_buttons_action_failed">Ní raith an gníomh seo a rith. Bain úsáid as an gcnaipe Comhroinn.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Díchumasaigh seat scáileán preab aníos</string>
   <string name="morphe_disable_screenshot_popup_summary">Díchumasaíonn sé an preab aníos a thaispeántar agus seat scáileán á thógáil</string>
@@ -829,6 +843,7 @@ Chun leagan níos sine a úsáid, ní mór duit Reddit a &lt;b&gt;dhíshuiteáil
   <string name="morphe_feed_screen_title">Fotha</string>
   <string name="morphe_feed_screen_summary">Cluaisíní an bhaile, athnuachan, leagan amach, cártaí postála, seilfeanna agus cuardach</string>
   <string name="morphe_feed_section_layout_title">Leagan amach</string>
+  <string name="morphe_feed_section_post_card_style_title">Stíl cárta postála</string>
   <string name="morphe_feed_section_post_card_title">Cárta poist</string>
   <string name="morphe_feed_section_refresh_title">Athnuachan agus scrollú</string>
   <string name="morphe_feed_section_search_title">Cuardaigh</string>

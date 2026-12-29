@@ -212,6 +212,8 @@ Pasta de exportação: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Ocultar a seção \'Você também pode gostar\"\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Ocultar a estante \"Seus downloads\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Ocultar alternância de áudio/vídeo</string>
+  <string name="morphe_music_hide_player_arrows_title">Ocultar setas do player</string>
+  <string name="morphe_music_hide_player_arrows_summary">Oculta as setas do botão de recolher, do título da música e das letras ao vivo. Tocar nelas continua funcionando</string>
   <string name="morphe_music_hide_repeat_button_title">Ocultar botão Repetir</string>
   <string name="morphe_music_hide_shuffle_button_title">Ocultar botão Aleatório</string>
   <string name="morphe_music_hide_comments_context_title">Ocultar mensagem de contexto</string>

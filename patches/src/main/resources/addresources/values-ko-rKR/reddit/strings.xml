@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">스택의 카드가 배경으로 얼마나 사라지는지 설정합니다. 0으로 설정하면 비활성화됩니다</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">스택 블러</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">스택 내 카드의 블러 처리 정도를 설정합니다. 0으로 설정하면 기능이 꺼집니다</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">포스트 카드 미리보기</string>
+  <string name="morphe_post_card_style_title">포스트 카드 스타일</string>
+  <string name="morphe_post_card_style_summary">피드에서 사진, 갤러리 또는 동영상이 포함된 포스트가 표시되는 방식</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit 기본값</string>
+  <string name="morphe_post_card_style_entry_fade">부드러운 페이드</string>
+  <string name="morphe_post_card_style_entry_match">색상 맞춤</string>
+  <string name="morphe_post_card_style_entry_full">전체 사진</string>
+  <string name="morphe_post_card_buttons_title">카드 버튼</string>
+  <string name="morphe_post_card_buttons_summary">사진 위에 떠 있는 버튼용 유리 효과입니다. Android 14 이상에서는 뒤 배경이 프로스티드 및 색상 블러 처리됩니다</string>
+  <string name="morphe_post_card_buttons_entry_frosted">프로스티드</string>
+  <string name="morphe_post_card_buttons_entry_clear">지우기</string>
+  <string name="morphe_post_card_buttons_entry_color">컬러</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">고화질 아바타</string>
   <string name="morphe_high_quality_avatars_summary">사용자 아바타를 전체 해상도로 표시합니다</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">저장하기</string>
   <string name="morphe_quick_button_entry_follow">게시물 팔로우</string>
   <string name="morphe_quick_button_entry_hide">숨기기</string>
+  <string name="morphe_quick_buttons_action_failed">이 작업을 실행할 수 없습니다. 공유 버튼을 이용해 보세요.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">스크린샷 팝업 비활성화하기</string>
   <string name="morphe_disable_screenshot_popup_summary">스크린샷 촬영 시 나타나는 팝업을 비활성화합니다</string>
@@ -825,6 +839,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">피드</string>
   <string name="morphe_feed_screen_summary">홈 탭, 새로고침, 레이아웃, 게시물 카드, 선반 및 검색</string>
   <string name="morphe_feed_section_layout_title">레이아웃</string>
+  <string name="morphe_feed_section_post_card_style_title">게시물 카드 스타일</string>
   <string name="morphe_feed_section_post_card_title">게시물 카드</string>
   <string name="morphe_feed_section_refresh_title">새로고침 및 스크롤</string>
   <string name="morphe_feed_section_search_title">검색</string>

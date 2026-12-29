@@ -848,7 +848,7 @@ Second \"item\" text"</string>
   <string name="morphe_glass_player_control_buttons_title">የ verre ተጫዋች መቆጣጠሪያዎች ዳራ</string>
   <string name="morphe_glass_player_control_buttons_summary">የተጫዋች ቁጥጥሮችን ዳራ እንደ በረዶ የረጋ መስታወት ያደርገዋል። የት ላይ እንደሚጠቀሙት ከታች ይምረጡ። Android 12 ወይም ከዚያ በላይ ያስፈልገዋል</string>
   <string name="morphe_glass_player_controls_player_buttons_title">የተጫዋች ቁልፎች</string>
-  <string name="morphe_glass_player_controls_player_buttons_summary">የተጫዋች ቁልፎችን እና የቪዲዮውን ጊዜ እንደ መስታወት ያደርጋል</string>
+  <string name="morphe_glass_player_controls_player_buttons_summary">የተጫዋች ቁልፎችን፣ የቪዲዮውን ጊዜ እና የseekbar thumbnails ጽሑፎችን እንደ ብርጭቆ ያደርጋል</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_title">የሚኒ ፕሌየር ቁልፎች</string>
   <string name="morphe_glass_player_controls_miniplayer_buttons_summary">የትንሹ ሚኒ ፕሌየር ቁልፎችን እንደ መስታወት ያደርጋል፣ እና ለሁሉም ሚኒ ፕሌየሮች ቁልፎች ፈሳሽ መስታወት እንዲሆን ያስችላል</string>
   <string name="morphe_glass_player_controls_quick_actions_title">ሙሉ ስክሪን ፈጣን ተግባራት</string>
@@ -883,6 +883,11 @@ Second \"item\" text"</string>
   <string name="morphe_auto_captions_style_entry_4">ድምጽ ሲጠፋ አሳይ</string>
   <string name="morphe_caption_known_audio_languages_title">የሚታወቁ ቋንቋዎች</string>
   <string name="morphe_caption_known_audio_languages_summary">የሚረዷቸውን ቋንቋዎች አውቶማቲክ የግርጌ ጽሁፎች ደብቁ</string>
+  <string name="morphe_caption_channel_memory_title">የርዕስ ገላጭ ጽሁፎችን በቻናል አስታውስ</string>
+  <string name="morphe_caption_channel_memory_summary">ለመደበኛ ቪዲዮዎች ለእያንዳንዱ ቻናል የርዕስ ገላጭ ጽሁፎችን ለማብራት ወይም ለማጥፋት ያደረጉትን ምርጫ ያስታውሳል። የተቀመጠ ምርጫ የሌላቸው ቻናሎች አውቶማቲክ ቅንብሩን ይጠቀማሉ።</string>
+  <string name="morphe_caption_channel_memory_reset_title">የቻናል ርዕስ ገላጭ ምርጫዎችን እንደገና አዘጋጅ</string>
+  <string name="morphe_caption_channel_memory_reset_summary">ለአሁኑ ቻናል ወይም ለሁሉም ቻናሎች የተቀመጡ የርዕስ ገላጭ ምርጫዎችን አጥፋ</string>
+  <string name="morphe_caption_channel_memory_reset_message">ለአሁኑ ቻናል የተቀመጠው የርዕስ ገላጭ ምርጫ እንደገና አውቶማቲክ ቅንብሮችን እንዲከተል አጥፋው፣ ወይም የሁሉንም ቻናሎች ምርጫዎች አጥፋ?</string>
   <string name="morphe_caption_regular_videos">መደበኛ ቪዲዮዎች</string>
   <string name="morphe_shorts_auto_captions_style_entry_inherit">እንደ ተለመዱት ቪዲዮዎች ተመሳሳይ</string>
   <string name="morphe_caption_link_shorts">ለ Shorts ተመሳሳይ ቅንብር ይጠቀሙ</string>
@@ -930,9 +935,6 @@ Second \"item\" text"</string>
   <string name="morphe_community_captions_error">የማህበረሰብ ንዑስ ርዕሶችን መጫን አልተቻለም። አሁን ያሉት ንዑስ ርዕሶች እንደቀጠሉ ይቆያሉ</string>
   <string name="morphe_community_captions_ready">ለዚህ ቪዲዮ የማህበረሰብ የግርጌ ጽሁፎች ተዘጋጅተዋል</string>
   <string name="morphe_captions_about_automatic_visibility_title">ራስ-ሰር ታይነት</string>
-  <string name="morphe_captions_about_automatic_visibility_summary">"መደበኛው የ YouTubeን ይከተላል። ለ Shorts የተለየ ሁነታ ለመምረጥ፣ Automatic captionsን ይክፈቱ እና \"ለ Shorts ተመሳሳይ ቅንብር ይጠቀሙ\" የሚለውን ያጥፉ። በእያንዳንዱ ታብ ላይ ሁነታ ይምረጡ፣ ከዚያ Saveን ይጫኑ።
-
-የ CC ቁልፍ ለወቅታዊው ቪዲዮ ታይነትን ይለውጣል። ቀጣዩ ቪዲዮ የራሱን ራስ-ሰር ቅንብር ይጠቀማል።"</string>
   <string name="morphe_captions_about_languages_title">የቋንቋ ምርጫዎች</string>
   <string name="morphe_captions_about_languages_summary">"የሚመረጡ ቋንቋዎችን በቅድሚያ ቅደም ተከተል ያደራጁ። የመጀመሪያው የሚገኝ ምርጫ ጥቅም ላይ ይውላል። የአፕሊኬሽኑ ቋንቋ አሁን ያለውን የአፕሊኬሽን ቋንቋ ይከተላል፤ ኦሪጅናል የቪዲዮ ቋንቋ ከቋሚ ቋንቋ ይልቅ ቪዲዮውን ይከተላል።
 
@@ -940,11 +942,6 @@ Second \"item\" text"</string>
 
 የሚወደዱትን ለማደራጀት እና የቅርብ ጊዜ ወይም ተጨማሪ ቋንቋዎች እንዲታዩ ለመምረጥ የራስ-ሰር ትርጉም ሜኑን ይጠቀሙ። ከመውጣትዎ በፊት የቋንቋ ለውጦችዎን ያስቀምጡ።"</string>
   <string name="morphe_captions_about_bilingual_title">ባለሁለት ቋንቋ የጽሑፍ መግለጫዎች</string>
-  <string name="morphe_captions_about_bilingual_summary">"ሁለተኛ ቋንቋ ይምረጡ። በጫናው ሜኑ ውስጥ የሁለት ቋንቋዎች ግርጌ ጽሁፎች አስቀድመው በርተው ከሆነ፣ ይህ ከዳግም ማስጀመር በኋላ ትርጉምን ሊያነቃቃ ይችላል
-
-የተጫኑ ትራኮች የጊዜ ሰሌዳቸውን እና ስታይላቸውን ይጠብቃሉ። አንድ ትራክ የማይገኝ ከሆነ ወይም ለመጫን ቢዘገይ፣ የትኛውም ቋንቋ በGoogle ወይም በMicrosoft ሊተረጎም ይችላል። ይህም የግርጌ ጽሁፍ ጽሁፉን ወደ አገልግሎቱ ይልካል
-
-የሁለተኛው ቋንቋ ዝግጅት ላይ መሆኑን ወይም አለመገኘቱን የሁኔታ መልእክቶች ያሳውቁዎታል"</string>
   <string name="morphe_captions_about_stable_title">የተረጋጋ የግርጌ ጽሁፍ ብሎኮች</string>
   <string name="morphe_captions_about_stable_summary">"የሚደገፉ አውቶማቲክ የጽሑፍ መግለጫዎችን በተደጋጋሚ በሚለዋወጡ ፍርፋሪዎች ፋንታ ሙሉ ብሎኮች አድርጎ ለማንበብ የተረጋጋ የጽሑፍ መግለጫ ብሎኮችን ያብሩ። ብሎኮች የፍለጋ ሂደትን ጨምሮ ኦሪጅናል የጽሑፍ መግለጫ ጊዜን ይከተላሉ።
 
@@ -1890,7 +1887,7 @@ Second \"item\" text"</string>
   <string name="morphe_liquid_glass_menus_title">ሜኑዎች እና ፖፕአፖች</string>
   <string name="morphe_liquid_glass_miniplayer_summary">ለሚኒሚሊስት የብርጭቆ ሚኒ-ፕሌየር የፈሳሽ ብርጭቆ ይተግብራል</string>
   <string name="morphe_liquid_glass_navigation_bar_summary">ለብርጭቆ የናቪጌሽን ባር የፈሳሽ ብርጭቆ ይተግብራል</string>
-  <string name="morphe_liquid_glass_player_buttons_summary">ለተጫዋች ቁልፎች እና ለቪዲዮው ጊዜ ፈሳሽ ብርጭቆን ይተግብራል</string>
+  <string name="morphe_liquid_glass_player_buttons_summary">ለተጫዋች ቁልፎች፣ ለቪዲዮው ጊዜ እና ለseekbar thumbnails ጽሑፎች ፈሳሽ ብርጭቆን ይጠቀማል</string>
   <string name="morphe_liquid_glass_miniplayer_buttons_summary">ለትንሽ ተጫዋች ቁልፎች ፈሳሽ ብርጭቆን ይተግብራል</string>
   <string name="morphe_liquid_glass_quick_actions_summary">ሙሉ ስክሪን ፈጣን ተግባራት ላይ ፈሳሽ ብርጭቆን ይተግብራል</string>
   <string name="morphe_liquid_glass_skip_buttons_summary">በSponsorBlock ዝላይ ቁልፎች ላይ ፈሳሽ ብርጭቆን ይተግብራል</string>
@@ -2074,8 +2071,12 @@ Second \"item\" text"</string>
   <string name="morphe_fullscreen_video_alignment_entry_top">በላይ</string>
   <string name="morphe_fullscreen_video_alignment_entry_center">መሃል</string>
   <string name="morphe_fullscreen_video_alignment_entry_bottom">በታች</string>
+  <string name="morphe_fullscreen_video_alignment_entry_automatic">ራስ-ሰር (ካሜራውን ያስወግድ)</string>
+  <string name="morphe_fullscreen_video_alignment_offset_title">አማራጭ የ16:9 ስмещение</string>
+  <string name="morphe_fullscreen_video_alignment_offset_summary">ካሜራው አሁንም ቪዲዮውን ካልሸፈነው በስተቀር በ 0 ላይ ይተውት። የ16:9 ቪዲዮዎችን በlandscape አቀማመጥ በዚህ የፒክሰል መጠን ያንቀሳቅሳል፣ እንዲሁም ሌሎች የቪዲዮ መጠን ያላቸውን ቪዲዮዎች ለማጣጣም ያደርጋል። ወደ ሌላ አቅጣጫ ለማንቀሳቀስ አሉታዊ ቁጥርን ይጠቀሙ። Android የካሜራ መቁረጫን በሚያሳውቅባቸው ስክሪኖች ላይ ምንም ተፅእኖ የለውም</string>
+  <string name="morphe_fullscreen_video_alignment_offset_hint">ካሜራው ቪዲዮውን የሚሸፍን ከሆነ፣ በቪዲዮ → ምስል ውስጥ \'አማራጭ የ16:9 ስмещениеን\' ይቀይሩ</string>
   <string name="morphe_fullscreen_video_alignment_button_title">የቪዲዮ አሰላለፍ ቁልፍን አሳይ</string>
-  <string name="morphe_fullscreen_video_alignment_button_summary">በሙሉ ስክሪን ላይ በላዩ፣ በመሃል እና በታችኛው ክፍል መካከል ለመቀያየር ይጫኑ</string>
+  <string name="morphe_fullscreen_video_alignment_button_summary">በሙሉ ስክሪን ውስጥ ላይን፣ መሃል፣ ታች እና ራስ-ሰር የሚሉትን ለመቀያየር ይጫኑ</string>
   <string name="morphe_fullscreen_video_scale_title">ሙሉ ስክሪን የቪዲዮ መጠን</string>
   <string name="morphe_fullscreen_video_scale_ai_hint">ጥቁር መስመሮቹን ለማስወገድ እና ሙሉ ስክሪኑን ለመሙላት አሳድገው ያሳዩ ወይም ይቁረጡ</string>
   <string name="morphe_fullscreen_video_scale_entry_default">መደበኛ</string>
@@ -2244,6 +2245,12 @@ Second \"item\" text"</string>
   <string name="morphe_hide_status_bar_mode_entry_always">ሁልጊዜ</string>
   <string name="morphe_hide_status_bar_avoid_cutout_title">ተጫዋቹን ከስክሪኑ ኮርት በታች ያድርጉ</string>
   <string name="morphe_hide_status_bar_avoid_cutout_summary">የሁኔታው አሞሌ (status bar) በሚደበቅበት ጊዜ፣ የቁልቁል ቪዲዮ ተጫዋቹን ከስክሪኑ ኮርት በታች ያንቀሳቅሰዋል፣ ይህም ከላይ ባዶ ቦታ እንዲኖር ያደርጋል። ቪዲዮው ከኮርቱ በስተጀርባ ስክሪኑን ሙሉ በሙሉ እንዲሞላ ይህንን ያጥፉት</string>
+  <!-- layout.topbar.glassTopBarPatch -->
+  <string name="morphe_top_bar_glass_title">የብርጭቆ የላይኛው አሞሌ</string>
+  <string name="morphe_top_bar_glass_summary">በመነሻ ገጽ ላይ ቪዲዮዎቹ ከላይኛው አሞሌ እና ከሁኔታ አሞሌው በስተጀርባ ይንሸራተታሉ፣ እና እንደ ብርጭቆ በውስጣቸው ደብዝዘው ይታያሉ። Android 12 ወይም ከዚያ በላይ ይፈልጋል</string>
+  <string name="morphe_top_bar_glass_opacity_summary">የብርጭቆ የላይኛውን አሞሌ የግልጽነት ደረጃ ያስተካክሉ (0 ግልጽ ነው፣ 100 ድፍን ነው)</string>
+  <string name="morphe_top_bar_glass_fade_title">የብርጭቆ የላይኛውን አሞሌ ቀስ ብሎ እንዲጠፋ አድርግ</string>
+  <string name="morphe_top_bar_glass_fade_summary">መስታወቱ ከላይኛው ባር ጥቂት በታች ይሆናል እና በጫፍ ከመጠናቀቅ ይልቅ እዚያ ላይ እየጠፋ ይሄዳል</string>
   <!-- layout.theme.themePatch -->
   <string name="morphe_gradient_loading_screen_title">ግራዲየንት የመጫኛ ስክሪንን አግብር</string>
   <string name="morphe_gradient_loading_screen_summary">በመጫኛ ስክሪኑ ላይ ከአንድ ወጥ ቀለም ይልቅ የቀለም ቅልቅል ዳራ ያሳያል</string>

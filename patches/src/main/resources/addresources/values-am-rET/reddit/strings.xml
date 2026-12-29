@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">በደራረቡ ውስጥ ያሉ ካርዶች ወደ ጀርባው ምንظر ምን ያህል እንደሚጠፉ ይወስናል። 0 ሲሆን ያጠፋዋል</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">የደራርብ ብዥታ</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">በደራርቡ ውስጥ ስንት ካርዶች ብዥ እንዲሆኑ እንደሚደረግ ይወስናል። 0 ሲሆን ያጠፋዋል</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">የፖስት ካርድ ቅድመ እይታ</string>
+  <string name="morphe_post_card_style_title">የፖስት ካርድ ስታይል</string>
+  <string name="morphe_post_card_style_summary">ምስል፣ ጋለሪ ወይም ቪዲዮ ያላቸው ፖስቶች በፊዶች ውስጥ እንዴት እንደሚታዩ</string>
+  <string name="morphe_post_card_style_entry_reddit">የReddit ነባር</string>
+  <string name="morphe_post_card_style_entry_fade">ቀስ ያለ መጥፋት</string>
+  <string name="morphe_post_card_style_entry_match">የቀለም ትስስር</string>
+  <string name="morphe_post_card_style_entry_full">ሙሉ ምስል</string>
+  <string name="morphe_post_card_buttons_title">የካርድ ቁልፎች</string>
+  <string name="morphe_post_card_buttons_summary">በምስሉ ላይ ለሚንሳፈፉት ቁልፎች የሚሆን መስታወት። በ Android 14 እና ከዚያ በላይ በሆኑ ስሪቶች ላይ ከጀርባው ያለውን ነገር ያደበዘዘ እና የቀለም ብዥታ ያለው</string>
+  <string name="morphe_post_card_buttons_entry_frosted">የደበዘዘ</string>
+  <string name="morphe_post_card_buttons_entry_clear">ግልጽ</string>
+  <string name="morphe_post_card_buttons_entry_color">ቀለም</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">ከፍተኛ ጥራት ያላቸው አቫታሮች</string>
   <string name="morphe_high_quality_avatars_summary">የተጠቃሚ አቫታሮችን በሙሉ ጥራት ያሳያል</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">አስቀምጥ</string>
   <string name="morphe_quick_button_entry_follow">ፖስቱን ተከታተል</string>
   <string name="morphe_quick_button_entry_hide">ደብቅ</string>
+  <string name="morphe_quick_buttons_action_failed">ይህንን ተግባር ማከናወን አልተቻለም። የአጋራ ቁልፍን ይጠቀሙ።</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">የስክሪን ሾት ፖፕ-አፕ አጥፋ</string>
   <string name="morphe_disable_screenshot_popup_summary">ስክሪን ሾት በሚነሳበት ጊዜ የሚመጣውን ፖፕ-አፕ ያጠፋል</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">ፊድ</string>
   <string name="morphe_feed_screen_summary">የመነሻ ታቦች፣ ማደስ፣ አቀማመጥ፣ የፖስት ካርዶች፣ መደርደሪያዎች እና ፍለጋ</string>
   <string name="morphe_feed_section_layout_title">አቀማመጥ</string>
+  <string name="morphe_feed_section_post_card_style_title">የፖስት ካርድ ስታይል</string>
   <string name="morphe_feed_section_post_card_title">የፖስት ካርድ</string>
   <string name="morphe_feed_section_refresh_title">ማደስ እና ማሸብለል</string>
   <string name="morphe_feed_section_search_title">ፍለጋ</string>

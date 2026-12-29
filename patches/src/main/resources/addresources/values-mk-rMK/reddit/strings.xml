@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Колку картичките во слојот се blending во позадината. 0 го исклучува ова</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Заматување на стопката</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Колку картички во стопката се заматени. 0 го исклучува заматувањето</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Преглед на разгледница</string>
+  <string name="morphe_post_card_style_title">Стил на разгледница</string>
+  <string name="morphe_post_card_style_summary">Како изгледаат објавите со слика, галерија или видео во фидовите</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit стандардно</string>
+  <string name="morphe_post_card_style_entry_fade">Нежно заbleduvanje</string>
+  <string name="morphe_post_card_style_entry_match">Усогласување на бојата</string>
+  <string name="morphe_post_card_style_entry_full">Цела слика</string>
+  <string name="morphe_post_card_buttons_title">Копчиња на картичката</string>
+  <string name="morphe_post_card_buttons_summary">Стакло за копчињата што лебдат над сликата. Матирано и заматнување на бојата на она што е зад нив на Android 14 и понови верзии</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Матирано</string>
+  <string name="morphe_post_card_buttons_entry_clear">Прозирно</string>
+  <string name="morphe_post_card_buttons_entry_color">Боја</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Аватари со висок квалитет</string>
   <string name="morphe_high_quality_avatars_summary">Прикажува кориснички аватари во полна резолуција</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Зачувај</string>
   <string name="morphe_quick_button_entry_follow">Следи објава</string>
   <string name="morphe_quick_button_entry_hide">Скриј</string>
+  <string name="morphe_quick_buttons_action_failed">Не можевме да ја извршиме оваа акција. Обидете се со копчето Сподели.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Исклучи искачувачки прозорец за screenshots</string>
   <string name="morphe_disable_screenshot_popup_summary">Го исклучува искачувачкиот прозорец што се појавува кога се прави screenshot</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">Содржини</string>
   <string name="morphe_feed_screen_summary">Почетни табови, освежување, распоред, картички за објави, полици и пребарување</string>
   <string name="morphe_feed_section_layout_title">Распоред</string>
+  <string name="morphe_feed_section_post_card_style_title">Стил на разгледница</string>
   <string name="morphe_feed_section_post_card_title">Картичка за објава</string>
   <string name="morphe_feed_section_refresh_title">Освежување и скролање</string>
   <string name="morphe_feed_section_search_title">Пребарување</string>

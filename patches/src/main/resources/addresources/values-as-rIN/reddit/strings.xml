@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">স্তূপৰ কাৰ্ডবোৰ পটভূমিত কিমান পৰিমাণে ম্লান হ\'ব। ০ দিলে ই বন্ধ হৈ যাব</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">ষ্টেক ব্লাৰ</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">ষ্টেকৰ কিমানখন কাৰ্ড ব্লাৰ হ\'ব। ০ দিলে ই বন্ধ হৈ যাব</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">এটা এখন এটাৰ এটা পোষ্ট কাৰ্ডৰ প্ৰিভিউ</string>
+  <string name="morphe_post_card_style_title">পোষ্ট কাৰ্ডৰ শৈলী</string>
+  <string name="morphe_post_card_style_summary">ছবি, গেলাৰী বা ভিডিঅ\' থকা পোষ্টবোৰ ফিডত কেনেকুৱা দেখিব</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit ডিফল্ট</string>
+  <string name="morphe_post_card_style_entry_fade">সফ্ট ফেড</string>
+  <string name="morphe_post_card_style_entry_match">ৰং মিল</string>
+  <string name="morphe_post_card_style_entry_full">সম্পূৰ্ণ ছবি</string>
+  <string name="morphe_post_card_buttons_title">কাৰ্ড বুটামবোৰ</string>
+  <string name="morphe_post_card_buttons_summary">ছবিখনৰ ওপৰত ওপঙি থকা বুটামবোৰৰ বাবে গ্লাছ। Android 14 আৰু তাৰ পিছৰ সংস্কৰণবোৰত ইয়াৰ পিছৰ অংশটো ফ্ৰচেড আৰু কালাৰ ব্লাৰ কৰা হয়</string>
+  <string name="morphe_post_card_buttons_entry_frosted">ফ্ৰচেড</string>
+  <string name="morphe_post_card_buttons_entry_clear">স্পষ্ট</string>
+  <string name="morphe_post_card_buttons_entry_color">ৰং</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">উচ্চ মানৰ এভাটাৰ</string>
   <string name="morphe_high_quality_avatars_summary">পূৰ্ণ ৰিজলিউচনত ব্যৱহাৰকাৰীৰ এভাটাৰবোৰ দেখুৱায়</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">সংৰক্ষণ কৰক</string>
   <string name="morphe_quick_button_entry_follow">পোষ্টটো অনুসৰণ কৰক</string>
   <string name="morphe_quick_button_entry_hide">লুকুৱাওক</string>
+  <string name="morphe_quick_buttons_action_failed">এই কাৰ্যটো কৰিব নোৱাৰিল। শ্বেয়াৰ বুটামটো চেষ্টা কৰক।</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">স্ক্ৰীনশ্বট পপ-আপটো নিষ্ক্ৰিয় কৰক</string>
   <string name="morphe_disable_screenshot_popup_summary">স্ক্ৰীনশ্বট লওঁতে প্ৰদৰ্শিত হোৱা পপ-আপটো নিষ্ক্ৰিয় কৰে</string>
@@ -816,6 +830,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">ফিড</string>
   <string name="morphe_feed_screen_summary">হোম টেবসমূহ, ৰিফ্ৰেচ, লেআউট, পষ্ট কাৰ্ড, শ্বেল্ফ আৰু সন্ধান</string>
   <string name="morphe_feed_section_layout_title">লেআউট</string>
+  <string name="morphe_feed_section_post_card_style_title">পোষ্ট কাৰ্ডৰ শৈলী</string>
   <string name="morphe_feed_section_post_card_title">পষ্ট কাৰ্ড</string>
   <string name="morphe_feed_section_refresh_title">ৰিফ্ৰেচ আৰু স্ক্ৰলিং</string>
   <string name="morphe_feed_section_search_title">সন্ধান</string>

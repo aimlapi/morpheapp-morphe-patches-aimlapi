@@ -212,6 +212,8 @@ Foldera exportê: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Beşa \'You may also like\' veşêre</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Rafê \'Downloadên we\' veşêre</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Veşartina Guhestina Deng/Vîdyoyê</string>
+  <string name="morphe_music_hide_player_arrows_title">Tîrên lîstikvanê veşêre</string>
+  <string name="morphe_music_hide_player_arrows_summary">Tîrên bişkokeya kollapskirinê, navê stranê û gotinên zindî veşêre. Lîstik kirina wan hîn jî dixebite</string>
   <string name="morphe_music_hide_repeat_button_title">Veşartina Butona Dubarekirinê</string>
   <string name="morphe_music_hide_shuffle_button_title">Veşartina Butona Karîşkirinê</string>
   <string name="morphe_music_hide_comments_context_title">Pêveka peyama agahiyê veşêrin</string>

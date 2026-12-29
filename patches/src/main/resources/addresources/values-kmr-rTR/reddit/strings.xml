@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Kartên di desteyê de heta çi derejeyê di paseyê de winda dibin. 0 wê ragire</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Blurkirên stack</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Çend kart di stack de tên blurkirin. 0 wê ragire</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Pêşnavîya karta postekê</string>
+  <string name="morphe_post_card_style_title">Stîlê karta postê</string>
+  <string name="morphe_post_card_style_summary">Postên bi wêneyekî, galeryê an vîdyoyê di feedan de çawa xuya dikin</string>
+  <string name="morphe_post_card_style_entry_reddit">Defaultê Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Fadeya nerm</string>
+  <string name="morphe_post_card_style_entry_match">Li gorî reng</string>
+  <string name="morphe_post_card_style_entry_full">Wêneya tam</string>
+  <string name="morphe_post_card_buttons_title">Bişkojên kartê</string>
+  <string name="morphe_post_card_buttons_summary">Şûşeyek ji bo bişkojên ku li ser wêneyî dimeşin. Li ser Android 14 û nûกว่า, şewitî û blurkirina reng a tiştên li pişt wan</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Şewitî</string>
+  <string name="morphe_post_card_buttons_entry_clear">Paqij</string>
+  <string name="morphe_post_card_buttons_entry_color">Reng</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatarên bi kalîteya bilind</string>
   <string name="morphe_high_quality_avatars_summary">Avatarên bikaraneran bi rezolûsyona tam nîşan dide</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Tomar bike</string>
   <string name="morphe_quick_button_entry_follow">Post şop bike</string>
   <string name="morphe_quick_button_entry_hide">Veşêre</string>
+  <string name="morphe_quick_buttons_action_failed">Ev çalaki nehatlekirin. Bişkoja Parvekirinê biceribîne.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Dema çêkirina ekranê, ragihîner azad bike</string>
   <string name="morphe_disable_screenshot_popup_summary">Dema çêkirina ekranê, ragihîner azad bike</string>
@@ -829,6 +843,7 @@ Ji bo bikaranîna versiyoneke kevin, divê hûn Reddit &lt;b&gt;jêderkeşin&lt;
   <string name="morphe_feed_screen_title">Fîd</string>
   <string name="morphe_feed_screen_summary">Tabên malê, nûkirin, layout, kartên postan, raf û lêgerîn</string>
   <string name="morphe_feed_section_layout_title">Sêwiran</string>
+  <string name="morphe_feed_section_post_card_style_title">Şêwazê karta postê</string>
   <string name="morphe_feed_section_post_card_title">Karta post</string>
   <string name="morphe_feed_section_refresh_title">Nûkirin û xwendina jêrve</string>
   <string name="morphe_feed_section_search_title">Lêgerîn</string>

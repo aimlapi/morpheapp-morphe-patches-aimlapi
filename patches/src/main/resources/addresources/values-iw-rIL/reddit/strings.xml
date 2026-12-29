@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">באיזו מידה כרטיסים בערימה דוהים אל הרקע. 0 מבטל זאת</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">טשטוש ערימה</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">כמה כרטיסים בערימה יהיו מטושטשים. 0 מבטל את הטשטוש</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">תצוגה מקדימה של כרטיס פוסט</string>
+  <string name="morphe_post_card_style_title">סגנון כרטיס פוסט</string>
+  <string name="morphe_post_card_style_summary">איך פוסטים עם תמונה, גלריה או וידאו נראים בפידים</string>
+  <string name="morphe_post_card_style_entry_reddit">ברירת המחדל של Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">דהייה רכה</string>
+  <string name="morphe_post_card_style_entry_match">התאמת צבע</string>
+  <string name="morphe_post_card_style_entry_full">תמונה מלאה</string>
+  <string name="morphe_post_card_buttons_title">כפתורי כרטיס</string>
+  <string name="morphe_post_card_buttons_summary">זכוכית עבור הכפתורים הצפים מעל התמונה. אפקט זכוכית חלבית וטשטוש צבע של מה שנמצא מאחוריהם ב-Android 14 ומעלה</string>
+  <string name="morphe_post_card_buttons_entry_frosted">זכוכית חלבית</string>
+  <string name="morphe_post_card_buttons_entry_clear">שקוף</string>
+  <string name="morphe_post_card_buttons_entry_color">צבע</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">אוואטרים באיכות גבוהה</string>
   <string name="morphe_high_quality_avatars_summary">מציג אוואטרים של משתמשים ברזולוציה מלאה</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">שמור</string>
   <string name="morphe_quick_button_entry_follow">מעקב אחרי פוסט</string>
   <string name="morphe_quick_button_entry_hide">הסתר</string>
+  <string name="morphe_quick_buttons_action_failed">לא ניתן היה לבצע פעולה זו. נסה את כפתור השיתוף.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">השבת את חלון הקופץ של צילום המסך</string>
   <string name="morphe_disable_screenshot_popup_summary">מבטל את החלון הקופץ שמופיע בעת צילום מסך</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">פיד</string>
   <string name="morphe_feed_screen_summary">לשוניות בית, רענון, פריסה, כרטיסי פוסט, מדפים וחיפוש</string>
   <string name="morphe_feed_section_layout_title">פריסה</string>
+  <string name="morphe_feed_section_post_card_style_title">סגנון כרטיס פוסט</string>
   <string name="morphe_feed_section_post_card_title">כרטיס פוסט</string>
   <string name="morphe_feed_section_refresh_title">רענון וגלילה</string>
   <string name="morphe_feed_section_search_title">חיפוש</string>

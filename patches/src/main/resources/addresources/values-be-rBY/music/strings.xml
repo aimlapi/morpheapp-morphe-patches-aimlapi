@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Схаваць раздзел \"Вам таксама можа спадабацца\"</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Схаваць паліцу \"Вашы загрузкі\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Схаваць пераключальнік \"Аудыё / Відэа\"</string>
+  <string name="morphe_music_hide_player_arrows_title">Схаваць стрэлкі плэера</string>
+  <string name="morphe_music_hide_player_arrows_summary">Схаваць стрэлкі кнопкі згортвання, назву песні і тэкст у рэальным часе. Націсканне па ним працягвае працаваць</string>
   <string name="morphe_music_hide_repeat_button_title">Схаваць кнопку \"Паўтор\"</string>
   <string name="morphe_music_hide_shuffle_button_title">Схаваць кнопку \"Перамешаць\"</string>
   <string name="morphe_music_hide_comments_context_title">Схаваць кантэкстнае паведамленне</string>

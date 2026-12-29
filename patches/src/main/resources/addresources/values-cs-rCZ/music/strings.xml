@@ -212,6 +212,8 @@ Složka pro export: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Skrýt sekci „Mohlo by se vám líbit“</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Skrýt panel „Vaše stahované soubory“</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Skrýt přepínač zvuku/videa</string>
+  <string name="morphe_music_hide_player_arrows_title">Skrýt šipky přehrávače</string>
+  <string name="morphe_music_hide_player_arrows_summary">Skryje šipky tlačítka pro sbalení, název skladby a živé texty. Klepnutí na ně stále funguje</string>
   <string name="morphe_music_hide_repeat_button_title">Skrýt tlačítko opakování</string>
   <string name="morphe_music_hide_shuffle_button_title">Skrýt tlačítko náhodného přehrávání</string>
   <string name="morphe_music_hide_comments_context_title">Skrýt zprávu kontextu</string>

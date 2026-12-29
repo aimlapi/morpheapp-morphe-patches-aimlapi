@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Kiasi gani kadi kwenye rundo zinafifia kuelekea nyuma. 0 inazima kipengele hiki</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Ukungu wa rundo</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Kiasi cha kadi katika rundo zilizofifishwa. 0 huizima</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Onyesha kadi ya chapisho</string>
+  <string name="morphe_post_card_style_title">Mtindo wa kadi ya chapisho</string>
+  <string name="morphe_post_card_style_summary">Jinsi chapisho lenye picha, geleri au video linavyoonekana kwenye feed</string>
+  <string name="morphe_post_card_style_entry_reddit">Chaguo-msingi la Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Fifia laini</string>
+  <string name="morphe_post_card_style_entry_match">Linganisha rangi</string>
+  <string name="morphe_post_card_style_entry_full">Picha kamili</string>
+  <string name="morphe_post_card_buttons_title">Vitufe vya kadi</string>
+  <string name="morphe_post_card_buttons_summary">Kioo kwa ajili ya vitufe vinavyoelea juu ya picha. Frosted na Color blur kile kilicho nyuma yao kwenye Android 14 na matoleo mapya zaidi</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Iliyoganda</string>
+  <string name="morphe_post_card_buttons_entry_clear">Wazi</string>
+  <string name="morphe_post_card_buttons_entry_color">Rangi</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatari za ubora wa juu</string>
   <string name="morphe_high_quality_avatars_summary">Inaonyesha avatari za watumiaji katika azimio kamili</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Hifadhi</string>
   <string name="morphe_quick_button_entry_follow">Fuata posta</string>
   <string name="morphe_quick_button_entry_hide">Ficha</string>
+  <string name="morphe_quick_buttons_action_failed">Imeshindwa kutekeleza kitendo hiki. Jaribu kitufe cha Shiriki.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Zima popup ya picha ya skrini</string>
   <string name="morphe_disable_screenshot_popup_summary">Huzima popup inayotokea wakati wa kupiga picha ya skrini</string>
@@ -829,6 +843,7 @@ Ili kutumia toleo la zamani, lazima &lt;b&gt;uondoe&lt;/b&gt; Reddit na kisha us
   <string name="morphe_feed_screen_title">Feed</string>
   <string name="morphe_feed_screen_summary">Tabu za nyumbani, refresh, mpangilio, kadi za chapisho, rafu na utafutaji</string>
   <string name="morphe_feed_section_layout_title">Mpangilio</string>
+  <string name="morphe_feed_section_post_card_style_title">Mtindo wa kadi ya chapisho</string>
   <string name="morphe_feed_section_post_card_title">Kadi ya chapisho</string>
   <string name="morphe_feed_section_refresh_title">Refresh na kusogeza</string>
   <string name="morphe_feed_section_search_title">Tafuta</string>

@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">הסתר את סעיף \'אולי תאהב גם\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">הסתר מדף \'ההורדות שלך\'</string>
   <string name="morphe_music_hide_audio_video_toggle_title">הסתר החלפת שמע/וידאו</string>
+  <string name="morphe_music_hide_player_arrows_title">הסתר חצי של הנגן</string>
+  <string name="morphe_music_hide_player_arrows_summary">מסתיר את החיצים של כפתור הצמצום, את שם השיר ואת המילים החיות. לחיצה עליהם עדיין תעבוד</string>
   <string name="morphe_music_hide_repeat_button_title">הסתר לחצן חזרה</string>
   <string name="morphe_music_hide_shuffle_button_title">הסתר לחצן ערבוב</string>
   <string name="morphe_music_hide_comments_context_title">הסתר הודעת הקשר</string>

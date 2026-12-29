@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Сакриј одељак „Можда ће вам се свидети”</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Сакриј полицу „Ваше преузте”</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Сакриј преклопну функцију Аудио / Видео</string>
+  <string name="morphe_music_hide_player_arrows_title">Сакриј стрелице плејера</string>
+  <string name="morphe_music_hide_player_arrows_summary">Сакрива стрелице дугмета за скупљање, наслов песме и текст уживо. Додиривање и даље функционише</string>
   <string name="morphe_music_hide_repeat_button_title">Сакриј дугме „Понови“</string>
   <string name="morphe_music_hide_shuffle_button_title">Сакриј дугме „Насумично“</string>
   <string name="morphe_music_hide_comments_context_title">Сакриј поруку контекста</string>

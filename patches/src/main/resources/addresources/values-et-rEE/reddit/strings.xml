@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Kui palju kaarte virnast taustasse hajub. Väärtus 0 lülitab selle välja</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Virna hägustamine</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Kui palju kaarte virnas on hägustatud. 0 lülitab selle välja</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Postkaardi eelvaade</string>
+  <string name="morphe_post_card_style_title">Postkaardi stiil</string>
+  <string name="morphe_post_card_style_summary">Kuidas postitused pildiga, galeriiga või videoga vogus näevad</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit vaikeväärtus</string>
+  <string name="morphe_post_card_style_entry_fade">Pehme hajumine</string>
+  <string name="morphe_post_card_style_entry_match">Värvi sobitamine</string>
+  <string name="morphe_post_card_style_entry_full">Täisulatus pilt</string>
+  <string name="morphe_post_card_buttons_title">Kaardi nupud</string>
+  <string name="morphe_post_card_buttons_summary">Klaas pildil hõlluvatele nuppudele. Android 14 ja uuema versioonide puhul on taustas olev sisu matt või värviga hägus</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Matt</string>
+  <string name="morphe_post_card_buttons_entry_clear">Tühjenda</string>
+  <string name="morphe_post_card_buttons_entry_color">Värv</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Kvaliteetsed avatarid</string>
   <string name="morphe_high_quality_avatars_summary">Kuvab kasutajate avatarid täislahendusega</string>
@@ -168,8 +181,8 @@ Second \"item\" text"</string>
   <string name="morphe_keep_feed_position_title">Säilita feedi positsioon</string>
   <string name="morphe_keep_feed_position_summary">Hoiab voo pärast postituse, pildi või video sulgemist samas kohas, selle asemel et liigutada avatud postitus üles</string>
   <!-- layout.feedscroll.feedFollowSwipePatch -->
-  <string name="morphe_feed_follows_swipe_title">Uuenduste voog järgib pühitud postitusi</string>
-  <string name="morphe_feed_follows_swipe_summary">Pärast postituste vahel pühimist jääb voog viimase vaadatud postituse juurde asemel postitusele, mis avati esimesena</string>
+  <string name="morphe_feed_follows_swipe_title">Uuenduste voog järgib liigutatud postitusi</string>
+  <string name="morphe_feed_follows_swipe_summary">Pärast postituste vahel liigutamist jääb voog viimase vaadatud postituse juurde, mitte postitusele, mis avati esimesena</string>
   <!-- layout.flair.flairFiltersPatch -->
   <string name="morphe_flair_filters_title">Sildi filtrid</string>
   <string name="morphe_flair_filters_ai_hint">Blokeeri või vaigista postitused konkreetsete teema-siltidega subredditis</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Salvesta</string>
   <string name="morphe_quick_button_entry_follow">Jälgi postitust</string>
   <string name="morphe_quick_button_entry_hide">Peida</string>
+  <string name="morphe_quick_buttons_action_failed">Selle toimingut ei õnnestunud käivitada. Proovige nuppu Jagada.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Keela ekranipildi hüpikaken</string>
   <string name="morphe_disable_screenshot_popup_summary">Keelab hüpikaken, mis ilmub ekranipildi tegemisel</string>
@@ -829,6 +843,7 @@ Vanema versiooni kasutamiseks peate Reddit'i &lt;b&gt;desinstalleerima&lt;/b&gt;
   <string name="morphe_feed_screen_title">Voog</string>
   <string name="morphe_feed_screen_summary">Avalehe vahelehed, värskendamine, paigutus, postikaardid, riiulid ja otsing</string>
   <string name="morphe_feed_section_layout_title">Paigutus</string>
+  <string name="morphe_feed_section_post_card_style_title">Postkaardi stiil</string>
   <string name="morphe_feed_section_post_card_title">Postikaart</string>
   <string name="morphe_feed_section_refresh_title">Värskendamine ja kerimine</string>
   <string name="morphe_feed_section_search_title">Otsing</string>

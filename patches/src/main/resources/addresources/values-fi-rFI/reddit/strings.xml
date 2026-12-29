@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Kuinka paljon pinon kortit häipyvät taustaan. 0 kytkee ominaisuuden pois päältä</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Pinon sumennus</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Kuinka paljon pinon kortteja sumennetaan. 0 kytkee tämän pois päältä</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Postikortin esikatselu</string>
+  <string name="morphe_post_card_style_title">Postikortin tyyli</string>
+  <string name="morphe_post_card_style_summary">Näin kuvalliset postaukset, galleriat tai videot näyttävät syötteissä</string>
+  <string name="morphe_post_card_style_entry_reddit">Redditin oletus</string>
+  <string name="morphe_post_card_style_entry_fade">Pehmeä häivytys</string>
+  <string name="morphe_post_card_style_entry_match">Värin sovitus</string>
+  <string name="morphe_post_card_style_entry_full">Koko kuva</string>
+  <string name="morphe_post_card_buttons_title">Korttipainikkeet</string>
+  <string name="morphe_post_card_buttons_summary">Lasi kuvan päällä kelluville painikkeille. Huurre- ja värisumennus niiden takana oleville kohteille Android 14:ssä ja uudemmissa versioissa</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Huurre</string>
+  <string name="morphe_post_card_buttons_entry_clear">Kirkas</string>
+  <string name="morphe_post_card_buttons_entry_color">Väri</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Korkealaatuiset avatarit</string>
   <string name="morphe_high_quality_avatars_summary">Näyttää käyttäjien avatarit täydellä resoluutiolla</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Tallenna</string>
   <string name="morphe_quick_button_entry_follow">Seuraa julkaisua</string>
   <string name="morphe_quick_button_entry_hide">Piilota</string>
+  <string name="morphe_quick_buttons_action_failed">Toimintoa ei voitu suorittaa. Kokeile Jaa-painiketta.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Poista näyttökuvapop-up käytöstä</string>
   <string name="morphe_disable_screenshot_popup_summary">Poistaa näyttökuvan ottamisen yhteydessä näkyvän pop-upin käytöstä</string>
@@ -829,6 +843,7 @@ Käyttääksesi vanhempaa versiota, sinun on &lt;b&gt;poistettava&lt;/b&gt; Redd
   <string name="morphe_feed_screen_title">Syöte</string>
   <string name="morphe_feed_screen_summary">Koti-välilehdet, päivitys, asettelu, julkaisukortit, hyllyt ja haku</string>
   <string name="morphe_feed_section_layout_title">Asettelu</string>
+  <string name="morphe_feed_section_post_card_style_title">Kortin tyyli</string>
   <string name="morphe_feed_section_post_card_title">Julkaisukortti</string>
   <string name="morphe_feed_section_refresh_title">Päivitys ja vieritys</string>
   <string name="morphe_feed_section_search_title">Haku</string>

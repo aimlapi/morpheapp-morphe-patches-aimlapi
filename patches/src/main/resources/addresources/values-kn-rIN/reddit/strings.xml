@@ -32,6 +32,7 @@ Second \"item\" text"</string>
   <!-- layout.autoscroll.feedAutoScrollPatch -->
   <!-- layout.snapscroll.snapFeedScrollPatch -->
   <!-- layout.feedcards.roundedPostCardsPatch -->
+  <!-- layout.postcardstyle.postCardStylePatch -->
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <!-- layout.backtoexit.disableRefreshOnBackPatch -->
   <!-- layout.exithint.hideExitHintPatch -->

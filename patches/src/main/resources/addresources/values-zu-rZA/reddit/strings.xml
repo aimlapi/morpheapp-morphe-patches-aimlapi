@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Ukuthi amakhadi ekulandeni afiphala kangakanani emuva. 0 kuyicima</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">I-blur yensetshenzo</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Ukuthi amakhadi amangaki ensetshenzo anembeze. 0 kuyicisha</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Ukubuka isampula yekhadi lokuthumela</string>
+  <string name="morphe_post_card_style_title">Isitayela sekhadi lokuthumela</string>
+  <string name="morphe_post_card_style_summary">Indlela izithunywa ezinesithombe, igalari noma ividiyo ezibukeka ngayo ema-feed</string>
+  <string name="morphe_post_card_style_entry_reddit">I-Reddit default</string>
+  <string name="morphe_post_card_style_entry_fade">Ukucisha kancane</string>
+  <string name="morphe_post_card_style_entry_match">Ukufanisa umbala</string>
+  <string name="morphe_post_card_style_entry_full">Isithombe esigcwele</string>
+  <string name="morphe_post_card_buttons_title">Izinkinobho kakhadi</string>
+  <string name="morphe_post_card_buttons_summary">Ingilazi yezinkinobho ezikuphambili kwesithombe. Okufroshelwe nokuhambisa umbala kokungashayi kahle okungaphansi kwazo ku-Android 14 neze zakamuva</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Okufroshelwe</string>
+  <string name="morphe_post_card_buttons_entry_clear">Okucacile</string>
+  <string name="morphe_post_card_buttons_entry_color">Umbala</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Ama-avatar asezingeni eliphezulu</string>
   <string name="morphe_high_quality_avatars_summary">Ikhombisa ama-avatar abasebenzisi ngesulushini ephelele</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Gcina</string>
   <string name="morphe_quick_button_entry_follow">Landela iphosti</string>
   <string name="morphe_quick_button_entry_hide">Fihla</string>
+  <string name="morphe_quick_buttons_action_failed">Akukwazanga ukusebenza lo sebenziso. Zama inkinobho yokwabelana.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Vala i-popup yesikrinishoti</string>
   <string name="morphe_disable_screenshot_popup_summary">Kuvala i-popup evele lapho uthatha isikrinishoti</string>
@@ -829,6 +843,7 @@ Ukuze usebenzise inguqulwana endala, kumele &lt;b&gt;ususe&lt;/b&gt; i-Reddit be
   <string name="morphe_feed_screen_title">Iphidi</string>
   <string name="morphe_feed_screen_summary">Ama-tabs asekhaya, ukuvuselela, ukulungiswa, amakhadi ezithupha, ama-shelves nokusesha</string>
   <string name="morphe_feed_section_layout_title">Ukulungiswa</string>
+  <string name="morphe_feed_section_post_card_style_title">Isitayela sekhadi lencwadi</string>
   <string name="morphe_feed_section_post_card_title">Ikhadi lethupha</string>
   <string name="morphe_feed_section_refresh_title">Ukuvuselelwa nokuskrola</string>
   <string name="morphe_feed_section_search_title">Ukusesha</string>

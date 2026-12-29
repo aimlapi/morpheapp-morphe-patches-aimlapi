@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">スタック内のカードがどの程度背景に溶け込むか。0でオフになります</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">スタックのぼかし</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">スタック内のカードをどの程度ぼかすかを設定します。0にするとオフになります</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">ポストカードのプレビュー</string>
+  <string name="morphe_post_card_style_title">ポストカードスタイル</string>
+  <string name="morphe_post_card_style_summary">写真、ギャラリー、または動画付きの投稿がフィードでどのように表示されるか</string>
+  <string name="morphe_post_card_style_entry_reddit">Redditのデフォルト</string>
+  <string name="morphe_post_card_style_entry_fade">ソフトフェード</string>
+  <string name="morphe_post_card_style_entry_match">カラーマッチ</string>
+  <string name="morphe_post_card_style_entry_full">フルピクチャ</string>
+  <string name="morphe_post_card_buttons_title">カードボタン</string>
+  <string name="morphe_post_card_buttons_summary">画像の上にフローティング表示されるボタン用のガラス効果。Android 14以降では、背後にあるものがフロスト加工およびカラーブラーで表示されます</string>
+  <string name="morphe_post_card_buttons_entry_frosted">フロスト</string>
+  <string name="morphe_post_card_buttons_entry_clear">解除</string>
+  <string name="morphe_post_card_buttons_entry_color">カラー</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">高品質なアバター</string>
   <string name="morphe_high_quality_avatars_summary">ユーザーのアバターをフル解像度で表示します</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">保存</string>
   <string name="morphe_quick_button_entry_follow">投稿をフォロー</string>
   <string name="morphe_quick_button_entry_hide">非表示</string>
+  <string name="morphe_quick_buttons_action_failed">このアクションを実行できませんでした。共有ボタンをお試しください。</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">スクリーンショットポップアップを無効化</string>
   <string name="morphe_disable_screenshot_popup_summary">スクリーンショットを撮影したときに表示されるポップアップを無効にします</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">フィード</string>
   <string name="morphe_feed_screen_summary">ホームタブ、更新、レイアウト、投稿カード、シェルフ、検索</string>
   <string name="morphe_feed_section_layout_title">レイアウト</string>
+  <string name="morphe_feed_section_post_card_style_title">ポストカードスタイル</string>
   <string name="morphe_feed_section_post_card_title">投稿カード</string>
   <string name="morphe_feed_section_refresh_title">更新とスクロール</string>
   <string name="morphe_feed_section_search_title">検索</string>

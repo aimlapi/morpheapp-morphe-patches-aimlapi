@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Наскільки картки в стопці зникають на фоні. 0 вимикає цю функцію</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Розмиття стопки</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Наскільки картки в стопці розмиті. 0 вимикає цю функцію</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Попередній перегляд картки допису</string>
+  <string name="morphe_post_card_style_title">Стиль картки допису</string>
+  <string name="morphe_post_card_style_summary">Як виглядають дописи із зображенням, галереєю або відео у стрічках</string>
+  <string name="morphe_post_card_style_entry_reddit">Типовий для Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">М\'яке згасання</string>
+  <string name="morphe_post_card_style_entry_match">Підбір кольору</string>
+  <string name="morphe_post_card_style_entry_full">Повне зображення</string>
+  <string name="morphe_post_card_buttons_title">Кнопки картки</string>
+  <string name="morphe_post_card_buttons_summary">Ефект скла для кнопок, що плавають над зображенням. Матове та кольорове розмиття того, що знаходиться за ними, в Android 14 і новіших версіях</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Матове скло</string>
+  <string name="morphe_post_card_buttons_entry_clear">Прозорий</string>
+  <string name="morphe_post_card_buttons_entry_color">Кольоровий</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Аватари високої якості</string>
   <string name="morphe_high_quality_avatars_summary">Показує аватари користувачів у повній роздільній здатності</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Зберегти</string>
   <string name="morphe_quick_button_entry_follow">Стежити за дописом</string>
   <string name="morphe_quick_button_entry_hide">Приховати</string>
+  <string name="morphe_quick_buttons_action_failed">Не вдалося виконати цю дію. Спробуйте кнопку «Поділитися».</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Вимкнути спливаюче вікно знімка екрана</string>
   <string name="morphe_disable_screenshot_popup_summary">Вимикає спливаюче вікно, яке з\'являється під час створення знімка екрана</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">Стрічка</string>
   <string name="morphe_feed_screen_summary">Вкладки Головної, оновлення, макет, картки дописів, полиці та пошук</string>
   <string name="morphe_feed_section_layout_title">Макет</string>
+  <string name="morphe_feed_section_post_card_style_title">Стиль картки допису</string>
   <string name="morphe_feed_section_post_card_title">Картка допису</string>
   <string name="morphe_feed_section_refresh_title">Оновлення та прокрутка</string>
   <string name="morphe_feed_section_search_title">Пошук</string>

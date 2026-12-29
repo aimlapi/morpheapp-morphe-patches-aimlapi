@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Hur mycket korten i stapeln tonas ut i bakgrunden. 0 stänger av funktionen</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Stack-oskärpa</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Hur många kort i stacken som är suddiga. 0 stänger av det</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Förhandsgranskning av ett vykort</string>
+  <string name="morphe_post_card_style_title">Vykortsstil</string>
+  <string name="morphe_post_card_style_summary">Hur inlägg med en bild, ett galleri eller en video ser ut i flöden</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit-standard</string>
+  <string name="morphe_post_card_style_entry_fade">Mjuk toning</string>
+  <string name="morphe_post_card_style_entry_match">Färgmatchning</string>
+  <string name="morphe_post_card_style_entry_full">Hela bilden</string>
+  <string name="morphe_post_card_buttons_title">Kortknappar</string>
+  <string name="morphe_post_card_buttons_summary">Glas för knapparna som flyter över bilden. Frostad och färgblurring av det som finns bakom dem på Android 14 och nyare</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Frostad</string>
+  <string name="morphe_post_card_buttons_entry_clear">Rensa</string>
+  <string name="morphe_post_card_buttons_entry_color">Färg</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Högkvalitativa avatarer</string>
   <string name="morphe_high_quality_avatars_summary">Visar användaravatarer i full upplösning</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Spara</string>
   <string name="morphe_quick_button_entry_follow">Följ inlägg</string>
   <string name="morphe_quick_button_entry_hide">Dölj</string>
+  <string name="morphe_quick_buttons_action_failed">Kunde inte utföra den här åtgärden. Prova dela-knappen.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Inaktivera skärmbildspopup-fönster</string>
   <string name="morphe_disable_screenshot_popup_summary">Inaktiverar popup-fönstret som visas när du tar en skärmbild</string>
@@ -829,6 +843,7 @@ För att använda en äldre version måste du &lt;b&gt;avinstallera&lt;/b&gt; Re
   <string name="morphe_feed_screen_title">Flöde</string>
   <string name="morphe_feed_screen_summary">Hemflikar, uppdatering, layout, inläggskort, hyllor och sökning</string>
   <string name="morphe_feed_section_layout_title">Layout</string>
+  <string name="morphe_feed_section_post_card_style_title">Stil för inläggskort</string>
   <string name="morphe_feed_section_post_card_title">Inläggskort</string>
   <string name="morphe_feed_section_refresh_title">Uppdatering och skrollning</string>
   <string name="morphe_feed_section_search_title">Sök</string>

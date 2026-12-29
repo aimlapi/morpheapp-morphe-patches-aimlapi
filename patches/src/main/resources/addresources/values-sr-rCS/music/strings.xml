@@ -212,6 +212,8 @@ Folder za izvoz: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Sakrij odeljak „Moguće vam se sviđati”</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Sakrij policu „Vaše preuzimanja”</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Sakrij audio / video prekidač</string>
+  <string name="morphe_music_hide_player_arrows_title">Sakrij strelice plejera</string>
+  <string name="morphe_music_hide_player_arrows_summary">Sakriva strelice dugmeta za kolaps, naslov pesme i tekst uživo. Dodirivanje njih i dalje funkcioniše</string>
   <string name="morphe_music_hide_repeat_button_title">Sakrij dugme za ponavljanje</string>
   <string name="morphe_music_hide_shuffle_button_title">Sakrij dugme za nasumičan red</string>
   <string name="morphe_music_hide_comments_context_title">Sakrij poruku konteksta</string>

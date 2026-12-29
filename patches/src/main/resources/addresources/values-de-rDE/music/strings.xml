@@ -212,6 +212,8 @@ Exportordner: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Bereich „Das könnte dir auch gefallen“ ausblenden</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Abschnitt \'Deine Downloads\' ausblenden</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Audio-/Video-Umschalter ausblenden</string>
+  <string name="morphe_music_hide_player_arrows_title">Player-Pfeile ausblenden</string>
+  <string name="morphe_music_hide_player_arrows_summary">Blendet die Pfeile der Einklapp-Schaltfläche, den Songtitel und die Live-Songtexte aus. Das Tippen darauf funktioniert weiterhin</string>
   <string name="morphe_music_hide_repeat_button_title">Wiederholen-Schaltfläche ausblenden</string>
   <string name="morphe_music_hide_shuffle_button_title">Zufallswiedergabe-Schaltfläche ausblenden</string>
   <string name="morphe_music_hide_comments_context_title">Kontextmeldung ausblenden</string>

@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">مدى تلاشي البطاقات في المكدس في الخلفية. القيمة 0 تؤدي إلى إيقاف هذه الميزة</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">تغبيش المكدس</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">مدى تغبيش البطاقات في المكدس. القيمة 0 تقوم بإيقاف هذه الميزة</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">معاينة لبطاقة المنشور</string>
+  <string name="morphe_post_card_style_title">نمط بطاقة المنشور</string>
+  <string name="morphe_post_card_style_summary">كيف تبدو المنشورات التي تحتوي على صورة أو معرض صور أو فيديو في الخلاصات</string>
+  <string name="morphe_post_card_style_entry_reddit">افتراضي Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">تلاشٍ ناعم</string>
+  <string name="morphe_post_card_style_entry_match">مطابقة اللون</string>
+  <string name="morphe_post_card_style_entry_full">صورة كاملة</string>
+  <string name="morphe_post_card_buttons_title">أزرار البطاقة</string>
+  <string name="morphe_post_card_buttons_summary">زجاج للأزرار العائمة فوق الصورة. تأثير ضبابي بلون أو متجمد لما خلفها في إصدار Android 14 والأحدث</string>
+  <string name="morphe_post_card_buttons_entry_frosted">متجمد</string>
+  <string name="morphe_post_card_buttons_entry_clear">مسح</string>
+  <string name="morphe_post_card_buttons_entry_color">اللون</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">صور رمزية عالية الجودة</string>
   <string name="morphe_high_quality_avatars_summary">عرض الصور الرمزية للمستخدمين بدقة كاملة</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">حفظ</string>
   <string name="morphe_quick_button_entry_follow">متابعة المنشور</string>
   <string name="morphe_quick_button_entry_hide">إخفاء</string>
+  <string name="morphe_quick_buttons_action_failed">تعذر تنفيذ هذا الإجراء. جرب زر المشاركة.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">تعطيل نافذة التقاط الشاشة المنبثقة</string>
   <string name="morphe_disable_screenshot_popup_summary">يُعطل النافذة المنبثقة التي تظهر عند التقاط لقطة شاشة</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">الخلاصة</string>
   <string name="morphe_feed_screen_summary">علامات تبويب الصفحة الرئيسية، والتحديث، والتخطيط، وبطاقات المنشورات، والأرفف، والبحث</string>
   <string name="morphe_feed_section_layout_title">التخطيط</string>
+  <string name="morphe_feed_section_post_card_style_title">نمط بطاقة المنشور</string>
   <string name="morphe_feed_section_post_card_title">بطاقة المنشور</string>
   <string name="morphe_feed_section_refresh_title">التحديث والتمرير</string>
   <string name="morphe_feed_section_search_title">البحث</string>

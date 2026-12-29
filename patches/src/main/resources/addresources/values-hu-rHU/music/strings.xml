@@ -212,6 +212,8 @@ Export mappa: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">„Ezek is érdekelhetnek” szakasz elrejtése</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">\"Letöltéseim\" polc elrejtése</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Hang / Videó be- és kikapcsolása elrejtése</string>
+  <string name="morphe_music_hide_player_arrows_title">Lejátszó nyilainak elrejtése</string>
+  <string name="morphe_music_hide_player_arrows_summary">Elrejti az összehajtó gomb nyilait, a dal címét és az élő dalszöveget. A rájuk koppintás továbbra is működik</string>
   <string name="morphe_music_hide_repeat_button_title">Ismétlés gomb elrejtése</string>
   <string name="morphe_music_hide_shuffle_button_title">Véletlenszerű lejátszás gomb elrejtése</string>
   <string name="morphe_music_hide_comments_context_title">Rejtse el a kontextus üzenetet</string>

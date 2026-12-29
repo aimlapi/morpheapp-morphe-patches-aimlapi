@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Πόσο θα σβήνουν οι κάρτες στη στοίβα προς το φόντο. Το 0 το απενεργοποιεί</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Θόλωμα στοίβας</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Πόσες κάρτες στη στοίβα θα θολώσουν. Το 0 το απενεργοποιεί</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Προεπισκόπηση καρτοπόσταξης</string>
+  <string name="morphe_post_card_style_title">Στυλ καρτοπόσταξης</string>
+  <string name="morphe_post_card_style_summary">Πώς εμφανίζονται οι αναρτήσεις με εικόνα, γκαλερί ή βίντεο στα feeds</string>
+  <string name="morphe_post_card_style_entry_reddit">Προεπιλογή Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Ήπια σβήσιμο</string>
+  <string name="morphe_post_card_style_entry_match">Απόδοση χρώματος</string>
+  <string name="morphe_post_card_style_entry_full">Πλήρης εικόνα</string>
+  <string name="morphe_post_card_buttons_title">Κουμπιά κάρτας</string>
+  <string name="morphe_post_card_buttons_summary">Γυαλί για τα κουμπιά που επιπλέουν πάνω από την εικόνα. Θολό και θόλωση χρώματος για όσα βρίσκονται πίσω τους στο Android 14 και νεότερες εκδόσεις</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Θολό</string>
+  <string name="morphe_post_card_buttons_entry_clear">Διαφανές</string>
+  <string name="morphe_post_card_buttons_entry_color">Χρωματιστή</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatar υψηλής ποιότητας</string>
   <string name="morphe_high_quality_avatars_summary">Εμφανίζει τα avatar των χρηστών σε πλήρη ανάλυση</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Αποθήκευση</string>
   <string name="morphe_quick_button_entry_follow">Ακολουθήστε τη δημοσίευση</string>
   <string name="morphe_quick_button_entry_hide">Απόκρυψη</string>
+  <string name="morphe_quick_buttons_action_failed">Δεν ήταν δυνατή η εκτέλεση αυτής της ενέργειας. Δοκιμάστε το κουμπί Κοινοποίηση.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Απενεργοποίηση αναδυόμενου παραθύρου στη λήψη στιγμιότυπου οθόνης</string>
   <string name="morphe_disable_screenshot_popup_summary">Απενεργοποιεί το αναδυόμενο παράθυρο που εμφανίζεται κατά τη λήψη στιγμιότυπου της οθόνης</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">Ροή</string>
   <string name="morphe_feed_screen_summary">Tabs αρχικής σελίδας, ανανέωση, διάταξη, κάρτες αναρτήσεων, ράφια και αναζήτηση</string>
   <string name="morphe_feed_section_layout_title">Διάταξη</string>
+  <string name="morphe_feed_section_post_card_style_title">Στυλ κάρτας ανάρτησης</string>
   <string name="morphe_feed_section_post_card_title">Κάρτα αναρτήσης</string>
   <string name="morphe_feed_section_refresh_title">Ανανέωση και κύλιση</string>
   <string name="morphe_feed_section_search_title">Αναζήτηση</string>

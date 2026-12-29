@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Cuánto se desvanecen las tarjetas de la pila en el fondo. 0 lo desactiva</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Desenfoque de pila</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Cuántas tarjetas de la pila están desenfocadas. 0 lo desactiva</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Vista previa de una tarjeta de publicación</string>
+  <string name="morphe_post_card_style_title">Estilo de tarjeta de publicación</string>
+  <string name="morphe_post_card_style_summary">Cómo se ven las publicaciones con una imagen, galería o video en los feeds</string>
+  <string name="morphe_post_card_style_entry_reddit">Predeterminado de Reddit</string>
+  <string name="morphe_post_card_style_entry_fade">Desvanecimiento suave</string>
+  <string name="morphe_post_card_style_entry_match">Coincidencia de color</string>
+  <string name="morphe_post_card_style_entry_full">Imagen completa</string>
+  <string name="morphe_post_card_buttons_title">Botones de la tarjeta</string>
+  <string name="morphe_post_card_buttons_summary">Cristal para los botones que flotan sobre la imagen. Efecto esmerilado y desenfoque de color de lo que hay detrás en Android 14 y versiones posteriores</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Esmerilado</string>
+  <string name="morphe_post_card_buttons_entry_clear">Borrar</string>
+  <string name="morphe_post_card_buttons_entry_color">Color</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatares de alta calidad</string>
   <string name="morphe_high_quality_avatars_summary">Muestra los avatares de los usuarios en resolución completa</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Guardar</string>
   <string name="morphe_quick_button_entry_follow">Seguir publicación</string>
   <string name="morphe_quick_button_entry_hide">Ocultar</string>
+  <string name="morphe_quick_buttons_action_failed">No se pudo ejecutar esta acción. Intenta con el botón Compartir.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Desactivar ventana emergente de captura de pantalla</string>
   <string name="morphe_disable_screenshot_popup_summary">Desactiva la ventana emergente que aparece al tomar una captura de pantalla</string>
@@ -829,6 +843,7 @@ Para usar una versión anterior, debes &lt;b&gt;desinstalar&lt;/b&gt; Reddit y l
   <string name="morphe_feed_screen_title">Feed</string>
   <string name="morphe_feed_screen_summary">Pestañas de inicio, actualizar, diseño, tarjetas de publicación, estantes y búsqueda</string>
   <string name="morphe_feed_section_layout_title">Diseño</string>
+  <string name="morphe_feed_section_post_card_style_title">Estilo de tarjeta de publicación</string>
   <string name="morphe_feed_section_post_card_title">Tarjeta de publicación</string>
   <string name="morphe_feed_section_refresh_title">Actualizar y desplazamiento</string>
   <string name="morphe_feed_section_search_title">Buscar</string>

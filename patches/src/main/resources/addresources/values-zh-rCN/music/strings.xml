@@ -212,6 +212,8 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">隐藏“猜你喜欢”板块</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">隐藏“你的下载”内容</string>
   <string name="morphe_music_hide_audio_video_toggle_title">隐藏音视频切换开关</string>
+  <string name="morphe_music_hide_player_arrows_title">隐藏播放器箭头</string>
+  <string name="morphe_music_hide_player_arrows_summary">隐藏折叠按钮的箭头、歌曲标题和实时歌词。点击它们依然有效</string>
   <string name="morphe_music_hide_repeat_button_title">隐藏重复播放按钮</string>
   <string name="morphe_music_hide_shuffle_button_title">隐藏随机播放按钮</string>
   <string name="morphe_music_hide_comments_context_title">隐藏上下文信息</string>

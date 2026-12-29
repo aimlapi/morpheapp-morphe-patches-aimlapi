@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Koliko kartice u špilu blijede u pozadinu. 0 ih isključuje</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Zamućenje stoga</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Koliko je kartica u stogu zamućeno. 0 isključuje ovu opciju</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Pregled razglednice</string>
+  <string name="morphe_post_card_style_title">Stil razglednice</string>
+  <string name="morphe_post_card_style_summary">Kako objave s slikom, galerijom ili videom izgledaju u feedovima</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit zadano</string>
+  <string name="morphe_post_card_style_entry_fade">Blagi prijelaz</string>
+  <string name="morphe_post_card_style_entry_match">Usklađivanje boja</string>
+  <string name="morphe_post_card_style_entry_full">Cijela slika</string>
+  <string name="morphe_post_card_buttons_title">Tipke kartice</string>
+  <string name="morphe_post_card_buttons_summary">Staklo za tipke koje lebde iznad slike. Mat i zamućenje boja onoga što je iza njih na Androidu 14 i novijim verzijama</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Mat</string>
+  <string name="morphe_post_card_buttons_entry_clear">Izbriši</string>
+  <string name="morphe_post_card_buttons_entry_color">Boja</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatari visoke kvalitete</string>
   <string name="morphe_high_quality_avatars_summary">Prikazuje korisničke avatare u punoj rezoluciji</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Spremi</string>
   <string name="morphe_quick_button_entry_follow">Prati objavu</string>
   <string name="morphe_quick_button_entry_hide">Sakrij</string>
+  <string name="morphe_quick_buttons_action_failed">Nije bilo moguće izvršiti ovu radnju. Pokušajte s tipkom Podijeli.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Onemogući skočni prozor zaslona</string>
   <string name="morphe_disable_screenshot_popup_summary">Onemogućuje skočni prozor koji se pojavljuje prilikom snimanja zaslona</string>
@@ -829,6 +843,7 @@ Da biste koristili stariju verziju, morate &lt;b&gt;deinstalirati&lt;/b&gt; Redd
   <string name="morphe_feed_screen_title">Feed</string>
   <string name="morphe_feed_screen_summary">Početne kartice, osvježavanje, izmještaj, kartice objava, police i pretraživanje</string>
   <string name="morphe_feed_section_layout_title">Raspored</string>
+  <string name="morphe_feed_section_post_card_style_title">Stil kartice objave</string>
   <string name="morphe_feed_section_post_card_title">Kartica objave</string>
   <string name="morphe_feed_section_refresh_title">Osvježavanje i pomicanje</string>
   <string name="morphe_feed_section_search_title">Traži</string>

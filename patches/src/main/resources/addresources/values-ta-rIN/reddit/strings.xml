@@ -70,6 +70,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">அடுக்கில் உள்ள கார்டுகள் பின்னணியில் எவ்வளவு மங்கலாகத் தெரிய வேண்டும். 0 என்பது அதை முடக்கும்</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">ஸ்டேக் பிளர்</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">ஸ்டேக்கில் உள்ள எத்தனை கார்டுகள் பிளர் செய்யப்பட வேண்டும். 0 என்பதைத் தேர்வு செய்தால் அது செயலிழக்கும்</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">தபால் அட்டையின் முன்னோட்டம்</string>
+  <string name="morphe_post_card_style_title">தபால் அட்டை நடை</string>
+  <string name="morphe_post_card_style_summary">படம், கேலரி அல்லது வீடியோ கொண்ட பதிவுகள் ஃபீட்களில் எப்படித் தோன்றும்</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit இயல்புநிலை</string>
+  <string name="morphe_post_card_style_entry_fade">மென்மையான மறைதல்</string>
+  <string name="morphe_post_card_style_entry_match">நிறப் பொருத்தம்</string>
+  <string name="morphe_post_card_style_entry_full">முழு படம்</string>
+  <string name="morphe_post_card_buttons_title">கார்டு பொத்தான்கள்</string>
+  <string name="morphe_post_card_buttons_summary">படத்தின் மேல் மிதக்கும் பொத்தான்களுக்கான கண்ணாடி. ஆண்ட்ராய்டு 14 மற்றும் அதற்குப் பிந்தைய பதிப்புகளில் அவற்றிற்குப் பின்னால் உள்ளவை உறைந்த மற்றும் வண்ண மங்கலாகத் தோன்றும்</string>
+  <string name="morphe_post_card_buttons_entry_frosted">உறைந்த</string>
+  <string name="morphe_post_card_buttons_entry_clear">தெளிவான</string>
+  <string name="morphe_post_card_buttons_entry_color">நிறம்</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">உயர்தர அவதார்கள்</string>
   <string name="morphe_high_quality_avatars_summary">பயனர் அவதார்கள் முழுத் தெளிவுத்திறனில் காட்டப்படும்</string>
@@ -423,6 +436,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">சேமி</string>
   <string name="morphe_quick_button_entry_follow">பதிவைப் பின்தொடர்</string>
   <string name="morphe_quick_button_entry_hide">மறைக்கவும்</string>
+  <string name="morphe_quick_buttons_action_failed">இந்தச் செயலை இயக்க முடியவில்லை. பகிர் பொத்தானை முயற்சிக்கவும்.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <!-- layout.search.hideSearchBarLogoPatch -->
   <string name="morphe_hide_search_bar_logo_title">தேடல் பட்டை லோகோவை மறைக்கவும்</string>
@@ -762,6 +776,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">ஃபீட்</string>
   <string name="morphe_feed_screen_summary">முகப்பு தாவல்கள், புதுப்பித்தல், தளவமைப்பு, பதிவு அட்டைகள், அலமாரிகள் மற்றும் தேடல்</string>
   <string name="morphe_feed_section_layout_title">தளவமைப்பு</string>
+  <string name="morphe_feed_section_post_card_style_title">பதிவு கார்டு நடை</string>
   <string name="morphe_feed_section_post_card_title">பதிவு அட்டை</string>
   <string name="morphe_feed_section_refresh_title">புதுப்பித்தல் மற்றும் ஸ்க்ரோலிங்</string>
   <string name="morphe_feed_section_search_title">தேடல்</string>

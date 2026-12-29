@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Koliko kartic v stopelju izbledi v ozadje. Vrednost 0 funkcijo izklopi</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Zameglitev stopele</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Koliko kart v stopele je zamegljenih. 0 izklopi to funkcijo</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Predogled pocastnice</string>
+  <string name="morphe_post_card_style_title">Slog pocastnice</string>
+  <string name="morphe_post_card_style_summary">Kako izgledajo objave s sliko, galerijo ali videom v feedih</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit privzeto</string>
+  <string name="morphe_post_card_style_entry_fade">Mehki prehod</string>
+  <string name="morphe_post_card_style_entry_match">Uskladitev barv</string>
+  <string name="morphe_post_card_style_entry_full">Celotna slika</string>
+  <string name="morphe_post_card_buttons_title">Gumbi kartice</string>
+  <string name="morphe_post_card_buttons_summary">Steklo za gumbe, ki plavajo nad sliko. Na Androidu 14 in novejših verzijah sta razmazanje barv in matiran učinek za tisto, kar je za njimi</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Matirano</string>
+  <string name="morphe_post_card_buttons_entry_clear">Prozorno</string>
+  <string name="morphe_post_card_buttons_entry_color">Barva</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatarji visoke kakovosti</string>
   <string name="morphe_high_quality_avatars_summary">Prikaže uporabnikove avatarje v polni ločljivosti</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Shrani</string>
   <string name="morphe_quick_button_entry_follow">Sledi objavi</string>
   <string name="morphe_quick_button_entry_hide">Skrij</string>
+  <string name="morphe_quick_buttons_action_failed">Tega ukrepa ni bilo mogoče izvesti. Poskusite s gumbom Deli.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Onemogoči pojavno okno o posnetku zaslona</string>
   <string name="morphe_disable_screenshot_popup_summary">Onemogoči pojavno okno, ki se pojavi ob zajetju zaslona</string>
@@ -829,6 +843,7 @@ Podatki aplikacije iz novejše različice ne delujejo s starejšimi različnicam
   <string name="morphe_feed_screen_title">Vir videoposnetkov</string>
   <string name="morphe_feed_screen_summary">Domovni zavihki, osvežitev, postavitev, kartice prispevkov, police in iskanje</string>
   <string name="morphe_feed_section_layout_title">Postavitev</string>
+  <string name="morphe_feed_section_post_card_style_title">Slog kartice objave</string>
   <string name="morphe_feed_section_post_card_title">Kartica prispevka</string>
   <string name="morphe_feed_section_refresh_title">Osvežitev in pomikanje</string>
   <string name="morphe_feed_section_search_title">Iskanje</string>

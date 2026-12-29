@@ -212,6 +212,8 @@ Cartella di esportazione: %s"</string>
   <string name="morphe_music_hide_you_may_also_like_section_title">Nascondi la sezione \'Potrebbe piacerti\'</string>
   <string name="morphe_music_hide_your_downloads_shelf_title">Nascondi sezione \"I tuoi download\"</string>
   <string name="morphe_music_hide_audio_video_toggle_title">Nascondi attivatore Audio / Video</string>
+  <string name="morphe_music_hide_player_arrows_title">Nascondi le frecce del lettore</string>
+  <string name="morphe_music_hide_player_arrows_summary">Nasconde le frecce del pulsante di chiusura, il titolo della canzone e i testi in tempo reale. Toccandole, funzioneranno comunque</string>
   <string name="morphe_music_hide_repeat_button_title">Nascondi pulsante Ripeti</string>
   <string name="morphe_music_hide_shuffle_button_title">Nascondi pulsante Shuffle</string>
   <string name="morphe_music_hide_comments_context_title">Nascondi messaggio di contesto</string>

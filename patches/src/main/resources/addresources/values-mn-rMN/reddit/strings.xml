@@ -84,6 +84,19 @@ Second \"item\" text"</string>
   <string name="morphe_feed_cards_stack_dim_amount_summary">Багц дахь картууд арын дэвсгэрт хэр их бүдгэрэхийг заана. 0 нь унтраана</string>
   <string name="morphe_feed_cards_stack_blur_amount_title">Давхарлалын бүдгэрүүлэлт</string>
   <string name="morphe_feed_cards_stack_blur_amount_summary">Давхарлал дахь хэдэн карт бүдгэрүүлэхийг заана. 0 бол унтраана</string>
+  <!-- layout.postcardstyle.postCardStylePatch -->
+  <string name="morphe_post_card_style_preview">Пост картын урьдчилсан тойм</string>
+  <string name="morphe_post_card_style_title">Пост картын загвар</string>
+  <string name="morphe_post_card_style_summary">Зураг, галерей эсвэл видео бүхий постууд фийд дээр хэрхэн харагдах тухай</string>
+  <string name="morphe_post_card_style_entry_reddit">Reddit-ийн үндсэн тохиргоо</string>
+  <string name="morphe_post_card_style_entry_fade">Зөөлөн бүдгэрэлт</string>
+  <string name="morphe_post_card_style_entry_match">Өнгөний тохируулга</string>
+  <string name="morphe_post_card_style_entry_full">Бүрэн зураг</string>
+  <string name="morphe_post_card_buttons_title">Картын товчнууд</string>
+  <string name="morphe_post_card_buttons_summary">Зургийн дээр хөвж байх товчнуудын шилэн эффект. Android 14 болон түүнээс дээш хувилбарт тэдгээрийн ард байгаа зүйлийг бүдгэрүүлж харуулна</string>
+  <string name="morphe_post_card_buttons_entry_frosted">Бүдгэрсэн</string>
+  <string name="morphe_post_card_buttons_entry_clear">Тунгалаг</string>
+  <string name="morphe_post_card_buttons_entry_color">Өнгөт</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Өндөр чанартай аватарууд</string>
   <string name="morphe_high_quality_avatars_summary">Хэрэглэгчийн аватаруудыг бүтэн нягтралтайгаар харуулна</string>
@@ -459,6 +472,7 @@ Second \"item\" text"</string>
   <string name="morphe_quick_button_entry_save">Хадгалах</string>
   <string name="morphe_quick_button_entry_follow">Постыг дагах</string>
   <string name="morphe_quick_button_entry_hide">Нуух</string>
+  <string name="morphe_quick_buttons_action_failed">Энэ үйлдлийг гүйцэтгэж чадсангүй. Хуваалцах товчийг ашиглаж үзнэ үү.</string>
   <!-- layout.screenshotpopup.disableScreenshotPopupPatch -->
   <string name="morphe_disable_screenshot_popup_title">Скриншотны цонхыг идэвхгүй болгох</string>
   <string name="morphe_disable_screenshot_popup_summary">Скриншот авөх үед гарч ирэх цонхыг идэвхгүй болгоно</string>
@@ -829,6 +843,7 @@ Second \"item\" text"</string>
   <string name="morphe_feed_screen_title">Мэдээ</string>
   <string name="morphe_feed_screen_summary">Нүүр хуудасны таб, шинэчлэх, бүтэц, постын карт, талбай болон хайлт</string>
   <string name="morphe_feed_section_layout_title">Бүтэц</string>
+  <string name="morphe_feed_section_post_card_style_title">Пост картын загвар</string>
   <string name="morphe_feed_section_post_card_title">Постын карт</string>
   <string name="morphe_feed_section_refresh_title">Шинэчлэх болон гүйлгэх</string>
   <string name="morphe_feed_section_search_title">Хайлт</string>
